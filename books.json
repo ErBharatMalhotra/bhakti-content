@@ -32011,5 +32011,37 @@
       "https://commons.wikimedia.org/wiki/File:रामचरितमानस.pdf",
       "https://archive.org/details/in.ernet.dli.2015.342236"
     ]
+  },
+  {
+    "slug": "dohavali-naval-kishore-1908",
+    "title": "दोहावली · नवलकिशोर प्रेस",
+    "author": "गोस्वामी तुलसीदास · प्रबंध मनोहरलाल भार्गव",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "dohavali-naval-kishore-1908",
+    "textFile": "dohavali-naval-kishore-1908.txt",
+    "rightsStatus": "verified",
+    "license": "ऐतिहासिक मुद्रित संस्करण, १९०८। शीर्षक पृष्ठ और डिजिटल लाइब्रेरी रिकॉर्ड से संस्करण की पहचान की गई है। अमेरिका में प्रकाशन वर्ष के आधार पर सार्वजनिक डोमेन; अन्य देशों में नियम भिन्न हो सकते हैं।",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.343547",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.343547"
+    ]
+  },
+  {
+    "slug": "vinay-patrika-belvedere-1923",
+    "title": "विनय-पत्रिका · बेलवेडियर प्रेस",
+    "author": "गोस्वामी तुलसीदास · टीका महावीर प्रसाद मालवीय वैद्य ‘वीर कवि’",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vinay-patrika-belvedere-1923",
+    "textFile": "vinay-patrika-belvedere-1923.txt",
+    "rightsStatus": "verified",
+    "license": "ऐतिहासिक मुद्रित संस्करण, १९२३। शीर्षक पृष्ठ और डिजिटल लाइब्रेरी रिकॉर्ड से संस्करण की पहचान की गई है। अमेरिका में प्रकाशन वर्ष के आधार पर सार्वजनिक डोमेन; अन्य देशों में नियम भिन्न हो सकते हैं।",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.343234",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.343234"
+    ]
   }
 ]
