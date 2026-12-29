@@ -24488,5 +24488,53 @@
       "https://sa.wikisource.org/wiki/%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%A7",
       "https://creativecommons.org/licenses/by-sa/4.0/"
     ]
+  },
+  {
+    "slug": "kabir-vachanavali-1916",
+    "title": "कबीर वचनावली · १९१६ के शोधित पद",
+    "author": "कबीर के नाम से संकलित पद",
+    "language": "hi",
+    "kind": "भक्ति पद",
+    "format": "page-groups",
+    "textFile": "kabir-vachanavali-1916.txt",
+    "pageGroupIds": {
+      "10": 11,
+      "11": 12,
+      "16": 17,
+      "17": 18,
+      "18": 19,
+      "19": 20,
+      "20": 21,
+      "21": 22,
+      "22": 23,
+      "23": 24,
+      "24": 25,
+      "25": 26,
+      "26": 27,
+      "27": 28
+    },
+    "rightsStatus": "verified",
+    "license": "१९१६ संस्करण के शोधित पदों का चयन। अशोधित पृष्ठ और गद्य विवेचन शामिल नहीं हैं। मूल स्कैन और पाठ में पाठांतर संभव हैं।",
+    "sourceUrl": "https://hi.wikisource.org/wiki/विषयसूची:कबीर_वचनावली.djvu",
+    "rightsEvidence": [
+      "https://hi.wikisource.org/wiki/विषयसूची:कबीर_वचनावली.djvu",
+      "https://commons.wikimedia.org/wiki/File:कबीर_वचनावली.djvu"
+    ]
+  },
+  {
+    "slug": "krishna-gitavali",
+    "title": "श्रीकृष्ण गीतावली · मूल स्कैन",
+    "author": "गोस्वामी तुलसीदास",
+    "language": "hi",
+    "kind": "भक्ति पद",
+    "format": "facsimile",
+    "scanDirectory": "krishna-gitavali",
+    "textFile": "krishna-gitavali.txt",
+    "rightsStatus": "verified",
+    "license": "पुराने सार्वजनिक क्षेत्र के संस्करण का मूल स्कैन। पाठ चित्र रूप में उपलब्ध है।",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:श्री_कृष्ण_गीतावली_(IA_dli.ministry.30440).pdf",
+    "rightsEvidence": [
+      "https://commons.wikimedia.org/wiki/File:श्री_कृष्ण_गीतावली_(IA_dli.ministry.30440).pdf"
+    ]
   }
 ]
