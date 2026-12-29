@@ -2447,5 +2447,21 @@
       "https://hi.wikisource.org/wiki/विषयसूची:सूरसागर.djvu",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
     ]
+  },
+  {
+    "slug": "bhramar-geet-sar-original-pads",
+    "title": "भ्रमरगीत सार · सूर के चयनित मूल पद",
+    "author": "सूरदास के नाम से संकलित पद · चयन रामचंद्र शुक्ल",
+    "language": "hi",
+    "kind": "भक्ति पद",
+    "format": "page-groups",
+    "textFile": "bhramar-geet-sar-original-pads.txt",
+    "rightsStatus": "verified",
+    "license": "1926 के सार्वजनिक क्षेत्र के संस्करण से शोधित पृष्ठों के मूल पद। आधुनिक व्याख्या और भूमिका शामिल नहीं हैं।",
+    "sourceUrl": "https://hi.wikisource.org/wiki/विषयसूची:भ्रमरगीत-सार.djvu",
+    "rightsEvidence": [
+      "https://hi.wikisource.org/wiki/विषयसूची:भ्रमरगीत-सार.djvu",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
   }
 ]
