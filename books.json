@@ -2431,5 +2431,21 @@
       "https://smmd.in/assets/files/Vinay%20Patrika%20By%20Tulsidas/Content4.html",
       "https://smmd.in/assets/files/Vinay%20Patrika%20By%20Tulsidas/Content5.html"
     ]
+  },
+  {
+    "slug": "sursagar-1896-selection",
+    "title": "सूरसागर · 1896 संस्करण के शोधित पृष्ठ",
+    "author": "सूरदास के नाम से संकलित पद · संपादक राधाकृष्ण दास",
+    "language": "hi",
+    "kind": "भक्ति पद",
+    "format": "page-groups",
+    "textFile": "sursagar-1896-selection.txt",
+    "rightsStatus": "verified",
+    "license": "1896 के सार्वजनिक क्षेत्र के संस्करण से केवल शोधित या सत्यापित पृष्ठ। अशोधित पृष्ठ छोड़े गए हैं। पाठ में अंतर संभव हैं।",
+    "sourceUrl": "https://hi.wikisource.org/wiki/विषयसूची:सूरसागर.djvu",
+    "rightsEvidence": [
+      "https://hi.wikisource.org/wiki/विषयसूची:सूरसागर.djvu",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
   }
 ]
