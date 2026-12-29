@@ -31406,5 +31406,399 @@
       "https://archive.org/details/MiZn_krishna-yajurvediya-taittiriya-samhita-with-sayan-bhashya-part-6-by-kashinath-sh",
       "https://archive.org/metadata/MiZn_krishna-yajurvediya-taittiriya-samhita-with-sayan-bhashya-part-6-by-kashinath-sh"
     ]
+  },
+  {
+    "slug": "vidyapati-radha-krishna-1915",
+    "title": "Vidyapati · Songs of Radha and Krishna",
+    "author": "Vidyapati · Ananda Coomaraswamy and Arun Sen, translators",
+    "language": "en",
+    "kind": "भक्ति पद",
+    "format": "gutenberg-groups",
+    "textFile": "vidyapati-radha-krishna-1915.txt",
+    "rightsStatus": "verified",
+    "license": "1915 Old Bourne Press edition; historical source in the US public domain. Project Gutenberg distribution terms apply. Local copyright laws may differ.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/38174",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/38174",
+      "https://www.gutenberg.org/policy/license.html",
+      "1915 Old Bourne Press edition"
+    ],
+    "sourceSha256": "704209aa67c17349ab771ae413b6c2ac729a18fc1c5b5670ea40d022e4836411"
+  },
+  {
+    "slug": "shikshapatri-monier-williams-1882",
+    "title": "Shiksha-Patri · Sanskrit text and historical edition",
+    "author": "Swaminarayan · edited by Monier Monier-Williams",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "shikshapatri-monier-williams-1882.txt",
+    "rightsStatus": "verified",
+    "license": "1882 Royal Asiatic Society edition; historical source in the US public domain. Project Gutenberg distribution terms apply. Local copyright laws may differ.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/7261",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/7261",
+      "https://www.gutenberg.org/policy/license.html",
+      "1882 Royal Asiatic Society edition"
+    ],
+    "sourceSha256": "92ddf1c3f3724b7a1308233df1fc67696194559e27f8c581086afbe7a810ca6d"
+  },
+  {
+    "slug": "sree-krishna-lord-of-love-1904",
+    "title": "Sree Krishna, the Lord of Love",
+    "author": "Baba Premananda Bharati",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "sree-krishna-lord-of-love-1904.txt",
+    "rightsStatus": "verified",
+    "license": "1904 edition; historical source in the US public domain. Project Gutenberg distribution terms apply. Local copyright laws may differ.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/67019",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/67019",
+      "https://www.gutenberg.org/policy/license.html",
+      "1904 edition"
+    ],
+    "sourceSha256": "9f393fd22437d116736d1bb185c500a1dfa407f0ce3c5a0fe1a9345fd9e86421"
+  },
+  {
+    "slug": "jnana-yoga-vivekananda-part-2",
+    "title": "Jnana Yoga · Part II",
+    "author": "Swami Vivekananda · 1907 edition",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "jnana-yoga-vivekananda-part-2.txt",
+    "rightsStatus": "verified",
+    "license": "1907 edition; historical source in the US public domain. Project Gutenberg distribution terms apply. Local copyright laws may differ.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/72368",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/72368",
+      "https://www.gutenberg.org/policy/license.html",
+      "1907 edition"
+    ],
+    "sourceSha256": "539ed85eaa3edbfc0001a0dbfc34d3b145d2fdefdcc63ab6753eb54b874605f9"
+  },
+  {
+    "slug": "kalidasa-ryder-1912",
+    "title": "Kalidasa · Translations of Shakuntala and Other Works",
+    "author": "Kalidasa · Arthur W. Ryder, translator",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "kalidasa-ryder-1912.txt",
+    "rightsStatus": "verified",
+    "license": "1912 edition; historical source in the US public domain. Project Gutenberg distribution terms apply. Local copyright laws may differ.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/16659",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/16659",
+      "https://www.gutenberg.org/policy/license.html",
+      "1912 edition"
+    ],
+    "sourceSha256": "fff1b8e50cc545327cfb7ab84b88d629052f4fc91801853f2ebbafa889804f06"
+  },
+  {
+    "slug": "achyuta-ashtakam",
+    "title": "अच्युताष्टकम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "achyuta-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=369168",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=369168",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "achyuta-ashtakam-sridhara",
+    "title": "अच्युताष्टकम् (श्रीधरवेङ्कटेशकृतम्)",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "achyuta-ashtakam-sridhara.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=56872",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=56872",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "gauri-dashakam",
+    "title": "गौरीदशकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "gauri-dashakam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37869",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37869",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "chandika-ashtakam",
+    "title": "चण्डिकाष्टकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "chandika-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37873",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37873",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "durga-stuti",
+    "title": "दुर्गास्तुतिः",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "durga-stuti.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=28652",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=28652",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "devi-bhujangam",
+    "title": "देवीभुजङ्गम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "devi-bhujangam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37921",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37921",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "narmada-ashtakam",
+    "title": "नर्मदाष्टकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "narmada-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=223814",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=223814",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "nakha-stuti",
+    "title": "नखस्तुतिः",
+    "author": "श्रीमदानन्दतीर्थाः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "nakha-stuti.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=145759",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=145759",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "mahamahimanvita-aditya-stotra",
+    "title": "महामहिमान्वितं आदित्यस्तोत्रम्",
+    "author": "अप्पय्यदीक्षित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "mahamahimanvita-aditya-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=91602",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=91602",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "hari-ashtakam",
+    "title": "श्रीहर्यष्टकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "hari-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=38098",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=38098",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "sadhaka-panchakam",
+    "title": "साधकपञ्चकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sadhaka-panchakam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=38116",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=38116",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "hastamalaka-stotra",
+    "title": "हस्तामलकस्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "hastamalaka-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=108412",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=108412",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "kamalapati-ashtakam",
+    "title": "कमलापत्यष्टकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "kamalapati-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=56879",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=56879",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "kaupina-panchakam",
+    "title": "कौपीनपञ्चकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "kaupina-panchakam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329122",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329122",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "kshama-prarthana",
+    "title": "क्षमाप्रार्थना",
+    "author": "| translator =",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "kshama-prarthana.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=92517",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=92517",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "gayatri-stotra",
+    "title": "गायत्रीस्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "gayatri-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37852",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37852",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "gopala-stuti",
+    "title": "गोपालस्तुतिः",
+    "author": "| translator =",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "gopala-stuti.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=92893",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=92893",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "heramba-stotra",
+    "title": "हेरम्बस्तोत्रं गौरिकृतम्",
+    "author": "| translator =",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "heramba-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=107798",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=107798",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "svarupa-anusandhana-ashtakam",
+    "title": "स्वरूपानुसन्धानाष्टकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "svarupa-anusandhana-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत पाठ। विकिस्रोत के स्रोत संस्करण का श्रेय और पाठांतर के लिए मूल पृष्ठ देखें।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329127",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329127",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
   }
 ]
