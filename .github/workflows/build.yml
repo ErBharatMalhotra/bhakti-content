@@ -1,0 +1,46 @@
+name: Rebuild Bhakti site
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'articles.json'
+      - 'articles/**'
+      - 'books.json'
+      - '*.txt'
+      - 'videos.json'
+      - 'events.json'
+      - 'sources.json'
+permissions:
+  contents: write
+concurrency:
+  group: bhakti-content-build
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout public engine
+        uses: actions/checkout@v4
+        with:
+          repository: ErBharatMalhotra/bhakti-engine
+          path: engine
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build
+        env:
+          BHAKTI_CONTENT_DIR: ${{ github.workspace }}
+          SITE_BASE: https://bhakti.bharatdn.com
+        run: node engine/scripts/build.mjs
+      - name: Publish static assets
+        run: |
+          node engine/scripts/package-site.mjs engine/dist site
+          git config user.name "Bharat Malhotra"
+          git config user.email "85725773+ErBharatMalhotra@users.noreply.github.com"
+          git add site
+          if ! git diff --cached --quiet; then
+            git commit -m "Rebuild Bhakti site"
+            git push origin HEAD:main
+          fi
