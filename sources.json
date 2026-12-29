@@ -1,0 +1,27 @@
+[
+  {
+    "id": "pib",
+    "name": "Press Information Bureau",
+    "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&reg=3",
+    "allowedHost": "www.pib.gov.in",
+    "enabled": true,
+    "allowProcessing": true,
+    "policy": "https://www.pib.gov.in/content/102_2_Copyright-Policy.aspx?lang=1&reg=3",
+    "note": "Government feed; third-party material excluded. Attribute source. Topic filter required."
+  },
+  {
+    "id": "iitk",
+    "name": "IIT Kanpur Gita",
+    "url": "https://heritage.iitk.ac.in/gitasupersite",
+    "enabled": false,
+    "allowProcessing": false,
+    "note": "Reference only; edition rights and feed not verified"
+  },
+  {
+    "name": "Verified public domain editions",
+    "type": "local-books",
+    "allowProcessing": true,
+    "id": "pd-books",
+    "enabled": true
+  }
+]

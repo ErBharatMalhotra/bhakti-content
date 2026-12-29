@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "song-celestial",
+    "title": "The Song Celestial (Bhagavad-Gita)",
+    "author": "Sir Edwin Arnold · English translation, 1900 edition",
+    "rightsStatus": "verified",
+    "license": "Public domain original translation; Project Gutenberg distribution terms apply. Source edition 1900; translator died 1904.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/2388",
+    "textFile": "song-celestial.txt",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/2388",
+      "https://www.gutenberg.org/policy/license.html",
+      "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arnold,_Sir_Edwin"
+    ]
+  },
+  {
+    "slug": "ramayan-griffith",
+    "title": "The Rámáyan of Válmíki",
+    "author": "Ralph T. H. Griffith · English translation, 1870–1874",
+    "rightsStatus": "verified",
+    "license": "Public domain original translation; Project Gutenberg distribution terms apply. Published 1870–1874; translator died 1906.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/24869",
+    "textFile": "ramayan-griffith.txt",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/24869",
+      "https://www.gutenberg.org/policy/license.html",
+      "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580517587"
+    ]
+  }
+]

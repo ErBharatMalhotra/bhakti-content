@@ -1,0 +1,80 @@
+[
+  {
+    "name": "IIT Kanpur Gita",
+    "url": "https://heritage.iitk.ac.in/gitasupersite",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "Vedic Heritage",
+    "url": "https://culture.gov.in/sanskriti/vedic-heritage-portal",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "IGNCA",
+    "url": "https://ignca.gov.in/online-digital-resources/online-library-catalogue/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "Indian Culture",
+    "url": "https://indianculture.gov.in/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "PIB",
+    "url": "https://pib.gov.in/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "India Calendar",
+    "url": "https://www.india.gov.in/calendar",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "Incredible India",
+    "url": "https://www.incredibleindia.gov.in/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "Wikisource",
+    "url": "https://wikisource.org/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "Internet Archive",
+    "url": "https://archive.org/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "Sanskrit Documents",
+    "url": "https://sanskritdocuments.org/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  },
+  {
+    "name": "Drik Panchang",
+    "url": "https://www.drikpanchang.com/",
+    "enabled": false,
+    "usage": "Discovery only. Verify terms, feed and edition rights before enabling."
+  }
+]
