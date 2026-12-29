@@ -24536,5 +24536,21 @@
     "rightsEvidence": [
       "https://commons.wikimedia.org/wiki/File:श्री_कृष्ण_गीतावली_(IA_dli.ministry.30440).pdf"
     ]
+  },
+  {
+    "slug": "bhakta-mala-1905",
+    "title": "भक्तमाल · अयोध्या संस्करण १९०५",
+    "author": "नाभादास · पारंपरिक टीका सहित",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakta-mala-1905",
+    "textFile": "bhakta-mala-1905.txt",
+    "rightsStatus": "verified",
+    "license": "१९०५ के सार्वजनिक क्षेत्र के मुद्रित संस्करण का मूल स्कैन। पाठ चित्र रूप में उपलब्ध है।",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhakta_Mala_of_Nabhadas_Ayodhya_Edition_(1905).pdf",
+    "rightsEvidence": [
+      "https://commons.wikimedia.org/wiki/File:Bhakta_Mala_of_Nabhadas_Ayodhya_Edition_(1905).pdf"
+    ]
   }
 ]
