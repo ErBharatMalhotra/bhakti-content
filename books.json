@@ -31993,5 +31993,23 @@
       "https://archive.org/metadata/in.ernet.dli.2015.546405",
       "Printed title page and publication year verified."
     ]
+  },
+  {
+    "slug": "ramcharitmanas-belvedere-1925",
+    "title": "सटीक रामचरितमानस · बेलवेडियर प्रेस",
+    "author": "गोस्वामी तुलसीदास · टीका महावीर प्रसाद मालवीय वैद्य ‘वीर’",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ramcharitmanas-belvedere-1925",
+    "textFile": "ramcharitmanas-belvedere-1925.txt",
+    "rightsStatus": "verified",
+    "license": "ऐतिहासिक मुद्रित संस्करण। विकिस्रोत सूची में १९२५, डिजिटल लाइब्रेरी में १९२६ दर्ज है। स्कैन सार्वजनिक डोमेन के रूप में उपलब्ध है। स्थानीय कानून भिन्न हो सकते हैं।",
+    "sourceUrl": "https://hi.wikisource.org/wiki/Index:रामचरितमानस.pdf",
+    "rightsEvidence": [
+      "https://hi.wikisource.org/wiki/Index:रामचरितमानस.pdf",
+      "https://commons.wikimedia.org/wiki/File:रामचरितमानस.pdf",
+      "https://archive.org/details/in.ernet.dli.2015.342236"
+    ]
   }
 ]
