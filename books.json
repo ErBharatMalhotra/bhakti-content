@@ -11,7 +11,9 @@
       "https://www.gutenberg.org/ebooks/2388",
       "https://www.gutenberg.org/policy/license.html",
       "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arnold,_Sir_Edwin"
-    ]
+    ],
+    "language": "en",
+    "kind": "ग्रंथ"
   },
   {
     "slug": "ramayan-griffith",
@@ -25,6 +27,399 @@
       "https://www.gutenberg.org/ebooks/24869",
       "https://www.gutenberg.org/policy/license.html",
       "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580517587"
+    ],
+    "language": "en",
+    "kind": "ग्रंथ"
+  },
+  {
+    "slug": "mahabharata-ganguli-vol-1",
+    "title": "Mahabharata · Ganguli · Volume 1",
+    "author": "Kisari Mohan Ganguli (English translation, 1883–1896)",
+    "language": "en",
+    "format": "mahabharata-sections",
+    "textFile": "mahabharata-ganguli-vol-1.txt",
+    "rightsStatus": "verified",
+    "license": "Historical English translation; Project Gutenberg distribution terms apply.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/15474",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/15474",
+      "https://www.gutenberg.org/policy/license.html",
+      "Translation published 1883–1896; author died 1908."
+    ],
+    "kind": "ग्रंथ"
+  },
+  {
+    "slug": "mahabharata-ganguli-vol-2",
+    "title": "Mahabharata · Ganguli · Volume 2",
+    "author": "Kisari Mohan Ganguli (English translation, 1883–1896)",
+    "language": "en",
+    "format": "mahabharata-sections",
+    "textFile": "mahabharata-ganguli-vol-2.txt",
+    "rightsStatus": "verified",
+    "license": "Historical English translation; Project Gutenberg distribution terms apply.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/15475",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/15475",
+      "https://www.gutenberg.org/policy/license.html",
+      "Translation published 1883–1896; author died 1908."
+    ],
+    "kind": "ग्रंथ"
+  },
+  {
+    "slug": "kena-upanishad",
+    "title": "केनोपनिषद्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "kena-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=407400",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=407400",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "mundaka-upanishad",
+    "title": "मुण्डकोपनिषद्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "mundaka-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=415828",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=415828",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "shiva-tandava-stotra",
+    "title": "शिवताण्डवस्तोत्रम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "shiva-tandava-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=418608",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=418608",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "nirvana-shatkam",
+    "title": "निर्वाणषट्कम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "nirvana-shatkam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=411221",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=411221",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "ganapati-atharvashirsha",
+    "title": "गणपत्यथर्वशीर्षम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "ganapati-atharvashirsha.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=415703",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=415703",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "hanuman-sahasranama",
+    "title": "आञ्जनेयसहस्रनामस्तोत्रम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "hanuman-sahasranama.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=33061",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=33061",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "isha-upanishad",
+    "title": "ईशोपनिषद्",
+    "author": "शुक्ल यजुर्वेद परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "isha-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37761",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37761",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient Vedic text."
+    ]
+  },
+  {
+    "slug": "ramcharitmanas-bal-selected",
+    "title": "रामचरितमानस · बालकाण्ड से मूल पदों का चयन",
+    "author": "गोस्वामी तुलसीदास",
+    "language": "hi",
+    "kind": "चयनित मूल पद",
+    "format": "verse-groups",
+    "textFile": "ramcharitmanas-bal-selected.txt",
+    "rightsStatus": "verified",
+    "license": "तुलसीदास के मूल पदों का चयन; संस्करण की आधुनिक व्याख्या शामिल नहीं।",
+    "sourceUrl": "https://hi.wikisource.org/wiki/रामचरितमानस/बालकाण्ड",
+    "rightsEvidence": [
+      "https://hi.wikisource.org/wiki/रामचरितमानस/बालकाण्ड",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Original verses of Tulsidas; source edition 1925."
+    ]
+  },
+  {
+    "slug": "mahabharata-ganguli-vol-3",
+    "title": "Mahabharata · Ganguli · Volume 3",
+    "author": "Kisari Mohan Ganguli (English translation, 1883–1896)",
+    "language": "en",
+    "format": "mahabharata-sections",
+    "textFile": "mahabharata-ganguli-vol-3.txt",
+    "rightsStatus": "verified",
+    "license": "Historical English translation; Project Gutenberg distribution terms apply.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/15476",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/15476",
+      "https://www.gutenberg.org/policy/license.html",
+      "Translation published 1883–1896; author died 1908."
+    ],
+    "kind": "ग्रंथ"
+  },
+  {
+    "slug": "mahabharata-ganguli-vol-4",
+    "title": "Mahabharata · Ganguli · Volume 4",
+    "author": "Kisari Mohan Ganguli (English translation, 1883–1896)",
+    "language": "en",
+    "format": "mahabharata-sections",
+    "textFile": "mahabharata-ganguli-vol-4.txt",
+    "rightsStatus": "verified",
+    "license": "Historical English translation; Project Gutenberg distribution terms apply.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/15477",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/15477",
+      "https://www.gutenberg.org/policy/license.html",
+      "Translation published 1883–1896; author died 1908."
+    ],
+    "kind": "ग्रंथ"
+  },
+  {
+    "slug": "vishnu-purana-dutt",
+    "title": "Vishnu Purana · English prose translation",
+    "author": "Manmatha Nath Dutt; earlier translation by H. H. Wilson",
+    "language": "en",
+    "kind": "पुराण",
+    "format": "numbered-sections",
+    "textFile": "vishnu-purana-dutt.txt",
+    "rightsStatus": "verified",
+    "license": "Historical English translation; Project Gutenberg distribution terms apply.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/66208",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/66208",
+      "https://www.gutenberg.org/policy/license.html",
+      "Historical translations by Dutt and Wilson."
+    ]
+  },
+  {
+    "slug": "lingashtakam",
+    "title": "लिङ्गाष्टकम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "lingashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=229442",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=229442",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "lalita-sahasranama",
+    "title": "ललितासहस्रनामस्तोत्रम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "lalita-sahasranama.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=38076",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=38076",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "sri-sukta",
+    "title": "श्रीसूक्तम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "सूक्त",
+    "format": "plain-text",
+    "textFile": "sri-sukta.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=287919",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=287919",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "madhurashtakam",
+    "title": "मधुराष्टकम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "madhurashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=415340",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=415340",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "dakshinamurti-stotra",
+    "title": "दक्षिणामूर्तिस्तोत्रम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "dakshinamurti-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=31234",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=31234",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "annapurna-ashtakam",
+    "title": "अन्नपूर्णाष्टकम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "annapurna-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=288238",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=288238",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "subrahmanya-bhujangam",
+    "title": "सुब्रह्मण्यभुजङ्गम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "subrahmanya-bhujangam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=38125",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=38125",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "ganga-ashtakam",
+    "title": "गङ्गाष्टकम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "ganga-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=90917",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=90917",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "manisha-panchakam",
+    "title": "मनीषापञ्चकम्",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "manisha-panchakam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329157",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329157",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
+    ]
+  },
+  {
+    "slug": "hari-stuti",
+    "title": "हरिस्तुतिः",
+    "author": "प्राचीन संस्कृत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "hari-stuti.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ; विकिस्रोत के उपलब्ध पाठांतर से, आधुनिक टीका शामिल नहीं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=288177",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=288177",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Ancient source text; only original verse retained."
     ]
   }
 ]
