@@ -2409,5 +2409,27 @@
       "https://sa.wikisource.org/w/index.php?oldid=54866",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
     ]
+  },
+  {
+    "slug": "vinay-patrika",
+    "title": "विनय पत्रिका · पद संग्रह",
+    "author": "गोस्वामी तुलसीदास",
+    "language": "hi",
+    "kind": "भक्ति पद",
+    "format": "numbered-poems",
+    "textFile": "vinay-patrika.txt",
+    "rightsStatus": "verified",
+    "license": "तुलसीदास का सार्वजनिक क्षेत्र का मूल पद संग्रह। पाठ संदर्भों में वर्तनी और क्रम के अंतर संभव हैं। स्कैन के कुछ पृष्ठ अशोधित हैं। आधुनिक भावार्थ शामिल नहीं है।",
+    "sourceUrl": "https://hi.wikisource.org/wiki/विषयसूची:विनय_पत्रिका.djvu",
+    "textSourceUrl": "https://smmd.in/assets/files/Vinay%20Patrika%20By%20Tulsidas/Content1.html",
+    "rightsEvidence": [
+      "https://hi.wikisource.org/wiki/विषयसूची:विनय_पत्रिका.djvu",
+      "https://commons.wikimedia.org/wiki/File:विनय_पत्रिका.djvu",
+      "https://smmd.in/assets/files/Vinay%20Patrika%20By%20Tulsidas/Content1.html",
+      "https://smmd.in/assets/files/Vinay%20Patrika%20By%20Tulsidas/Content2.html",
+      "https://smmd.in/assets/files/Vinay%20Patrika%20By%20Tulsidas/Content3.html",
+      "https://smmd.in/assets/files/Vinay%20Patrika%20By%20Tulsidas/Content4.html",
+      "https://smmd.in/assets/files/Vinay%20Patrika%20By%20Tulsidas/Content5.html"
+    ]
   }
 ]
