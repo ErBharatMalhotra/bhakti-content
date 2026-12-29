@@ -31899,5 +31899,63 @@
       "https://mr.wikisource.org/wiki/वर्ग:प्रताधिकार_मुक्त_साहित्य-भारत",
       "https://en.wikipedia.org/wiki/Wikisource:Reusing_Wikisource_content"
     ]
+  },
+  {
+    "slug": "manache-shlok-marathi",
+    "title": "मनाचे श्लोक",
+    "author": "समर्थ रामदास",
+    "language": "mr",
+    "kind": "भक्ति पद",
+    "format": "numbered-poems",
+    "textFile": "manache-shlok-marathi.txt",
+    "rightsStatus": "verified",
+    "sourceWiki": "mr",
+    "license": "परंपरागत मराठी मूल पाठ। विकिस्रोत के पाठ में पाठांतर संभव हैं।",
+    "sourceUrl": "https://mr.wikisource.org/w/index.php?oldid=227113",
+    "rightsEvidence": [
+      "https://mr.wikisource.org/w/index.php?oldid=227113",
+      "https://mr.wikisource.org/wiki/मनाचे श्लोक",
+      "https://en.wikipedia.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ],
+    "poemLabel": "श्लोक",
+    "stablePoemIds": true
+  },
+  {
+    "slug": "changdev-pasashti",
+    "title": "चांगदेव पासष्टी",
+    "author": "संत ज्ञानेश्वर",
+    "language": "mr",
+    "kind": "भक्ति पद",
+    "format": "numbered-poems",
+    "textFile": "changdev-pasashti.txt",
+    "rightsStatus": "verified",
+    "sourceWiki": "mr",
+    "license": "परंपरागत मराठी मूल पाठ। विकिस्रोत के पाठ में पाठांतर संभव हैं।",
+    "sourceUrl": "https://mr.wikisource.org/w/index.php?oldid=150616",
+    "rightsEvidence": [
+      "https://mr.wikisource.org/w/index.php?oldid=150616",
+      "https://mr.wikisource.org/wiki/चांगदेव पासष्टी",
+      "https://en.wikipedia.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ],
+    "poemLabel": "ओवी",
+    "stablePoemIds": true
+  },
+  {
+    "slug": "karunashtake-marathi",
+    "title": "करुणाष्टके",
+    "author": "समर्थ रामदास",
+    "language": "mr",
+    "kind": "भक्ति पद",
+    "format": "plain-text",
+    "textFile": "karunashtake-marathi.txt",
+    "rightsStatus": "verified",
+    "sourceWiki": "mr",
+    "license": "परंपरागत मराठी मूल पाठ। विकिस्रोत के पाठ में पाठांतर संभव हैं।",
+    "sourceUrl": "https://mr.wikisource.org/w/index.php?oldid=180756",
+    "rightsEvidence": [
+      "https://mr.wikisource.org/w/index.php?oldid=180756",
+      "https://mr.wikisource.org/wiki/करुणाष्टके",
+      "https://en.wikipedia.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
   }
 ]
