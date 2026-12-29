@@ -422,5 +422,664 @@
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
       "Ancient source text; only original verse retained."
     ]
+  },
+  {
+    "slug": "gutenberg-9000",
+    "title": "Sri Vishnu Sahasranaamam · ITRANS लिप्यंतरण",
+    "author": "Unknown",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-9000.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/9000",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/9000",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Unknown"
+    ],
+    "sourceSha256": "457ef7d6a794a669cd9a3dfca20764af52dba1be4ae6eb96cbbbf2430e2d4716",
+    "bodyStart": "auM suklaambaradharam"
+  },
+  {
+    "slug": "gutenberg-3283",
+    "title": "The Upanishads",
+    "author": "Paramananda, Swami, 1884-1940 [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-3283.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/3283",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/3283",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Paramananda, Swami, 1884-1940 [Translator]"
+    ],
+    "sourceSha256": "2ffc941173d8fd10c16eea7bfb4ab2ace13cf9e734228c71f367402f9236aa46"
+  },
+  {
+    "slug": "gutenberg-7169",
+    "title": "Mârkandeya Purâna, Books VII and VIII",
+    "author": "Wortham, B. Hale [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-7169.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/7169",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/7169",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Wortham, B. Hale [Translator]"
+    ],
+    "sourceSha256": "a3d9b4b5e6fced20b946a237d782693218520996d2d0d48eca1083c6a9436eee"
+  },
+  {
+    "slug": "gutenberg-39442",
+    "title": "A Study of the Bhâgavata Purâna; or, Esoteric Hinduism",
+    "author": "Pürnendu Narayana Sinha [Editor]",
+    "language": "en",
+    "kind": "ऐतिहासिक अध्ययन",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-39442.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/39442",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/39442",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Pürnendu Narayana Sinha [Editor]"
+    ],
+    "sourceSha256": "681876183d32fc0a850c97ad631f0bd812e0bbc3d061a495038ff5ca0e473100"
+  },
+  {
+    "slug": "gutenberg-57265",
+    "title": "The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam",
+    "author": "Valmiki; Dutt, Manmatha Nath, 1855-1912 [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "numbered-sections",
+    "textFile": "gutenberg-57265.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/57265",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/57265",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Dutt, Manmatha Nath, 1855-1912 [Translator]"
+    ],
+    "sourceSha256": "20f1d6b2f1ff91705ce06061f0d644f2f7c3a174b87f8672411a403c211452d7"
+  },
+  {
+    "slug": "gutenberg-57826",
+    "title": "The Rāmāyana, Volume 2. Āranya, Kishkindhā, and Sundara Kāndam",
+    "author": "Valmiki; Dutt, Manmatha Nath, 1855-1912 [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "numbered-sections",
+    "textFile": "gutenberg-57826.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/57826",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/57826",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Dutt, Manmatha Nath, 1855-1912 [Translator]"
+    ],
+    "sourceSha256": "42a43c76ad389d01908803b675c9f5278368b321fbb7f39ca4d1a3469726278d"
+  },
+  {
+    "slug": "gutenberg-60188",
+    "title": "The Rāmāyana, Volume 3. Yuddhakāndam",
+    "author": "Valmiki; Dutt, Manmatha Nath, 1855-1912 [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "numbered-sections",
+    "textFile": "gutenberg-60188.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/60188",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/60188",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Dutt, Manmatha Nath, 1855-1912 [Translator]"
+    ],
+    "sourceSha256": "93a2df7e169ce4764c5caf73db43b7f77f530911452ff91aec17272efe031eec"
+  },
+  {
+    "slug": "gutenberg-62496",
+    "title": "The Rāmāyana, Volume 4. Uttara Kānda",
+    "author": "Valmiki; Dutt, Manmatha Nath, 1855-1912 [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "numbered-sections",
+    "textFile": "gutenberg-62496.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/62496",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/62496",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Dutt, Manmatha Nath, 1855-1912 [Translator]"
+    ],
+    "sourceSha256": "49f2c66f4a30ca690575fd78d17c6ccd18ca0123a70f61b6bb11d4e8277da082"
+  },
+  {
+    "slug": "gutenberg-61937",
+    "title": "A Prose English Translation of Harivamsha",
+    "author": "Dutt, Manmatha Nath, 1855-1912 [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-61937.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/61937",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/61937",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Dutt, Manmatha Nath, 1855-1912 [Translator]"
+    ],
+    "sourceSha256": "cb5d44b5eaff0847b2d4aee95347fb3258f9091fd220b6344293fa826afbf3bc"
+  },
+  {
+    "slug": "gutenberg-71326",
+    "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)",
+    "author": "Valmiki; Mitra, Viharilala [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "section-sections",
+    "textFile": "gutenberg-71326.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/71326",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/71326",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Mitra, Viharilala [Translator]"
+    ],
+    "sourceSha256": "3fca16e9ab6f36756e13705ba3fe2e29b2081dada2061b5960996a472beb9906",
+    "bodyHeading": "DIVINE ADORATION"
+  },
+  {
+    "slug": "gutenberg-71063",
+    "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)",
+    "author": "Valmiki; Mitra, Viharilala [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-71063.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/71063",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/71063",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Mitra, Viharilala [Translator]"
+    ],
+    "sourceSha256": "7112fa28a5f4f845b0a8ec9b71ffcf0430683aeb7d7ad51cb628021bd6e5b98d",
+    "bodyHeading": "DESCRIPTION OF SINDHU’S DOMINIONS."
+  },
+  {
+    "slug": "gutenberg-71064",
+    "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)",
+    "author": "Valmiki; Mitra, Viharilala [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-71064.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/71064",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/71064",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Mitra, Viharilala [Translator]"
+    ],
+    "sourceSha256": "32bf8e1b2eda8ae3da43b93db9cce7291d1277557956df49ebe8eca3e970fbc7",
+    "bodyHeading": "JANYA-JANI-NIRÚPANA."
+  },
+  {
+    "slug": "gutenberg-71095",
+    "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)",
+    "author": "Valmiki; Mitra, Viharilala [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-71095.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/71095",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/71095",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Mitra, Viharilala [Translator]"
+    ],
+    "sourceSha256": "ba33da5749169979207971c2a5b104795682d20db3d242754375cd7c10bc1b9c",
+    "bodyHeading": "QUIESCENCE OF UDDÁLAKA."
+  },
+  {
+    "slug": "gutenberg-46531",
+    "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)",
+    "author": "Valmiki; Mitra, Viharilala [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-46531.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/46531",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/46531",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Mitra, Viharilala [Translator]"
+    ],
+    "sourceSha256": "7a2f115236640e237b3f35d2507c23699b84958690158b40a2280e90872bcd9c",
+    "bodyHeading": "DESCRIPTION OF THE EVENING AND BREAKING"
+  },
+  {
+    "slug": "gutenberg-71248",
+    "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)",
+    "author": "Valmiki; Mitra, Viharilala [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-71248.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/71248",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/71248",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Mitra, Viharilala [Translator]"
+    ],
+    "sourceSha256": "44aadde794cca5c5dba8468dfc024feca59557424c5a02b21a5dc407ca2295fc",
+    "bodyHeading": "ON UNINTENTIONAL ACTS AND ACTIONS."
+  },
+  {
+    "slug": "gutenberg-71249",
+    "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)",
+    "author": "Valmiki; Mitra, Viharilala [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-71249.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/71249",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/71249",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Valmiki; Mitra, Viharilala [Translator]"
+    ],
+    "sourceSha256": "a7003f77be8fc6bf68186c90161459bd4474dcf49d0c014b7c79ecbede1117fe",
+    "bodyHeading": "INVALIDATION OF THE DOCTRINE OF CAUSE AND EFFECT."
+  },
+  {
+    "slug": "gutenberg-74050",
+    "title": "The Prem sagur",
+    "author": "Caturbhujamisra, active 17th century; Hollings, W. (William), 1810-1857 [Translator]; Lallu Lal, 1763-1825 [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-74050.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/74050",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/74050",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Caturbhujamisra, active 17th century; Hollings, W. (William), 1810-1857 [Translator]; Lallu Lal, 1763-1825 [Translator]"
+    ],
+    "sourceSha256": "99daa27e85cf9014a1a27f51971997ce915e97b66827cef42cc6922523a03872"
+  },
+  {
+    "slug": "gutenberg-40588",
+    "title": "The Kathá Sarit Ságara; or, Ocean of the Streams of Story",
+    "author": "Somadeva Bhatta, active 11th century; Tawney, C. H. (Charles Henry), 1838-1922 [Translator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-40588.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/40588",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/40588",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Somadeva Bhatta, active 11th century; Tawney, C. H. (Charles Henry), 1838-1922 [Translator]"
+    ],
+    "sourceSha256": "39bed781db08647f54fd6f4218ec705cf805d0910efbf24d7ce32c4e18dd4059"
+  },
+  {
+    "slug": "gutenberg-41563",
+    "title": "A History of Sanskrit Literature",
+    "author": "Macdonell, Arthur Anthony, 1854-1930",
+    "language": "en",
+    "kind": "ऐतिहासिक अध्ययन",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-41563.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/41563",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/41563",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Macdonell, Arthur Anthony, 1854-1930"
+    ],
+    "sourceSha256": "2e29684c98dcd11fbc0291cfe5171a0029c4a881bbae2dba5794ba71a902118c"
+  },
+  {
+    "slug": "gutenberg-22885",
+    "title": "Hindu gods and heroes",
+    "author": "Barnett, Lionel D. (Lionel David), 1871-1960",
+    "language": "en",
+    "kind": "ऐतिहासिक अध्ययन",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-22885.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/22885",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/22885",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Barnett, Lionel D. (Lionel David), 1871-1960"
+    ],
+    "sourceSha256": "19e454c4e0e32b2883128ecd5177046b18baaaf50549dcd7d253d2ea5a39064c"
+  },
+  {
+    "slug": "gutenberg-43681",
+    "title": "The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)",
+    "author": "Crooke, William, 1848-1923",
+    "language": "en",
+    "kind": "ऐतिहासिक अध्ययन",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-43681.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/43681",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/43681",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Crooke, William, 1848-1923"
+    ],
+    "sourceSha256": "6c15e3526d87c812513b55a0341eefa6febb6889e590926202f828cb05628db9",
+    "bodyHeading": "THE GODLINGS OF NATURE."
+  },
+  {
+    "slug": "gutenberg-43682",
+    "title": "The Popular Religion and Folk-Lore of Northern India, Vol. 2 (of 2)",
+    "author": "Crooke, William, 1848-1923",
+    "language": "en",
+    "kind": "ऐतिहासिक अध्ययन",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-43682.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/43682",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/43682",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Crooke, William, 1848-1923"
+    ],
+    "sourceSha256": "65db24191bc053fb41aad51a8020b2d66857337518e78e3399c161dad050bc67",
+    "bodyHeading": "THE EVIL EYE AND THE SCARING OF GHOSTS"
+  },
+  {
+    "slug": "gutenberg-23245",
+    "title": "Ancient Ballads and Legends of Hindustan",
+    "author": "Dutt, Toru, 1856-1877; Gosse, Edmund, 1849-1928 [Author of introduction, etc.]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-23245.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/23245",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/23245",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Dutt, Toru, 1856-1877; Gosse, Edmund, 1849-1928 [Author of introduction, etc.]"
+    ],
+    "sourceSha256": "a9371ba70677538049aade7e94f33327dec0ca49ca42296042a81e2e5914b27e"
+  },
+  {
+    "slug": "gutenberg-11310",
+    "title": "Hindu Tales from the Sanskrit",
+    "author": "S. M. Mitra (translation); Mrs. Arthur Bell (adaptation)",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-11310.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/11310",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/11310",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: D'Anvers, N., 1844-1933 [Editor]; Mitra, Siddha Mohana, 1856-1925 [Translator]"
+    ],
+    "sourceSha256": "3fa083505719904e15c6d6dfd16330598b2f1526fc8c9cad7e40558fc077d2d1"
+  },
+  {
+    "slug": "gutenberg-34125",
+    "title": "The Sarva-Darsana-Samgraha Or, Review of the Different Systems of Hindu Philosophy",
+    "author": "Madhava, -1386; Cowell, Edward B. (Edward Byles), 1826-1903 [Translator]; Gough, Archibald Edward, 1845- [Translator]",
+    "language": "en",
+    "kind": "ऐतिहासिक अध्ययन",
+    "format": "chapter-sections",
+    "textFile": "gutenberg-34125.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/34125",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/34125",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Madhava, -1386; Cowell, Edward B. (Edward Byles), 1826-1903 [Translator]; Gough, Archibald Edward, 1845- [Translator]"
+    ],
+    "sourceSha256": "af110f0c35a721d53f784a00d3ea79618a0de6908114efd6ba3c08707538cdcc",
+    "bodyHeading": "THE CHÁRVÁKA SYSTEM."
+  },
+  {
+    "slug": "gutenberg-2526",
+    "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+    "author": "Patañjali; Johnston, Charles, 1867-1931 [Editor]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-2526.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/2526",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/2526",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Patañjali; Johnston, Charles, 1867-1931 [Editor]"
+    ],
+    "sourceSha256": "8993f37c71c83095c46f3355aa4c9350838b1043edf443f9653f48cd157e88f5"
+  },
+  {
+    "slug": "gutenberg-7297",
+    "title": "The Vedanta-Sutras with the Commentary by Ramanuja Sacred Books of the East, Volume 48",
+    "author": "Thibaut, G. (George), 1848-1914 [Translator]; Ramanuja, 1017-1137 [Commentator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-7297.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/7297",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/7297",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Thibaut, G. (George), 1848-1914 [Translator]; Ramanuja, 1017-1137 [Commentator]"
+    ],
+    "sourceSha256": "dde277b01b1ce3b05a88dd168e2c161ae33475be9edd822877b7b301d84b0198"
+  },
+  {
+    "slug": "gutenberg-16295",
+    "title": "The Vedanta-Sutras with the Commentary by Sankaracarya Sacred Books of the East, Volume 1",
+    "author": "Thibaut, G. (George), 1848-1914 [Translator]; Sankaracarya [Commentator]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-16295.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/16295",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/16295",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Thibaut, G. (George), 1848-1914 [Translator]; Sankaracarya [Commentator]"
+    ],
+    "sourceSha256": "64aa03c5ba0c4085be46d2a1b994f0a33010a721b7693c785d86cb0605385804"
+  },
+  {
+    "slug": "gutenberg-25965",
+    "title": "Indian Poetry Containing \"The Indian Song of Songs,\" from the Sanskrit of the Gîta Govinda of Jayadeva, Two books from \"The Iliad Of India\" (Mahábhárata), \"Proverbial Wisdom\" from the Shlokas of the Hitopadesa, and other Oriental Poems.",
+    "author": "Arnold, Edwin, Sir, 1832-1904",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-25965.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/25965",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/25965",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Arnold, Edwin, Sir, 1832-1904"
+    ],
+    "sourceSha256": "07f4ebf8120b93ef39bf59ee9a243e02aa4ac52fce0f5ab56a12a1803c3fcda4"
+  },
+  {
+    "slug": "gutenberg-7164",
+    "title": "Gitanjali",
+    "author": "Tagore, Rabindranath, 1861-1941; Yeats, W. B. (William Butler), 1865-1939 [Author of introduction, etc.]",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-7164.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/7164",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/7164",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Tagore, Rabindranath, 1861-1941; Yeats, W. B. (William Butler), 1865-1939 [Author of introduction, etc.]"
+    ],
+    "sourceSha256": "665ea9b282c0a542baafc278d79151aaa53d203a5c688b3daeddf7d908311d44"
+  },
+  {
+    "slug": "gutenberg-13268",
+    "title": "Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala",
+    "author": "Wilson, Epiphanius, 1845-1916 [Commentator]; Dutt, Toru, 1856-1877; Kālidāsa; Valmiki; Arnold, Edwin, Sir, 1832-1904 [Translator]; Griffith, Ralph T. H. (Ralph Thomas Hotchkin), 1826-1906 [Translator]; Monier-Williams, Monier, Sir, 1819-1899 [Translator]",
+    "language": "en",
+    "kind": "ऐतिहासिक अध्ययन",
+    "format": "gutenberg-groups",
+    "textFile": "gutenberg-13268.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition or traditional text distributed under Project Gutenberg terms; see source for jurisdiction.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/13268",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/13268",
+      "https://www.gutenberg.org/policy/license.html",
+      "Project Gutenberg historical edition; catalog attribution: Wilson, Epiphanius, 1845-1916 [Commentator]; Dutt, Toru, 1856-1877; Kālidāsa; Valmiki; Arnold, Edwin, Sir, 1832-1904 [Translator]; Griffith, Ralph T. H. (Ralph Thomas Hotchkin), 1826-1906 [Translator]; Monier-Williams, Monier, Sir, 1819-1899 [Translator]"
+    ],
+    "sourceSha256": "ae9ec294e01678ee4ed0e190e4412d35603dbca9040fde8e8288f3bcc3ba3691"
+  },
+  {
+    "slug": "ramcharitmanas-1925-proofread-selection",
+    "title": "रामचरितमानस · जाँचे गए स्कैन पृष्ठों से मूल पदों का चयन",
+    "author": "गोस्वामी तुलसीदास",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "page-groups",
+    "textFile": "ramcharitmanas-1925-proofread-selection.txt",
+    "rightsStatus": "verified",
+    "license": "मूल तुलसीदास पदों का चयन। 1925 संस्करण की आधुनिक व्याख्या और अप्रमाणित स्कैन पृष्ठ शामिल नहीं हैं। पाठांतर और लिप्यंतरण त्रुटियाँ संभव हैं।",
+    "sourceUrl": "https://hi.wikisource.org/wiki/Index:रामचरितमानस.pdf",
+    "rightsEvidence": [
+      "https://hi.wikisource.org/wiki/Index:रामचरितमानस.pdf",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Original works of Tulsidas; only original verse blocks from proofread pages."
+    ]
+  },
+  {
+    "slug": "bhagavad-gita-original-sanskrit",
+    "title": "श्रीमद्भगवद्गीता · मूल संस्कृत",
+    "author": "महाभारत परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "bhagavad-gita-original-sanskrit.txt",
+    "sourceWiki": "sa",
+    "verseAnchors": true,
+    "chapterTitles": [
+      "अर्जुनविषादयोगः",
+      "साङ्ख्ययोगः",
+      "कर्मयोगः",
+      "ज्ञानकर्मसंन्यासयोगः",
+      "कर्मसंन्यासयोगः",
+      "आत्मसंयमयोगः",
+      "ज्ञानविज्ञानयोगः",
+      "अक्षरब्रह्मयोगः",
+      "राजविद्याराजगुह्ययोगः",
+      "विभूतियोगः",
+      "विश्वरूपदर्शनयोगः",
+      "भक्तियोगः",
+      "क्षेत्रक्षेत्रज्ञविभागयोगः",
+      "गुणत्रयविभागयोगः",
+      "पुरुषोत्तमयोगः",
+      "दैवासुरसम्पद्विभागयोगः",
+      "श्रद्धात्रयविभागयोगः",
+      "मोक्षसंन्यासयोगः"
+    ],
+    "rightsStatus": "verified",
+    "license": "प्राचीन मूल संस्कृत पाठ। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं।",
+    "sourceUrl": "https://sa.wikisource.org/wiki/भगवद्गीता",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/भगवद्गीता",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Original Sanskrit verses; source revisions are linked in each chapter."
+    ]
+  },
+  {
+    "slug": "kabir-granthavali-selection",
+    "title": "कबीर ग्रंथावली · चयनित पद और साखियाँ",
+    "author": "कबीर के नाम से संकलित मूल पद",
+    "language": "hi",
+    "kind": "भक्ति पद",
+    "format": "page-groups",
+    "textFile": "kabir-granthavali-selection.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत कबीर पदों का चयन। आधुनिक भावार्थ शामिल नहीं हैं। पाठांतर और लिप्यंतरण त्रुटियाँ संभव हैं।",
+    "sourceUrl": "https://hi.wikisource.org/wiki/Index:Kabir_Granthavali.pdf",
+    "rightsEvidence": [
+      "https://hi.wikisource.org/wiki/Index:Kabir_Granthavali.pdf",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Original historical verses from proofread scan pages; modern commentary excluded."
+    ]
+  },
+  {
+    "slug": "kavitavali-selection",
+    "title": "कवितावली · चयनित मूल छंद",
+    "author": "गोस्वामी तुलसीदास",
+    "language": "hi",
+    "kind": "भक्ति पद",
+    "format": "page-groups",
+    "textFile": "kavitavali-selection.txt",
+    "rightsStatus": "verified",
+    "license": "तुलसीदास के मूल छंदों का चयन। आधुनिक टीका शामिल नहीं है। पाठांतर और लिप्यंतरण त्रुटियाँ संभव हैं।",
+    "sourceUrl": "https://hi.wikisource.org/wiki/Index:कवितावली.pdf",
+    "rightsEvidence": [
+      "https://hi.wikisource.org/wiki/Index:कवितावली.pdf",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
+      "Original Tulsidas verse from proofread scan pages."
+    ]
   }
 ]
