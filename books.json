@@ -1095,7 +1095,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=334325",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "navagraha-stotram",
@@ -1110,7 +1111,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=409357",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "bhavanyashtakam",
@@ -1125,7 +1127,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=35918",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "rama-raksha-stotram",
@@ -1140,7 +1143,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=403980",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "ardhanarishvara-stotram",
@@ -1155,7 +1159,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=180884",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "ardhanarishvara-ashtakam",
@@ -1170,7 +1175,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=180905",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "shiva-panchakshara-stotram",
@@ -1185,7 +1191,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=118264",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "kanakadhara-stotram",
@@ -1200,7 +1207,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=399053",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "kalabhairava-ashtakam",
@@ -1215,7 +1223,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=56881",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "argala-stotram",
@@ -1230,7 +1239,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=305095",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "kilaka-stotram",
@@ -1245,7 +1255,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=305048",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "karpuradi-stotram",
@@ -1260,7 +1271,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=410796",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   },
   {
     "slug": "amba-stotram-vivekananda",
@@ -1275,6 +1287,7 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=91590",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "format": "plain-text"
   }
 ]
