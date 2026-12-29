@@ -1081,5 +1081,200 @@
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content",
       "Original Tulsidas verse from proofread scan pages."
     ]
+  },
+  {
+    "slug": "devi-aparadha-kshamapana",
+    "title": "देव्यपराधक्षमापनस्तोत्रम्",
+    "author": "आदि शंकराचार्य (परंपरागत नाम से प्रचलित)",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "devi-aparadha-kshamapana.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=334325",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=334325",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "navagraha-stotram",
+    "title": "नवग्रहस्तोत्रम्",
+    "author": "वेदव्यास के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "navagraha-stotram.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=409357",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=409357",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "bhavanyashtakam",
+    "title": "भवान्यष्टकम्",
+    "author": "आदि शंकराचार्य के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "bhavanyashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=35918",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=35918",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "rama-raksha-stotram",
+    "title": "रामरक्षास्तोत्रम्",
+    "author": "बुधकौशिक के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "rama-raksha-stotram.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=403980",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=403980",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "ardhanarishvara-stotram",
+    "title": "अर्धनारीश्वरस्तोत्रम्",
+    "author": "आदि शंकराचार्य के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "ardhanarishvara-stotram.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=180884",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=180884",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "ardhanarishvara-ashtakam",
+    "title": "अर्धनारीश्वराष्टकम्",
+    "author": "उपमन्यु के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "ardhanarishvara-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=180905",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=180905",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "shiva-panchakshara-stotram",
+    "title": "श्रीशिवपञ्चाक्षरस्तोत्रम्",
+    "author": "आदि शंकराचार्य के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "shiva-panchakshara-stotram.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=118264",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=118264",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "kanakadhara-stotram",
+    "title": "कनकधारास्तोत्रम्",
+    "author": "आदि शंकराचार्य के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "kanakadhara-stotram.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=399053",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=399053",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "kalabhairava-ashtakam",
+    "title": "कालभैरवाष्टकम्",
+    "author": "आदि शंकराचार्य के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "kalabhairava-ashtakam.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=56881",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=56881",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "argala-stotram",
+    "title": "अर्गलास्तोत्रम्",
+    "author": "देवीमाहात्म्य परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "argala-stotram.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=305095",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=305095",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "kilaka-stotram",
+    "title": "कीलकस्तोत्रम्",
+    "author": "देवीमाहात्म्य परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "kilaka-stotram.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=305048",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=305048",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "karpuradi-stotram",
+    "title": "कर्पूरादिस्तोत्रम्",
+    "author": "महाकालसंहिता परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "karpuradi-stotram.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=410796",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=410796",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "amba-stotram-vivekananda",
+    "title": "अम्बास्तोत्रम् - स्वामी विवेकानन्द",
+    "author": "स्वामी विवेकानन्द",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "textFile": "amba-stotram-vivekananda.txt",
+    "rightsStatus": "verified",
+    "license": "प्राचीन अथवा सार्वजनिक क्षेत्र का मूल संस्कृत पाठ। आधुनिक टीका शामिल नहीं है। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=91590",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=91590",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
   }
 ]
