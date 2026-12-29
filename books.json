@@ -2009,5 +2009,405 @@
       "https://sa.wikisource.org/w/index.php?oldid=58165",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
     ]
+  },
+  {
+    "slug": "atharvashikha-upanishad",
+    "title": "अथर्वशिखउपनिषद्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "atharvashikha-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=230009",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=230009",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "annapurna-upanishad",
+    "title": "अन्नपूर्णोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "annapurna-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=399924",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=399924",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "atma-upanishad",
+    "title": "आत्मोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "atma-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100756",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100756",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "ganapati-atharvashirsha-upanishad",
+    "title": "गणपत्यथर्वशीर्षोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "ganapati-atharvashirsha-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100769",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100769",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "gopala-tapini-upanishad",
+    "title": "गोपालतापिन्युपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "gopala-tapini-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=352035",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=352035",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "parabrahma-upanishad",
+    "title": "परब्रह्मोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "parabrahma-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100758",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100758",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "pashupata-brahma-upanishad",
+    "title": "पाशुपतब्रह्मोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "pashupata-brahma-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=140502",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=140502",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "bhavana-upanishad",
+    "title": "भावोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "bhavana-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=413300",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=413300",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "rama-rahasya-upanishad",
+    "title": "रामरहस्योपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "rama-rahasya-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=408336",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=408336",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "shandilya-upanishad",
+    "title": "शाण्डिल्योपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "shandilya-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=415393",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=415393",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "sita-upanishad",
+    "title": "सीतोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "sita-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं। स्रोत के वैदिक संकेत यथावत हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=330475",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=330475",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "shiva-mahimna-stotra",
+    "title": "श्रीशिवमहिमास्तोत्रम्",
+    "author": "पुष्पदन्त के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "shiva-mahimna-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=40743",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=40743",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "vedasara-shiva-stotra",
+    "title": "वेदसारशिवस्तोत्रम्",
+    "author": "आदि शंकराचार्य के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "vedasara-shiva-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=38036",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=38036",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "sharada-bhujanga-stotra",
+    "title": "शारदाभुजङ्गस्तोत्रम्",
+    "author": "आदि शंकराचार्य के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sharada-bhujanga-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=38055",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=38055",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "venkatesha-karavalamba",
+    "title": "श्रीवेंकटेशकरावलम्बस्तोत्रम्",
+    "author": "परंपरागत स्तोत्र",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "venkatesha-karavalamba.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=33728",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=33728",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "gopala-vimshati",
+    "title": "गोपालविंशतिस्तोत्रम्",
+    "author": "वेदान्त देशिक के नाम से प्रचलित",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "gopala-vimshati.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37863",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37863",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "gayatri-sahasranama-devi-bhagavata",
+    "title": "गायत्रीसहस्रनामस्तोत्रम् (देवीभागवतम्)",
+    "author": "देवीभागवत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "gayatri-sahasranama-devi-bhagavata.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=56857",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=56857",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "vishnu-sahasranamavali",
+    "title": "श्रीविष्णुसहस्रनामावलिः",
+    "author": "महाभारत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "vishnu-sahasranamavali.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=180882",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=180882",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "vishnu-shodasha-nama",
+    "title": "श्रीविष्णो: षोडशनामस्तोत्रम्",
+    "author": "परंपरागत स्तोत्र",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "vishnu-shodasha-nama.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=404353",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=404353",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "jatayu-rama-stotra",
+    "title": "जटायुकृतरामस्तोत्रम्",
+    "author": "रामायण परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "jatayu-rama-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=92913",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=92913",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "dattatreya-narada-purana",
+    "title": "दत्तात्रेयस्तोत्रम् (नारदपुराणम्)",
+    "author": "नारदपुराण परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "dattatreya-narada-purana.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=93240",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=93240",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "gopala-stotra",
+    "title": "गोपालस्तोत्रम्",
+    "author": "परंपरागत स्तोत्र",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "gopala-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=92894",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=92894",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "nrisimha-stotra",
+    "title": "नृसिंहस्तोत्रम्",
+    "author": "भागवत परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "nrisimha-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=92989",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=92989",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "purusha-sukta",
+    "title": "पुरुषसूक्तम्",
+    "author": "ऋग्वेद परंपरा",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "purusha-sukta.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=417938",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=417938",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "siddhivinayaka-stotra",
+    "title": "श्रीसिद्धिविनायकस्तोत्रम्",
+    "author": "परंपरागत स्तोत्र",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "siddhivinayaka-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=54866",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=54866",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
   }
 ]
