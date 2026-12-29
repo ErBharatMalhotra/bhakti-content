@@ -31957,5 +31957,41 @@
       "https://mr.wikisource.org/wiki/करुणाष्टके",
       "https://en.wikipedia.org/wiki/Wikisource:Reusing_Wikisource_content"
     ]
+  },
+  {
+    "slug": "dasbodh-hindi-1913",
+    "title": "दासबोध · हिंदी अनुवाद (१९१३)",
+    "author": "समर्थ रामदास · माधवराव सप्रे एवं लक्ष्मीधर वाजपेयी",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "dasbodh-hindi-1913",
+    "textFile": "dasbodh-hindi-1913.txt",
+    "rightsStatus": "verified",
+    "license": "1913 Hindi translation; historical printed edition in US public domain. Local copyright laws may differ.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.321314",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.321314",
+      "https://archive.org/metadata/in.ernet.dli.2015.321314",
+      "Printed title page and publication year verified."
+    ]
+  },
+  {
+    "slug": "eknathi-bhagavat-marathi-1925",
+    "title": "एकनाथी भागवत · १९२५ संस्करण",
+    "author": "संत एकनाथ · लक्ष्मण रामचंद्र पांगारकर एवं वासुदेव लक्ष्मणशास्त्री पणशीकर",
+    "language": "mr",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "eknathi-bhagavat-marathi-1925",
+    "textFile": "eknathi-bhagavat-marathi-1925.txt",
+    "rightsStatus": "verified",
+    "license": "1925 Marathi edition; historical printed edition in US public domain. Local copyright laws may differ.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.546405",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.546405",
+      "https://archive.org/metadata/in.ernet.dli.2015.546405",
+      "Printed title page and publication year verified."
+    ]
   }
 ]
