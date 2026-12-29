@@ -31236,5 +31236,73 @@
       "https://archive.org/details/in.ernet.dli.2015.513509",
       "https://archive.org/metadata/in.ernet.dli.2015.513509"
     ]
+  },
+  {
+    "slug": "taittiriya-sayana-part-5-1902",
+    "title": "तैत्तिरीय संहिता · सायण भाष्य · भाग ५",
+    "author": "सायणाचार्य · संपादक काशीनाथ शास्त्री आगाशे",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-sayana-part-5-1902",
+    "textFile": "taittiriya-sayana-part-5-1902.txt",
+    "rightsStatus": "verified",
+    "license": "आनन्दाश्रम संस्कृत ग्रन्थावली ४२ का 1902 का मुद्रित संस्करण। मूल संहिता एवं पारंपरिक भाष्य का स्कैन।",
+    "sourceUrl": "https://archive.org/details/india.history.resource.117523",
+    "rightsEvidence": [
+      "https://archive.org/details/india.history.resource.117523",
+      "https://archive.org/metadata/india.history.resource.117523"
+    ]
+  },
+  {
+    "slug": "taittiriya-sayana-part-7-1904",
+    "title": "तैत्तिरीय संहिता · सायण भाष्य · भाग ७",
+    "author": "सायणाचार्य · संपादक काशीनाथ शास्त्री आगाशे",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-sayana-part-7-1904",
+    "textFile": "taittiriya-sayana-part-7-1904.txt",
+    "rightsStatus": "verified",
+    "license": "आनन्दाश्रम संस्कृत ग्रन्थावली ४२ का 1904 का मुद्रित संस्करण। मूल संहिता एवं पारंपरिक भाष्य का स्कैन।",
+    "sourceUrl": "https://archive.org/details/india.history.resource.117516",
+    "rightsEvidence": [
+      "https://archive.org/details/india.history.resource.117516",
+      "https://archive.org/metadata/india.history.resource.117516"
+    ]
+  },
+  {
+    "slug": "taittiriya-aranyaka-vol-2-1902",
+    "title": "तैत्तिरीय आरण्यक · भट्टभास्कर भाष्य · खण्ड २",
+    "author": "भट्टभास्कर मिश्र · ए. महादेव शास्त्री एवं के. रंगाचार्य",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-aranyaka-vol-2-1902",
+    "textFile": "taittiriya-aranyaka-vol-2-1902.txt",
+    "rightsStatus": "verified",
+    "license": "मैसूर सरकारी मुद्रणालय का १९०२ संस्करण। मूल स्कैन उपलब्ध है।",
+    "sourceUrl": "https://archive.org/details/ksu.a125.taittiriyaaranya0000amah",
+    "rightsEvidence": [
+      "https://archive.org/details/ksu.a125.taittiriyaaranya0000amah",
+      "https://archive.org/metadata/ksu.a125.taittiriyaaranya0000amah"
+    ]
+  },
+  {
+    "slug": "taittiriya-aranyaka-vol-3-1902",
+    "title": "तैत्तिरीय आरण्यक · भट्टभास्कर भाष्य · खण्ड ३",
+    "author": "भट्टभास्कर मिश्र · ए. महादेव शास्त्री एवं के. रंगाचार्य",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-aranyaka-vol-3-1902",
+    "textFile": "taittiriya-aranyaka-vol-3-1902.txt",
+    "rightsStatus": "verified",
+    "license": "मैसूर सरकारी मुद्रणालय का १९०२ संस्करण। मूल स्कैन उपलब्ध है।",
+    "sourceUrl": "https://archive.org/details/ksu.a-99.taittiriyaaranya0000amah",
+    "rightsEvidence": [
+      "https://archive.org/details/ksu.a-99.taittiriyaaranya0000amah",
+      "https://archive.org/metadata/ksu.a-99.taittiriyaaranya0000amah"
+    ]
   }
 ]
