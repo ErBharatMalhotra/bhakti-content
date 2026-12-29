@@ -6861,5 +6861,21 @@
       "https://sa.wikisource.org/wiki/महाभारतम्/स्वर्गारोहणपर्व",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
     ]
+  },
+  {
+    "slug": "aarti-sangrah-1888",
+    "title": "आरती संग्रह · १८८८",
+    "author": "वासुदेव मोरेश्वर पोतदार · संपादक",
+    "language": "mr",
+    "kind": "आरती",
+    "format": "facsimile",
+    "scanDirectory": "aarti-sangrah-1888",
+    "textFile": "aarti-sangrah-1888.txt",
+    "rightsStatus": "verified",
+    "license": "१८८८ का तीसरा संस्करण। मूल मराठी आरतियों का सार्वजनिक क्षेत्र में उपलब्ध स्कैन। पाठ चित्र रूप में है।",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:आरती-संग्रह.pdf",
+    "rightsEvidence": [
+      "https://commons.wikimedia.org/wiki/File:आरती-संग्रह.pdf"
+    ]
   }
 ]
