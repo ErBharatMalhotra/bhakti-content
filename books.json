@@ -32043,5 +32043,37 @@
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.343234"
     ]
+  },
+  {
+    "slug": "sankshipt-sursagar-beni-prasad",
+    "title": "संक्षिप्त सूरसागर · बेनीप्रसाद संस्करण",
+    "author": "सूरदास · संपादक प्रोफेसर बेनीप्रसाद",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sankshipt-sursagar-beni-prasad",
+    "textFile": "sankshipt-sursagar-beni-prasad.txt",
+    "rightsStatus": "verified",
+    "license": "बीसवीं सदी का ऐतिहासिक द्वितीय संस्करण। शीर्षक पृष्ठ और डिजिटल लाइब्रेरी रिकॉर्ड से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन; स्थानीय कानून भिन्न हो सकते हैं।",
+    "sourceUrl": "https://archive.org/details/SP7118SankshiptSurSagarByProfBeniPrasad1929IndianPressLtd",
+    "rightsEvidence": [
+      "https://archive.org/details/SP7118SankshiptSurSagarByProfBeniPrasad1929IndianPressLtd"
+    ]
+  },
+  {
+    "slug": "ramchandrika-satik-naval-kishore",
+    "title": "रामचन्द्रिका सटीक · नवलकिशोर प्रेस",
+    "author": "कविवर केशवदास",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ramchandrika-satik-naval-kishore",
+    "textFile": "ramchandrika-satik-naval-kishore.txt",
+    "rightsStatus": "verified",
+    "license": "ऐतिहासिक मुद्रित संस्करण, १९१५। शीर्षक पृष्ठ और डिजिटल लाइब्रेरी रिकॉर्ड से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन; स्थानीय कानून भिन्न हो सकते हैं।",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.446875",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.446875"
+    ]
   }
 ]
