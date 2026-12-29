@@ -31272,6 +31272,91 @@
     ]
   },
   {
+    "slug": "taittiriya-aranyaka-vol-1-1900",
+    "title": "तैत्तिरीय आरण्यक · भट्टभास्कर भाष्य · खण्ड १",
+    "author": "भट्टभास्कर मिश्र · ए. महादेव शास्त्री एवं के. रंगाचार्य",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-aranyaka-vol-1-1900",
+    "textFile": "taittiriya-aranyaka-vol-1-1900.txt",
+    "rightsStatus": "verified",
+    "license": "Government Oriental Library, Mysore, 1900 का मूल मुद्रित संस्करण।",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.553767",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.553767",
+      "https://archive.org/metadata/in.ernet.dli.2015.553767"
+    ]
+  },
+  {
+    "slug": "taittiriya-brahmana-ashtaka-1-1908",
+    "title": "तैत्तिरीय ब्राह्मण · भट्टभास्कर भाष्य · अष्टक १",
+    "author": "भट्टभास्कर मिश्र · ए. महादेव शास्त्री",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-brahmana-ashtaka-1-1908",
+    "textFile": "taittiriya-brahmana-ashtaka-1-1908.txt",
+    "rightsStatus": "verified",
+    "license": "Government Oriental Library, Mysore, 1908 का मूल मुद्रित संस्करण।",
+    "sourceUrl": "https://archive.org/details/ksu.a136.taittiriyabrahma0000amah",
+    "rightsEvidence": [
+      "https://archive.org/details/ksu.a136.taittiriyabrahma0000amah",
+      "https://archive.org/metadata/ksu.a136.taittiriyabrahma0000amah"
+    ]
+  },
+  {
+    "slug": "taittiriya-brahmana-ashtaka-2-1921",
+    "title": "तैत्तिरीय ब्राह्मण · भट्टभास्कर एवं सायण भाष्य · अष्टक २",
+    "author": "भट्टभास्कर मिश्र · सायण · संपादक आर. शामा शास्त्री",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-brahmana-ashtaka-2-1921",
+    "textFile": "taittiriya-brahmana-ashtaka-2-1921.txt",
+    "rightsStatus": "verified",
+    "license": "Government Oriental Library, Mysore, 1921 का मूल मुद्रित संस्करण।",
+    "sourceUrl": "https://archive.org/details/ksu.a118.taittiriyabrahma0000ashtaka-ii",
+    "rightsEvidence": [
+      "https://archive.org/details/ksu.a118.taittiriyabrahma0000ashtaka-ii",
+      "https://archive.org/metadata/ksu.a118.taittiriyabrahma0000ashtaka-ii"
+    ]
+  },
+  {
+    "slug": "taittiriya-brahmana-ashtaka-3-part-1-1911",
+    "title": "तैत्तिरीय ब्राह्मण · भट्टभास्कर भाष्य · अष्टक ३ भाग १",
+    "author": "भट्टभास्कर मिश्र · ए. महादेव शास्त्री एवं एल. श्रीनिवासाचार्य",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-brahmana-ashtaka-3-part-1-1911",
+    "textFile": "taittiriya-brahmana-ashtaka-3-part-1-1911.txt",
+    "rightsStatus": "verified",
+    "license": "Government Oriental Library, Mysore, 1911 का मूल मुद्रित संस्करण।",
+    "sourceUrl": "https://archive.org/details/ksu.a143.taittiriyabrahma0000part1",
+    "rightsEvidence": [
+      "https://archive.org/details/ksu.a143.taittiriyabrahma0000part1",
+      "https://archive.org/metadata/ksu.a143.taittiriyabrahma0000part1"
+    ]
+  },
+  {
+    "slug": "taittiriya-brahmana-ashtaka-3-part-2-1913",
+    "title": "तैत्तिरीय ब्राह्मण · भट्टभास्कर भाष्य · अष्टक ३ भाग २",
+    "author": "भट्टभास्कर मिश्र · ए. महादेव शास्त्री एवं एल. श्रीनिवासाचार्य",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-brahmana-ashtaka-3-part-2-1913",
+    "textFile": "taittiriya-brahmana-ashtaka-3-part-2-1913.txt",
+    "rightsStatus": "verified",
+    "license": "Government Oriental Library, Mysore, 1913 का मूल मुद्रित संस्करण।",
+    "sourceUrl": "https://archive.org/details/ksu.a128.taittiriyabrahma0000amah",
+    "rightsEvidence": [
+      "https://archive.org/details/ksu.a128.taittiriyabrahma0000amah",
+      "https://archive.org/metadata/ksu.a128.taittiriyabrahma0000amah"
+    ]
+  },
+  {
     "slug": "taittiriya-aranyaka-vol-2-1902",
     "title": "तैत्तिरीय आरण्यक · भट्टभास्कर भाष्य · खण्ड २",
     "author": "भट्टभास्कर मिश्र · ए. महादेव शास्त्री एवं के. रंगाचार्य",
@@ -31303,6 +31388,23 @@
     "rightsEvidence": [
       "https://archive.org/details/ksu.a-99.taittiriyaaranya0000amah",
       "https://archive.org/metadata/ksu.a-99.taittiriyaaranya0000amah"
+    ]
+  },
+  {
+    "slug": "taittiriya-sayana-part-6-1903",
+    "title": "तैत्तिरीय संहिता · सायण भाष्य · भाग ६",
+    "author": "सायणाचार्य · संपादक काशीनाथ शास्त्री आगाशे",
+    "language": "sa",
+    "kind": "वेद",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-sayana-part-6-1903",
+    "textFile": "taittiriya-sayana-part-6-1903.txt",
+    "rightsStatus": "verified",
+    "license": "आनन्दाश्रम संस्कृत ग्रन्थावली ४२ का १९०३ मुद्रित संस्करण। मूल स्कैन उपलब्ध है।",
+    "sourceUrl": "https://archive.org/details/MiZn_krishna-yajurvediya-taittiriya-samhita-with-sayan-bhashya-part-6-by-kashinath-sh",
+    "rightsEvidence": [
+      "https://archive.org/details/MiZn_krishna-yajurvediya-taittiriya-samhita-with-sayan-bhashya-part-6-by-kashinath-sh",
+      "https://archive.org/metadata/MiZn_krishna-yajurvediya-taittiriya-samhita-with-sayan-bhashya-part-6-by-kashinath-sh"
     ]
   }
 ]
