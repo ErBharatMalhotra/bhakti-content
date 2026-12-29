@@ -1289,5 +1289,725 @@
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
     ],
     "format": "plain-text"
+  },
+  {
+    "slug": "akshamalika-upanishad",
+    "title": "अक्षमालिकोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "akshamalika-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=362995",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=362995",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "akshi-upanishad",
+    "title": "अक्ष्युपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "akshi-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100752",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100752",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "amritanada-upanishad",
+    "title": "अमृतनादोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "amritanada-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=230001",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=230001",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "amritabindu-upanishad",
+    "title": "अमृतबिन्दूपनिषद्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "amritabindu-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=408674",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=408674",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "avadhuta-upanishad",
+    "title": "अवधूतोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "avadhuta-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100759",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100759",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "avyakta-upanishad",
+    "title": "अव्यक्तोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "avyakta-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100748",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100748",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "aruni-upanishad",
+    "title": "आरुणेयोपनिषद्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "aruni-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37759",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37759",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "itihasa-upanishad",
+    "title": "इतिहासोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "itihasa-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=201308",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=201308",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "krishna-upanishad",
+    "title": "कृष्णोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "krishna-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=351795",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=351795",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "kundika-upanishad",
+    "title": "कुण्डिकोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "kundika-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100754",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100754",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "garuda-upanishad",
+    "title": "गरुडोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "garuda-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100780",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100780",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "turiyatita-upanishad",
+    "title": "तुरीयातीतोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "turiyatita-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100479",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100479",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "devi-upanishad",
+    "title": "देव्युपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "devi-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100761",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100761",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "narayana-uttara-tapini-upanishad",
+    "title": "नारायणोत्तरतापिनीयोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "narayana-uttara-tapini-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=369111",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=369111",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "nirukta-upanishad",
+    "title": "निरुक्तोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "nirukta-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=101269",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=101269",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "panchabrahma-upanishad",
+    "title": "पञ्चब्रह्मोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "panchabrahma-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100772",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100772",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "pinda-upanishad",
+    "title": "पिण्डोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "pinda-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=321620",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=321620",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "paingala-upanishad",
+    "title": "पैङ्गलोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "paingala-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=242174",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=242174",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "prashna-upanishad",
+    "title": "प्रश्न उपनिषद्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "prashna-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=400463",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=400463",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "bahvricha-upanishad",
+    "title": "बह्वृचोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "bahvricha-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100784",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100784",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "bhikshuka-upanishad",
+    "title": "भिक्षुकोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "bhikshuka-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100471",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100471",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "mandala-brahmana-upanishad",
+    "title": "मण्डलब्राह्मणोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "mandala-brahmana-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=415193",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=415193",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "muktika-upanishad",
+    "title": "मुक्तिकोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "muktika-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=333651",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=333651",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "yoga-chudamani-upanishad",
+    "title": "योगचूडामण्युपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "yoga-chudamani-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=404679",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=404679",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "yoga-shikha-instruction-upanishad",
+    "title": "योगशिक्षोपनिषद्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "yoga-shikha-instruction-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=404676",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=404676",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "yoga-shikha-upanishad",
+    "title": "योगशिखोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "yoga-shikha-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=404675",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=404675",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "rudra-hridaya-upanishad",
+    "title": "रुद्रहृदयोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "rudra-hridaya-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100765",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100765",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "rudraksha-jabala-upanishad",
+    "title": "रुद्राक्षजाबालोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "rudraksha-jabala-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100768",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100768",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "varaha-upanishad",
+    "title": "वराहोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "varaha-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=351123",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=351123",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "vasudeva-upanishad",
+    "title": "वासुदेवोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "vasudeva-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=161291",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=161291",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "shariraka-upanishad",
+    "title": "शारीरकोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "shariraka-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100477",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100477",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "saubhagya-lakshmi-upanishad",
+    "title": "सौभाग्यलक्ष्म्युपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "saubhagya-lakshmi-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=362783",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=362783",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "hayagriva-upanishad",
+    "title": "हयग्रीवोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "hayagriva-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=100779",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=100779",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "atma-bodha-upanishad",
+    "title": "आत्मबोधोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "atma-bodha-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=230213",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=230213",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "aitareya-upanishad",
+    "title": "ऐतरेयोपनिषद्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "aitareya-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=230282",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=230282",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "kalagnirudra-upanishad",
+    "title": "कालाग्निरुद्रोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "kalagnirudra-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=58155",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=58155",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "kaivalya-upanishad",
+    "title": "कैवल्योपनिषद्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "kaivalya-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=407195",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=407195",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "shurika-upanishad",
+    "title": "क्षुरिकोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "shurika-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=58161",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=58161",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "nadabindu-upanishad",
+    "title": "नादबिन्दूपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "nadabindu-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=58178",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=58178",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "niralamba-upanishad",
+    "title": "निरालम्बोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "niralamba-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=58167",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=58167",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "paramahamsa-upanishad",
+    "title": "परमहंसोपनिषद्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "paramahamsa-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37944",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37944",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "brahmabindu-upanishad",
+    "title": "ब्रह्मबिन्दूपनिषद्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "brahmabindu-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=320561",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=320561",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "maitreyi-upanishad",
+    "title": "मैत्रेय्युपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "maitreyi-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=65653",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=65653",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "yajnavalkya-upanishad",
+    "title": "याज्ञवल्क्योपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "yajnavalkya-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=230217",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=230217",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "sarvasara-upanishad",
+    "title": "सर्वसारोपनिषत्",
+    "author": "प्राचीन उपनिषद् परंपरा",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "sarvasara-upanishad.txt",
+    "rightsStatus": "verified",
+    "license": "संस्कृत मूल पाठ, सार्वजनिक क्षेत्र की प्राचीन रचना। आधुनिक भाष्य और अनुवाद शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=58165",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=58165",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
   }
 ]
