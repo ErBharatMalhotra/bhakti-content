@@ -38289,5 +38289,77 @@
       "https://archive.org/metadata/in.ernet.dli.2015.445907"
     ],
     "description": "बुद्धिसागर सूरि के भजनपद संग्रह का गुजराती भाग 10। 1923 के ऐतिहासिक मुद्रित पृष्ठ स्रोत सहित पढ़ें।"
+  },
+  {
+    "slug": "parmatmajyoti-gujarati-1909",
+    "title": "પરમાત્મજ્યોતિ · 1909",
+    "author": "મુનિ બુદ્ધિસાગર",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "parmatmajyoti-gujarati-1909",
+    "textFile": "parmatmajyoti-gujarati-1909.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.306113",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.306113",
+      "https://archive.org/metadata/in.ernet.dli.2015.306113"
+    ],
+    "description": "परमात्मज्योति का 1909 का ऐतिहासिक संस्करण। इसमें संस्कृत टीका और गुजराती विवेचन के मुद्रित पृष्ठ हैं।"
+  },
+  {
+    "slug": "jainopanishad-gujarati-1917",
+    "title": "જૈનોપનિષદ્ · 1917",
+    "author": "બુદ્ધિસાગર સૂરિ",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jainopanishad-gujarati-1917",
+    "textFile": "jainopanishad-gujarati-1917.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.306583",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.306583",
+      "https://archive.org/metadata/in.ernet.dli.2015.306583"
+    ],
+    "description": "जैनोपनिषद् का गुजराती संस्करण। मूल स्कैन और प्रकाशन संबंधी स्रोत जानकारी सहित पढ़ें।"
+  },
+  {
+    "slug": "aatm-shiksha-gujarati-1915",
+    "title": "આત્મશિક્ષા · 1915",
+    "author": "બુદ્ધિસાગર સૂરિ",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "aatm-shiksha-gujarati-1915",
+    "textFile": "aatm-shiksha-gujarati-1915.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.551773",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.551773",
+      "https://archive.org/metadata/in.ernet.dli.2015.551773"
+    ],
+    "description": "आत्मशिक्षा का 1915 का गुजराती मुद्रित संस्करण। ऐतिहासिक पृष्ठ मूल स्कैन के रूप में उपलब्ध हैं।"
+  },
+  {
+    "slug": "dhyan-vichar-gujarati-1924",
+    "title": "ધ્યાનવિચાર · 1924",
+    "author": "બુદ્ધિસાગર સૂરિ",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "dhyan-vichar-gujarati-1924",
+    "textFile": "dhyan-vichar-gujarati-1924.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.358586",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.358586",
+      "https://archive.org/metadata/in.ernet.dli.2015.358586"
+    ],
+    "description": "ध्यानविचार का 1924 का गुजराती संस्करण। जैन ध्यान संबंधी ऐतिहासिक मुद्रित पृष्ठ स्रोत सहित पढ़ें।"
   }
 ]
