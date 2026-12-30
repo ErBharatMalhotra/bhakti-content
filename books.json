@@ -37311,5 +37311,113 @@
       "https://sa.wikisource.org/w/index.php?oldid=47062",
       "https://creativecommons.org/licenses/by-sa/4.0/"
     ]
+  },
+  {
+    "slug": "utathya-gita-sanskrit",
+    "title": "उतथ्य गीता",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "utathya-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=17192",
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "उतथ्यगीता १",
+      "2": "उतथ्यगीता २"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=17192",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=17193"
+    },
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों का पाठ CC BY-SA 4.0 के अंतर्गत। स्रोत पृष्ठों पर पाठांतर देखें।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=17192",
+      "https://sa.wikisource.org/w/index.php?oldid=17193",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "rishabha-gita-sanskrit",
+    "title": "ऋषभ गीता",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "rishabha-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=17215",
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "ऋषभगीता १",
+      "2": "ऋषभगीता २",
+      "3": "ऋषभगीता ३"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=17215",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=17216",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=17217"
+    },
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों का पाठ CC BY-SA 4.0 के अंतर्गत। स्रोत पृष्ठों पर पाठांतर देखें।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=17215",
+      "https://sa.wikisource.org/w/index.php?oldid=17216",
+      "https://sa.wikisource.org/w/index.php?oldid=17217",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "parashara-gita-sanskrit",
+    "title": "पाराशर गीता",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "parashara-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=17374",
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "पाराशरगीता १",
+      "2": "पाराशरगीता २",
+      "3": "पाराशरगीता ३",
+      "4": "पाराशरगीता ४",
+      "5": "पाराशरगीता ५",
+      "6": "पाराशरगीता ६",
+      "7": "पाराशरगीता ७",
+      "8": "पाराशरगीता ८",
+      "9": "पाराशरगीता ९"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=17374",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=17375",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=17376",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=17377",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=17378",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=17379",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=17380",
+      "8": "https://sa.wikisource.org/w/index.php?oldid=17381",
+      "9": "https://sa.wikisource.org/w/index.php?oldid=17382"
+    },
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों का पाठ CC BY-SA 4.0 के अंतर्गत। स्रोत पृष्ठों पर पाठांतर देखें।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=17374",
+      "https://sa.wikisource.org/w/index.php?oldid=17375",
+      "https://sa.wikisource.org/w/index.php?oldid=17376",
+      "https://sa.wikisource.org/w/index.php?oldid=17377",
+      "https://sa.wikisource.org/w/index.php?oldid=17378",
+      "https://sa.wikisource.org/w/index.php?oldid=17379",
+      "https://sa.wikisource.org/w/index.php?oldid=17380",
+      "https://sa.wikisource.org/w/index.php?oldid=17381",
+      "https://sa.wikisource.org/w/index.php?oldid=17382",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
   }
 ]
