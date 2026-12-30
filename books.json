@@ -37929,5 +37929,39 @@
       "https://sa.wikisource.org/w/index.php?oldid=54903",
       "https://creativecommons.org/licenses/by-sa/4.0/"
     ]
+  },
+  {
+    "slug": "krishna-gitavali-mirzapur-1888",
+    "title": "श्री कृष्ण गीतावली · मिर्जापुर १८८८",
+    "author": "गोस्वामी तुलसीदास · संशोधन पंडित गौड़ दामोदर शर्मा",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "krishna-gitavali-mirzapur-1888",
+    "textFile": "krishna-gitavali-mirzapur-1888.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/dli.ministry.30440",
+    "license": "ऐतिहासिक मुद्रित संस्करण। वर्ष शीर्षक पृष्ठ पर अंकित है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ministry.30440",
+      "https://archive.org/metadata/dli.ministry.30440"
+    ]
+  },
+  {
+    "slug": "bijak-kabir-ahmad-shah-1917",
+    "title": "The Bijak of Kabir · 1917",
+    "author": "Kabir · English translation by Rev. Ahmad Shah",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bijak-kabir-ahmad-shah-1917",
+    "textFile": "bijak-kabir-ahmad-shah-1917.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/bijakofkabirtran00kabiuoft",
+    "license": "ऐतिहासिक मुद्रित संस्करण। वर्ष शीर्षक पृष्ठ पर अंकित है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/bijakofkabirtran00kabiuoft",
+      "https://archive.org/metadata/bijakofkabirtran00kabiuoft"
+    ]
   }
 ]
