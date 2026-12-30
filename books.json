@@ -2728,7 +2728,8 @@
       "20": 13,
       "21": 14,
       "22": 15
-    }
+    },
+    "poemIndexFile": "bhramar-geet-sar-pads.json"
   },
   {
     "slug": "valmiki-ramayana-sanskrit",
@@ -38639,6 +38640,102 @@
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.311345",
       "https://archive.org/metadata/in.ernet.dli.2015.311345"
+    ]
+  },
+  {
+    "slug": "annapurna-stotra",
+    "title": "अन्नपूर्णास्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "annapurna-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=180872",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=180872",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "aparadha-kshemapana-stotra",
+    "title": "अपराधक्षमापणस्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "aparadha-kshemapana-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=352083",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=352083",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "argala-stotra",
+    "title": "अर्गलास्तोत्रं",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "argala-stotra.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=85555",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=85555",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "shabari-kavacha",
+    "title": "शाबरीकवचम्",
+    "author": "वेदव्यासः‎",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "shabari-kavacha.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=84752",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=84752",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "ganga-ashtakam-shankara",
+    "title": "गंगाष्टकम् (शंकरभगवतकृतम्)",
+    "author": "शंकरभगवतः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "ganga-ashtakam-shankara.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=90920",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=90920",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
+    ]
+  },
+  {
+    "slug": "ganga-ashtakam-kalidasa",
+    "title": "गङ्गाष्टकम् (कालिदासकृतम्)",
+    "author": "कालिदास:",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "ganga-ashtakam-kalidasa.txt",
+    "rightsStatus": "verified",
+    "license": "परंपरागत संस्कृत मूल पाठ। आधुनिक अनुवाद और टीका शामिल नहीं हैं। पाठांतर संभव हैं।",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=142999",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=142999",
+      "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
     ]
   }
 ]
