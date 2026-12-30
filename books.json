@@ -37997,5 +37997,39 @@
       "https://archive.org/details/nradastraaninqu00sturgoog",
       "https://archive.org/metadata/nradastraaninqu00sturgoog"
     ]
+  },
+  {
+    "slug": "bhagavata-kannada-1912-skandhas-1-2",
+    "title": "ಶ್ರೀ ಭಾಗವತ ಮಹಾ ಪುರಾಣ · ಪ್ರಥಮ ದ್ವಿತೀಯ ಸ್ಕಂಧಗಳು",
+    "author": "ಮೋಟಗಾನಹಳ್ಳಿ ರಾಮಶೇಷಶಾಸ್ತ್ರಿ · 1912 edition",
+    "language": "kn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhagavata-kannada-1912-skandhas-1-2",
+    "textFile": "bhagavata-kannada-1912-skandhas-1-2.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/kuh.og.1031.015303",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/kuh.og.1031.015303",
+      "https://archive.org/metadata/kuh.og.1031.015303"
+    ]
+  },
+  {
+    "slug": "debi-mahatmya-chandi-bengali-1878",
+    "title": "দেবীমাহাত্ম্য চণ্ডী · দ্বিতীয় সংস্করণ",
+    "author": "বিজয়নাথ মুখোপাধ্যায় · 1878",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "debi-mahatmya-chandi-bengali-1878",
+    "textFile": "debi-mahatmya-chandi-bengali-1878.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.511018",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.511018",
+      "https://archive.org/metadata/in.ernet.dli.2015.511018"
+    ]
   }
 ]
