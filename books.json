@@ -34492,5 +34492,702 @@
     ],
     "poemLabel": "अभंग",
     "stablePoemIds": true
+  },
+  {
+    "slug": "hatha-yoga-pradipika-sanskrit",
+    "title": "हठयोगप्रदीपिका",
+    "author": "स्वात्माराम",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "hatha-yoga-pradipika-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B9%E0%A4%A0%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%BF%E0%A4%95%E0%A4%BE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत मूल पाठ। हठयोगप्रदीपिका के इस स्रोत में पाँचवाँ उपदेश अलग से दिया गया है। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B9%E0%A4%A0%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%BF%E0%A4%95%E0%A4%BE",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "उपदेशः १",
+      "2": "उपदेशः २",
+      "3": "उपदेशः ३",
+      "4": "उपदेशः ४",
+      "5": "उपदेशः ५"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=408378",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=408379",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=408380",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=408381",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=408383"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true,
+    "verseDotted": true
+  },
+  {
+    "slug": "gheranda-samhita-sanskrit",
+    "title": "घेरण्डसंहिता",
+    "author": "घेरण्ड परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "gheranda-samhita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%98%E0%A5%87%E0%A4%B0%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%98%E0%A5%87%E0%A4%B0%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "प्रथमोध्यायः",
+      "2": "द्वितीयोध्यायः",
+      "3": "तृतीयोध्यायः",
+      "4": "चतुर्थोध्यायः",
+      "5": "पञ्चमोध्यायः",
+      "6": "षष्ठोध्यायः",
+      "7": "सप्तमोध्यायः"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=409873",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=409880",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=409876",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=409878",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=409877",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=409881",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=409882"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "shiva-samhita-sanskrit",
+    "title": "शिवसंहिता",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "shiva-samhita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "प्रथमः पटलः",
+      "2": "द्वितीयः पटलः",
+      "3": "तृतीयः पटलः",
+      "4": "चतुर्थः पटलः",
+      "5": "पञ्चमः पटलः"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=118517",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=85415",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=85418",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=85416",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=85417"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "goraksha-shataka-sanskrit",
+    "title": "गोरक्षशतकम्",
+    "author": "गोरक्षनाथ परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "goraksha-shataka-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A5%8B%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B6%E0%A4%A4%E0%A4%95%E0%A4%AE%E0%A5%8D",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A5%8B%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B6%E0%A4%A4%E0%A4%95%E0%A4%AE%E0%A5%8D",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "गोरक्षशतकम्"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=414996"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "hatha-yoga-goraksha-shataka-sanskrit",
+    "title": "गोरक्षशतकम् (हठयोगगोरक्षशतकम्)",
+    "author": "गोरक्षनाथ परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "hatha-yoga-goraksha-shataka-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A5%8B%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B6%E0%A4%A4%E0%A4%95%E0%A4%AE%E0%A5%8D_%28%E0%A4%B9%E0%A4%A0%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%97%E0%A5%8B%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B6%E0%A4%A4%E0%A4%95%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A5%8B%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B6%E0%A4%A4%E0%A4%95%E0%A4%AE%E0%A5%8D_%28%E0%A4%B9%E0%A4%A0%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%97%E0%A5%8B%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B6%E0%A4%A4%E0%A4%95%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "गोरक्षशतकम् (हठयोगगोरक्षशतकम्)"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=330636"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "vijnana-bhairava-sanskrit",
+    "title": "विज्ञानभैरवम्",
+    "author": "शैव आगम परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "vijnana-bhairava-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%AD%E0%A5%88%E0%A4%B0%E0%A4%B5%E0%A4%AE%E0%A5%8D",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%AD%E0%A5%88%E0%A4%B0%E0%A4%B5%E0%A4%AE%E0%A5%8D",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "विज्ञानभैरवम्"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=415869"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "patanjali-yoga-sutras-sanskrit",
+    "title": "पातञ्जलयोगसूत्राणि",
+    "author": "पतञ्जलि",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "patanjali-yoga-sutras-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%BF_%28%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "आनन्दाश्रम, १९०४ पर आधारित विकिस्रोत पाठ से १९५ मूल सूत्र। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%BF_%28%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "समाधिपाद",
+      "2": "साधनपाद",
+      "3": "विभूतिपाद",
+      "4": "कैवल्यपाद"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=199806",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=199806",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=199806",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=199806"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true,
+    "verseDotted": true
+  },
+  {
+    "slug": "yoga-yajnavalkya-sanskrit",
+    "title": "योगयाज्ञवल्क्य",
+    "author": "याज्ञवल्क्य और गार्गी संवाद",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "yoga-yajnavalkya-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%AF%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%B5%E0%A4%B2%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%AF",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "बारह अध्यायों का संस्कृत पाठ। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%AF%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%B5%E0%A4%B2%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%AF",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "अध्याय 1",
+      "2": "अध्याय 2",
+      "3": "अध्याय 3",
+      "4": "अध्याय 4",
+      "5": "अध्याय 5",
+      "6": "अध्याय 6",
+      "7": "अध्याय 7",
+      "8": "अध्याय 8",
+      "9": "अध्याय 9",
+      "10": "अध्याय 10",
+      "11": "अध्याय 11",
+      "12": "अध्याय 12"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "8": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "9": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "10": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "11": "https://sa.wikisource.org/w/index.php?oldid=414089",
+      "12": "https://sa.wikisource.org/w/index.php?oldid=414089"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "adhyatma-ramayana-sanskrit-excerpts",
+    "title": "अध्यात्मरामायण · उपलब्ध संस्कृत पाठ",
+    "author": "रामायण परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "adhyatma-ramayana-sanskrit-excerpts.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A4%AE%E0%A5%8D",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "इस स्रोत में बालकाण्ड और अयोध्याकाण्ड का उपलब्ध पाठ। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A4%AE%E0%A5%8D",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "बालकाण्ड",
+      "2": "अयोध्याकाण्ड"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=371348",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=371348"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "tripura-rahasya-jnana-khanda-sanskrit",
+    "title": "त्रिपुरारहस्य · ज्ञानखण्ड",
+    "author": "मूल पाठ · श्रीनिवास भट्ट की तात्पर्यदीपिका",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "tripura-rahasya-jnana-khanda-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "ज्ञानखण्ड के २२ अध्याय, तात्पर्यदीपिका और पाठांतर सहित। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://openlibrary.org/works/OL42841632W"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "अध्याय 1",
+      "2": "अध्याय 2",
+      "3": "अध्याय 3",
+      "4": "अध्याय 4",
+      "5": "अध्याय 5",
+      "6": "अध्याय 6",
+      "7": "अध्याय 7",
+      "8": "अध्याय 8",
+      "9": "अध्याय 9",
+      "10": "अध्याय 10",
+      "11": "अध्याय 11",
+      "12": "अध्याय 12",
+      "13": "अध्याय 13",
+      "14": "अध्याय 14",
+      "15": "अध्याय 15",
+      "16": "अध्याय 16",
+      "17": "अध्याय 17",
+      "18": "अध्याय 18",
+      "19": "अध्याय 19",
+      "20": "अध्याय 20",
+      "21": "अध्याय 21",
+      "22": "अध्याय 22"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "8": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "9": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "10": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "11": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "12": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "13": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "14": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "15": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "16": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "17": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "18": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "19": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "20": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "21": "https://sa.wikisource.org/w/index.php?oldid=418726",
+      "22": "https://sa.wikisource.org/w/index.php?oldid=418726"
+    }
+  },
+  {
+    "slug": "tripura-rahasya-mahatmya-khanda-excerpts",
+    "title": "त्रिपुरारहस्य · माहात्म्यखण्ड का उपलब्ध अंश",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "tripura-rahasya-mahatmya-khanda-excerpts.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "विकिस्रोत पर उपलब्ध उत्तरार्ध। पाठ अध्याय ५१ से शुरू होता है। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "514": "मुद्रित पृष्ठ 514–523",
+      "524": "मुद्रित पृष्ठ 524–533",
+      "534": "मुद्रित पृष्ठ 534–544",
+      "545": "मुद्रित पृष्ठ 545–556",
+      "557": "मुद्रित पृष्ठ 557–566",
+      "567": "मुद्रित पृष्ठ 567–577",
+      "578": "मुद्रित पृष्ठ 578–587",
+      "588": "मुद्रित पृष्ठ 588–597",
+      "598": "मुद्रित पृष्ठ 598–607",
+      "608": "मुद्रित पृष्ठ 608–617",
+      "619": "मुद्रित पृष्ठ 619–628",
+      "629": "मुद्रित पृष्ठ 629–638",
+      "639": "मुद्रित पृष्ठ 639–648",
+      "649": "मुद्रित पृष्ठ 649–658",
+      "659": "मुद्रित पृष्ठ 659–668",
+      "669": "मुद्रित पृष्ठ 669–678",
+      "679": "मुद्रित पृष्ठ 679–689",
+      "690": "मुद्रित पृष्ठ 690–699",
+      "700": "मुद्रित पृष्ठ 700–709",
+      "610": "मुद्रित पृष्ठ 610–720",
+      "721": "मुद्रित पृष्ठ 721–730",
+      "731": "मुद्रित पृष्ठ 731–740",
+      "741": "मुद्रित पृष्ठ 741–750",
+      "751": "मुद्रित पृष्ठ 751–761",
+      "763": "मुद्रित पृष्ठ 763–772",
+      "774": "मुद्रित पृष्ठ 774–784",
+      "785": "मुद्रित पृष्ठ 785–794",
+      "795": "मुद्रित पृष्ठ 795–804",
+      "805": "मुद्रित पृष्ठ 805–816"
+    },
+    "sourceUrlsById": {
+      "514": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "524": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "534": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "545": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "557": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "567": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "578": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "588": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "598": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "608": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "619": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "629": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "639": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "649": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "659": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "669": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "679": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "690": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "700": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "610": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "721": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "731": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "741": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "751": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "763": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "774": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "785": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "795": "https://sa.wikisource.org/w/index.php?oldid=421429",
+      "805": "https://sa.wikisource.org/w/index.php?oldid=421429"
+    }
+  },
+  {
+    "slug": "laghu-yoga-vasishtha-vairagya-sanskrit",
+    "title": "लघुयोगवासिष्ठ · वैराग्यप्रकरणम्",
+    "author": "अभिनन्द परंपरा · वासिष्ठचन्द्रिका सहित",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "laghu-yoga-vasishtha-vairagya-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%A7_%28%E0%A4%B5%E0%A5%88%E0%A4%B0%E0%A4%BE%E0%A4%97%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "इस प्रकरण का विकिस्रोत पर उपलब्ध संस्कृत मूल और वासिष्ठचन्द्रिका टीका। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%A7_%28%E0%A4%B5%E0%A5%88%E0%A4%B0%E0%A4%BE%E0%A4%97%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://archive.org/details/KRI146LaghuYogaVasishthaUpashamPrakaran1888NirnayaSagarPress"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "सर्गः १",
+      "2": "सर्गः २",
+      "3": "सर्गः ३"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=329652",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=329732",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=329733"
+    }
+  },
+  {
+    "slug": "laghu-yoga-vasishtha-mumukshu-sanskrit",
+    "title": "लघुयोगवासिष्ठ · मुमुक्षुव्यवहारप्रकरणम्",
+    "author": "अभिनन्द परंपरा · वासिष्ठचन्द्रिका सहित",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "laghu-yoga-vasishtha-mumukshu-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%A8_%28_%E0%A4%AE%E0%A5%81%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%81%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "इस प्रकरण का विकिस्रोत पर उपलब्ध संस्कृत मूल और वासिष्ठचन्द्रिका टीका। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%A8_%28_%E0%A4%AE%E0%A5%81%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%81%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://archive.org/details/KRI146LaghuYogaVasishthaUpashamPrakaran1888NirnayaSagarPress"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "मुमुक्षुव्यवहारप्रकरणम्"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=329734"
+    }
+  },
+  {
+    "slug": "laghu-yoga-vasishtha-utpatti-sanskrit",
+    "title": "लघुयोगवासिष्ठ · उत्पत्तिप्रकरणम्",
+    "author": "अभिनन्द परंपरा · वासिष्ठचन्द्रिका सहित",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "laghu-yoga-vasishtha-utpatti-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%A9_%28%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "इस प्रकरण का विकिस्रोत पर उपलब्ध संस्कृत मूल और वासिष्ठचन्द्रिका टीका। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%A9_%28%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://archive.org/details/KRI146LaghuYogaVasishthaUpashamPrakaran1888NirnayaSagarPress"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "सर्गः १",
+      "2": "सर्गः २",
+      "3": "सर्गः ३",
+      "4": "सर्गः ४",
+      "5": "सर्गः ५",
+      "6": "सर्गः ६",
+      "7": "सर्गः ७",
+      "8": "सर्गः ८",
+      "9": "सर्गः ९"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=329655",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=329656",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=329657",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=329658",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=329659",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=329660",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=329661",
+      "8": "https://sa.wikisource.org/w/index.php?oldid=329662",
+      "9": "https://sa.wikisource.org/w/index.php?oldid=329663"
+    }
+  },
+  {
+    "slug": "laghu-yoga-vasishtha-sthiti-sanskrit",
+    "title": "लघुयोगवासिष्ठ · स्थितिप्रकरणम्",
+    "author": "अभिनन्द परंपरा · वासिष्ठचन्द्रिका सहित",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "laghu-yoga-vasishtha-sthiti-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AA_%28%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%A4%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "इस प्रकरण का विकिस्रोत पर उपलब्ध संस्कृत मूल और वासिष्ठचन्द्रिका टीका। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AA_%28%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%A4%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://archive.org/details/KRI146LaghuYogaVasishthaUpashamPrakaran1888NirnayaSagarPress"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "सर्गः १",
+      "2": "सर्गः २",
+      "3": "सर्गः ३",
+      "4": "सर्गः ४",
+      "5": "सर्गः ५"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=329665",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=329679",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=329681",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=329690",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=329688"
+    }
+  },
+  {
+    "slug": "laghu-yoga-vasishtha-upashama-sanskrit",
+    "title": "लघुयोगवासिष्ठ · उपशमप्रकरणम्",
+    "author": "अभिनन्द परंपरा · वासिष्ठचन्द्रिका सहित",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "laghu-yoga-vasishtha-upashama-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AB_%28%E0%A4%89%E0%A4%AA%E0%A4%B6%E0%A4%AE%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "इस प्रकरण का विकिस्रोत पर उपलब्ध संस्कृत मूल और वासिष्ठचन्द्रिका टीका। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AB_%28%E0%A4%89%E0%A4%AA%E0%A4%B6%E0%A4%AE%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://archive.org/details/KRI146LaghuYogaVasishthaUpashamPrakaran1888NirnayaSagarPress"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "सर्गः १",
+      "2": "सर्गः २",
+      "3": "सर्गः ३",
+      "4": "सर्गः ४",
+      "5": "सर्गः ५",
+      "6": "सर्गः ६",
+      "7": "सर्गः ७",
+      "8": "सर्गः ८",
+      "9": "सर्गः ९",
+      "10": "सर्गः १०"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=329694",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=329697",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=329698",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=329737",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=329738",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=329739",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=329740",
+      "8": "https://sa.wikisource.org/w/index.php?oldid=329741",
+      "9": "https://sa.wikisource.org/w/index.php?oldid=329742",
+      "10": "https://sa.wikisource.org/w/index.php?oldid=329743"
+    }
+  },
+  {
+    "slug": "laghu-yoga-vasishtha-nirvana-sanskrit",
+    "title": "लघुयोगवासिष्ठ · निर्वाणप्रकरणम्",
+    "author": "अभिनन्द परंपरा · वासिष्ठचन्द्रिका सहित",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "laghu-yoga-vasishtha-nirvana-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_%28%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "इस प्रकरण का विकिस्रोत पर उपलब्ध संस्कृत मूल और वासिष्ठचन्द्रिका टीका। विकिस्रोत पाठ CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A4%98%E0%A5%81%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%83/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D_%E0%A5%AC_%28%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%AE%E0%A5%8D%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://archive.org/details/KRI146LaghuYogaVasishthaUpashamPrakaran1888NirnayaSagarPress"
+    ],
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "सर्गः १",
+      "2": "सर्गः २",
+      "3": "सर्गः ३",
+      "4": "सर्गः ४",
+      "5": "सर्गः ५",
+      "6": "सर्गः ६",
+      "7": "सर्गः ७",
+      "8": "सर्गः ८",
+      "9": "सर्गः ९",
+      "10": "सर्गः १०",
+      "11": "सर्गः ११",
+      "12": "सर्गः १२",
+      "13": "सर्गः १३",
+      "14": "सर्गः १४",
+      "15": "सर्गः १५",
+      "16": "सर्गः १६",
+      "17": "सर्गः १७",
+      "18": "सर्गः १८"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=329749",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=329751",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=329752",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=329753",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=329754",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=329760",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=329761",
+      "8": "https://sa.wikisource.org/w/index.php?oldid=329762",
+      "9": "https://sa.wikisource.org/w/index.php?oldid=329763",
+      "10": "https://sa.wikisource.org/w/index.php?oldid=329764",
+      "11": "https://sa.wikisource.org/w/index.php?oldid=329765",
+      "12": "https://sa.wikisource.org/w/index.php?oldid=329767",
+      "13": "https://sa.wikisource.org/w/index.php?oldid=329768",
+      "14": "https://sa.wikisource.org/w/index.php?oldid=329788",
+      "15": "https://sa.wikisource.org/w/index.php?oldid=329789",
+      "16": "https://sa.wikisource.org/w/index.php?oldid=329790",
+      "17": "https://sa.wikisource.org/w/index.php?oldid=329792",
+      "18": "https://sa.wikisource.org/w/index.php?oldid=329794"
+    }
   }
 ]
