@@ -37996,7 +37996,9 @@
     "rightsEvidence": [
       "https://archive.org/details/nradastraaninqu00sturgoog",
       "https://archive.org/metadata/nradastraaninqu00sturgoog"
-    ]
+    ],
+    "ocrFile": "ocr/narada-sutra-sturdy-1896.json",
+    "ocrSourceUrl": "https://archive.org/details/nradastraaninqu00sturgoog"
   },
   {
     "slug": "bhagavata-kannada-1912-skandhas-1-2",
@@ -38140,7 +38142,9 @@
       "https://archive.org/details/indiansongsongs00arnogoog",
       "https://archive.org/metadata/indiansongsongs00arnogoog"
     ],
-    "description": "जयदेव के गीतगोविंद का एडविन अर्नोल्ड द्वारा 1875 का अंग्रेज़ी अनुवाद। राधा और कृष्ण के काव्य का ऐतिहासिक मुद्रित संस्करण।"
+    "description": "जयदेव के गीतगोविंद का एडविन अर्नोल्ड द्वारा 1875 का अंग्रेज़ी अनुवाद। राधा और कृष्ण के काव्य का ऐतिहासिक मुद्रित संस्करण।",
+    "ocrFile": "ocr/gita-govinda-arnold-1875.json",
+    "ocrSourceUrl": "https://archive.org/details/indiansongsongs00arnogoog"
   },
   {
     "slug": "bhajan-sangrah-gujarati-11-1925",
