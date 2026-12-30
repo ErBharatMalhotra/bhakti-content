@@ -37963,5 +37963,39 @@
       "https://archive.org/details/bijakofkabirtran00kabiuoft",
       "https://archive.org/metadata/bijakofkabirtran00kabiuoft"
     ]
+  },
+  {
+    "slug": "bhaktamal-bengali-1898",
+    "title": "শ্রীভক্তমাল গ্রন্থ · ১৮৯৮",
+    "author": "লালদাস বাবাজী · সম্পাদনা বলাইচাঁদ গোস্বামী",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhaktamal-bengali-1898",
+    "textFile": "bhaktamal-bengali-1898.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.315964",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.315964",
+      "https://archive.org/metadata/in.ernet.dli.2015.315964"
+    ]
+  },
+  {
+    "slug": "narada-sutra-sturdy-1896",
+    "title": "Nârada Sûtra · An Inquiry Into Love",
+    "author": "E. T. Sturdy · English translation and commentary, 1896",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "narada-sutra-sturdy-1896",
+    "textFile": "narada-sutra-sturdy-1896.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/nradastraaninqu00sturgoog",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/nradastraaninqu00sturgoog",
+      "https://archive.org/metadata/nradastraaninqu00sturgoog"
+    ]
   }
 ]
