@@ -38361,5 +38361,77 @@
       "https://archive.org/metadata/in.ernet.dli.2015.358586"
     ],
     "description": "ध्यानविचार का 1924 का गुजराती संस्करण। जैन ध्यान संबंधी ऐतिहासिक मुद्रित पृष्ठ स्रोत सहित पढ़ें।"
+  },
+  {
+    "slug": "sri-krishna-kirtan-chandidas-1916",
+    "title": "শ্রীকৃষ্ণকীর্তন",
+    "author": "চণ্ডীদাস · সম্পাদনা বসন্তরঞ্জন রায়",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sri-krishna-kirtan-chandidas-1916",
+    "textFile": "sri-krishna-kirtan-chandidas-1916.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.289150",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.289150",
+      "https://archive.org/metadata/in.ernet.dli.2015.289150"
+    ],
+    "description": "चंडीदास का श्रीकृष्णकीर्तन। बसंतरंजन राय द्वारा संपादित 1916 का बंगाली मुद्रित संस्करण।"
+  },
+  {
+    "slug": "tiruvaymoli-tamil-1878",
+    "title": "திருவாய்மொழி · 1878",
+    "author": "நம்மாழ்வார் · 1878 edition",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tiruvaymoli-tamil-1878",
+    "textFile": "tiruvaymoli-tamil-1878.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/31761107518227",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/31761107518227",
+      "https://archive.org/metadata/31761107518227"
+    ],
+    "description": "नम्माळ्वार की तिरुवाय्मोळि का 1878 का तमिल संस्करण, व्याख्या सहित। मूल मुद्रित पृष्ठ पढ़ें।"
+  },
+  {
+    "slug": "tiruvaymoli-fourth-tamil-1881",
+    "title": "திருவாய்மொழி · நான்காம்பத்து",
+    "author": "நம்மாழ்வார் · 1881 edition",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tiruvaymoli-fourth-tamil-1881",
+    "textFile": "tiruvaymoli-fourth-tamil-1881.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/31761121116123",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/31761121116123",
+      "https://archive.org/metadata/31761121116123"
+    ],
+    "description": "तिरुवाय्मोळि के चौथे दशक का 1881 का तमिल संस्करण, व्याख्या सहित।"
+  },
+  {
+    "slug": "tiruvaymoli-sixth-tamil-1883",
+    "title": "திருவாய்மொழி · ஆறாம்பத்து",
+    "author": "நம்மாழ்வார் · 1883 edition",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tiruvaymoli-sixth-tamil-1883",
+    "textFile": "tiruvaymoli-sixth-tamil-1883.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/31761121116164",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/31761121116164",
+      "https://archive.org/metadata/31761121116164"
+    ],
+    "description": "तिरुवाय्मोळि के छठे दशक का 1883 का तमिल संस्करण, व्याख्या सहित।"
   }
 ]
