@@ -38087,5 +38087,59 @@
       "https://archive.org/metadata/gc-sh1-0460"
     ],
     "description": "तमिल शैव भक्ति साहित्य का तेवारम् वेदसारम् संस्करण। 1917 के मुद्रित ग्रंथ के पृष्ठ स्रोत सहित पढ़ें।"
+  },
+  {
+    "slug": "sri-ramayana-slokaratnavali-telugu-1911",
+    "title": "శ్రీ రామాయణ శ్లోకరత్నావళి · 1911",
+    "author": "Telugu edition · 1911",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sri-ramayana-slokaratnavali-telugu-1911",
+    "textFile": "sri-ramayana-slokaratnavali-telugu-1911.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/sriramayanasloka023612mbp",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/sriramayanasloka023612mbp",
+      "https://archive.org/metadata/sriramayanasloka023612mbp"
+    ],
+    "description": "रामायण से संबंधित श्लोकों का 1911 का तेलुगु मुद्रित संग्रह। मूल पृष्ठ स्रोत सहित पढ़ें।"
+  },
+  {
+    "slug": "gurucharitra-parashuramkavi-1903",
+    "title": "गुरुचरित्र · १९०३",
+    "author": "परशुरामकवि · टीका नारायण चिंतामण केळकर",
+    "language": "mr",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "gurucharitra-parashuramkavi-1903",
+    "textFile": "gurucharitra-parashuramkavi-1903.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.495060",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.495060",
+      "https://archive.org/metadata/in.ernet.dli.2015.495060"
+    ],
+    "description": "परशुरामकवि के गुरुचरित्र का 1903 का मराठी संस्करण, नारायण चिंतामण केळकर की टीका सहित।"
+  },
+  {
+    "slug": "gita-govinda-arnold-1875",
+    "title": "The Indian Song of Songs · Gita Govinda",
+    "author": "Jayadeva · English translation by Edwin Arnold, 1875",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "gita-govinda-arnold-1875",
+    "textFile": "gita-govinda-arnold-1875.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/indiansongsongs00arnogoog",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/indiansongsongs00arnogoog",
+      "https://archive.org/metadata/indiansongsongs00arnogoog"
+    ],
+    "description": "जयदेव के गीतगोविंद का एडविन अर्नोल्ड द्वारा 1875 का अंग्रेज़ी अनुवाद। राधा और कृष्ण के काव्य का ऐतिहासिक मुद्रित संस्करण।"
   }
 ]
