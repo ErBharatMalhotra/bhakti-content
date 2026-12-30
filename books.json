@@ -32338,5 +32338,127 @@
     "rightsEvidence": [
       "https://archive.org/details/panchatantratext00pura"
     ]
+  },
+  {
+    "slug": "dhammapada-max-muller",
+    "title": "धम्मपद · The Dhammapada",
+    "author": "F. Max Müller · Pali to English",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "chapter-sections",
+    "textFile": "dhammapada-max-muller.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/2017",
+    "license": "Sacred Books of the East, volume X, part I, 1881; this transcription omits the introduction, notes and index. Historical public-domain text in the United States. Project Gutenberg distribution terms apply.",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/2017",
+      "https://www.gutenberg.org/policy/license.html",
+      "Sacred Books of the East, volume X, part I, 1881; this transcription omits the introduction, notes and index."
+    ],
+    "sourceSha256": "f2d09ebf28af0bf87ae7be7635d485b142e6526cb2cc164ba01c74586ff547bb"
+  },
+  {
+    "slug": "dhammapada-woodward",
+    "title": "धम्मपद · The Buddha’s Path of Virtue",
+    "author": "F. L. Woodward · Pali to English",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "dhammapada-woodward.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/35185",
+    "license": "Theosophical Publishing House, 1921 edition. Historical public-domain text in the United States. Project Gutenberg distribution terms apply.",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/35185",
+      "https://www.gutenberg.org/policy/license.html",
+      "Theosophical Publishing House, 1921 edition."
+    ],
+    "sourceSha256": "15249812575116b3ad0a068ed2e15319a69551800182e04887e7b29a39f69772"
+  },
+  {
+    "slug": "jataka-buddhist-birth-stories-1880",
+    "title": "जातक · Buddhist Birth Stories",
+    "author": "T. W. Rhys Davids · English translation",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "jataka-buddhist-birth-stories-1880.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/51880",
+    "license": "Trübner & Co., 1880, volume I. Historical public-domain text in the United States. Project Gutenberg distribution terms apply.",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/51880",
+      "https://www.gutenberg.org/policy/license.html",
+      "Trübner & Co., 1880, volume I."
+    ],
+    "sourceSha256": "08a9a7b31fafc0e3deec70289c0132da52b7312eb03a8351d20f8cffe963aa18"
+  },
+  {
+    "slug": "jataka-tales-babbitt-1912",
+    "title": "जातक कथाएँ · Jataka Tales",
+    "author": "Ellen C. Babbitt · English retellings",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "jataka-tales-babbitt-1912.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/62514",
+    "license": "The Century Co., 1912 edition. Historical public-domain text in the United States. Project Gutenberg distribution terms apply.",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/62514",
+      "https://www.gutenberg.org/policy/license.html",
+      "The Century Co., 1912 edition."
+    ],
+    "sourceSha256": "491501579facc51529f51f05ff85140c6ee270dff92d8f1a366c4fa3ebae01cd"
+  },
+  {
+    "slug": "light-of-asia-edwin-arnold",
+    "title": "The Light of Asia",
+    "author": "Sir Edwin Arnold · English narrative poem",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "gutenberg-groups",
+    "textFile": "light-of-asia-edwin-arnold.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/8920",
+    "license": "English work first published in 1879. Historical public-domain text in the United States. Project Gutenberg distribution terms apply.",
+    "rightsEvidence": [
+      "https://www.gutenberg.org/ebooks/8920",
+      "https://www.gutenberg.org/policy/license.html",
+      "English work first published in 1879."
+    ],
+    "sourceSha256": "d095f94a795211fd5c1051a96be22358b6e36caf3cbcf5e673e8af4188ab0be7"
+  },
+  {
+    "slug": "jaina-sutras-jacobi-part-1",
+    "title": "जैन सूत्र · आचारांग और कल्पसूत्र",
+    "author": "Hermann Jacobi · English translation from Prakrit, 1884",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jaina-sutras-jacobi-part-1",
+    "textFile": "jaina-sutras-jacobi-part-1.txt",
+    "rightsStatus": "verified",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ और डिजिटल लाइब्रेरी रिकॉर्ड से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन; स्थानीय कानून भिन्न हो सकते हैं।",
+    "sourceUrl": "https://archive.org/details/gainasutras01jacouoft",
+    "rightsEvidence": [
+      "https://archive.org/details/gainasutras01jacouoft"
+    ]
+  },
+  {
+    "slug": "jaina-sutras-jacobi-part-2",
+    "title": "जैन सूत्र · उत्तराध्ययन और सूत्रकृतांग",
+    "author": "Hermann Jacobi · English translation from Prakrit, 1895",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jaina-sutras-jacobi-part-2",
+    "textFile": "jaina-sutras-jacobi-part-2.txt",
+    "rightsStatus": "verified",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ और डिजिटल लाइब्रेरी रिकॉर्ड से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन; स्थानीय कानून भिन्न हो सकते हैं।",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.282337",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.282337"
+    ]
   }
 ]
