@@ -38031,5 +38031,22 @@
       "https://archive.org/details/in.ernet.dli.2015.511018",
       "https://archive.org/metadata/in.ernet.dli.2015.511018"
     ]
+  },
+  {
+    "slug": "tiruvacakam-tamil-1887",
+    "title": "திருவாசகம் · 1887",
+    "author": "மாணிக்கவாசகர் · 1887 edition",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tiruvacakam-tamil-1887",
+    "textFile": "tiruvacakam-tamil-1887.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/tiruvcakam00mikk",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/tiruvcakam00mikk",
+      "https://archive.org/metadata/tiruvcakam00mikk"
+    ]
   }
 ]
