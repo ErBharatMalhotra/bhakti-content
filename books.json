@@ -38433,5 +38433,77 @@
       "https://archive.org/metadata/31761121116164"
     ],
     "description": "तिरुवाय्मोळि के छठे दशक का 1883 का तमिल संस्करण, व्याख्या सहित।"
+  },
+  {
+    "slug": "prem-sagar-lallu-lal-1851",
+    "title": "प्रेम सागर · १८५१",
+    "author": "लल्लूलाल · संपादक एडवर्ड बी. ईस्टविक",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "prem-sagar-lallu-lal-1851",
+    "textFile": "prem-sagar-lallu-lal-1851.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/premsgarorocea00chat",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/premsgarorocea00chat",
+      "https://archive.org/metadata/premsgarorocea00chat"
+    ],
+    "description": "लल्लूलाल का प्रेम सागर। कृष्ण की कथा पर आधारित 1851 का हिंदी संस्करण, एडवर्ड बी. ईस्टविक के संपादन में।"
+  },
+  {
+    "slug": "bijak-kabir-hindi-1904",
+    "title": "बीजक कबीर साहब · १९०४",
+    "author": "कबीर · ऐतिहासिक टीका संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bijak-kabir-hindi-1904",
+    "textFile": "bijak-kabir-hindi-1904.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/wg1085",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/wg1085",
+      "https://archive.org/metadata/wg1085"
+    ],
+    "description": "कबीर साहब के बीजक का 1904 का हिंदी मुद्रित टीका संस्करण। मूल पृष्ठ स्रोत सहित उपलब्ध हैं।"
+  },
+  {
+    "slug": "bhaktisagara-sanskrit-1916",
+    "title": "भक्तिसागरः · १९१६",
+    "author": "संस्कृत संस्करण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhaktisagara-sanskrit-1916",
+    "textFile": "bhaktisagara-sanskrit-1916.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.344559",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.344559",
+      "https://archive.org/metadata/in.ernet.dli.2015.344559"
+    ],
+    "description": "भक्तिसागरः का 1916 का संस्कृत मुद्रित संस्करण। मूल पृष्ठ स्रोत सहित पढ़ें।"
+  },
+  {
+    "slug": "bhaktamal-krishnadas-bengali-1923",
+    "title": "শ্রীশ্রীভক্তমাল গ্রন্থ · দ্বিতীয় সংস্করণ",
+    "author": "কৃষ্ণদাস বাবাজী · 1923 edition",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhaktamal-krishnadas-bengali-1923",
+    "textFile": "bhaktamal-krishnadas-bengali-1923.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.513337",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.513337",
+      "https://archive.org/metadata/in.ernet.dli.2015.513337"
+    ],
+    "description": "कृष्णदास बाबाजी के श्रीश्रीभक्तमाल ग्रंथ का दूसरा बंगाली संस्करण। ऐतिहासिक मुद्रित पृष्ठ उपलब्ध हैं।"
   }
 ]
