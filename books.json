@@ -37419,5 +37419,311 @@
       "https://sa.wikisource.org/w/index.php?oldid=17382",
       "https://creativecommons.org/licenses/by-sa/4.0/"
     ]
+  },
+  {
+    "slug": "kashi-pancha",
+    "title": "काशीपञ्चकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "kashi-pancha.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=200562",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=200562",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "matri-panchakam",
+    "title": "मातृपञ्चकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "matri-panchakam.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=201603",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=201603",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "sarasvati-stotrani",
+    "title": "सरस्वतीस्तोत्राणि",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sarasvati-stotrani.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=311441",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=311441",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "arya-sahasri",
+    "title": "आर्यासाहस्री",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "plain-text",
+    "textFile": "arya-sahasri.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=327530",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=327530",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "dasha-shloki",
+    "title": "दशश्लोकी",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "dasha-shloki.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329174",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329174",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "dhanyashtakam",
+    "title": "धन्याष्टकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "dhanyashtakam.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329179",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329179",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "kashi-vishvanatha-suprabhatam",
+    "title": "श्रीकाशीविश्वनाथसुप्रभातम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "kashi-vishvanatha-suprabhatam.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329180",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329180",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "jivanmuktananda-lahari",
+    "title": "जीवन्मुक्तानन्दलहरी",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "jivanmuktananda-lahari.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329182",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329182",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "advaita-rasa-manjari",
+    "title": "अद्वैतरसमञ्जरी",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "plain-text",
+    "textFile": "advaita-rasa-manjari.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329184",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329184",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "advaita-pancharatnam",
+    "title": "अद्वैतपञ्चरत्नम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "advaita-pancharatnam.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329372",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329372",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "anatma-shri-vigarhana",
+    "title": "अनात्मश्रीविगर्हणप्रकरणम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "plain-text",
+    "textFile": "anatma-shri-vigarhana.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329373",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329373",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "bhairava-stavam",
+    "title": "भैरवस्तवम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "bhairava-stavam.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=408914",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=408914",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "angaraka-stotra",
+    "title": "अङ्गारकस्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "angaraka-stotra.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=40911",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=40911",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "balamukunda-ashtakam",
+    "title": "बालमुकुन्दाष्टकम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "balamukunda-ashtakam.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=410397",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=410397",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "pratah-smaranam",
+    "title": "प्रात:स्मरणम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "pratah-smaranam.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=54854",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=54854",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "aditya-namavali",
+    "title": "आदित्यनामावलिः",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "aditya-namavali.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=90046",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=90046",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "ananda-ramayana-rama-raksha",
+    "title": "आनंदरामायणरामरक्षा",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "ananda-ramayana-rama-raksha.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=90048",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=90048",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "indra-rama-stotra",
+    "title": "इन्द्रकृतश्रीरामस्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "indra-rama-stotra.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=91922",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों के पाठ का श्रेय; CC BY-SA 4.0। मूल पाठ में पाठांतर संभव हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=91922",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
   }
 ]
