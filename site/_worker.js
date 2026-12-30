@@ -1,4 +1,4 @@
-const buildVersion='1442d078abc109701ddc';
+const buildVersion='c6c3521c4cd1a8e8d0f5';
 function bucket(slug){let h=2166136261;for(const c of slug){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0)%4}
 function bundlePath(path){
  let m=path.match(/^\/read\/(\d{4})\/(0[1-9]|1[0-2])\/([a-z0-9-]+)\/$/);
