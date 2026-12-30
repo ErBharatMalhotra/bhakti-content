@@ -38141,5 +38141,59 @@
       "https://archive.org/metadata/indiansongsongs00arnogoog"
     ],
     "description": "जयदेव के गीतगोविंद का एडविन अर्नोल्ड द्वारा 1875 का अंग्रेज़ी अनुवाद। राधा और कृष्ण के काव्य का ऐतिहासिक मुद्रित संस्करण।"
+  },
+  {
+    "slug": "bhajan-sangrah-gujarati-11-1925",
+    "title": "ભજન સંગ્રહ · ભાગ ૧૧",
+    "author": "બુદ્ધિસાગરસૂરિ · 1925 edition",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhajan-sangrah-gujarati-11-1925",
+    "textFile": "bhajan-sangrah-gujarati-11-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.358671",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.358671",
+      "https://archive.org/metadata/in.ernet.dli.2015.358671"
+    ],
+    "description": "बुद्धिसागर सूरि के भजन संग्रह का 1925 का गुजराती भाग 11। ऐतिहासिक मुद्रित पृष्ठ स्रोत सहित उपलब्ध हैं।"
+  },
+  {
+    "slug": "vemana-ratnavali-part-1-1901",
+    "title": "Vemana Neethi Vedhantha Ratnavali · Part I",
+    "author": "C. Rajarathnam Naidu · English translation, 1901",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vemana-ratnavali-part-1-1901",
+    "textFile": "vemana-ratnavali-part-1-1901.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.332563",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.332563",
+      "https://archive.org/metadata/in.ernet.dli.2015.332563"
+    ],
+    "description": "वेमना के नीति और वेदांत संबंधी पद्यों का 1901 का तेलुगु संस्करण, अंग्रेज़ी अनुवाद सहित।"
+  },
+  {
+    "slug": "sree-ramayanam-pana-malayalam-1905",
+    "title": "ശ്രീ രാമായണം പാന",
+    "author": "Ramavarma Raja and Ikku Amma Thampuran · 1905 edition",
+    "language": "ml",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sree-ramayanam-pana-malayalam-1905",
+    "textFile": "sree-ramayanam-pana-malayalam-1905.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/SreeRamayanamPana",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/SreeRamayanamPana",
+      "https://archive.org/metadata/SreeRamayanamPana"
+    ],
+    "description": "श्री रामायणम् पान का 1905 का मलयालम मुद्रित संस्करण। मूल स्कैन पृष्ठ और स्रोत जानकारी उपलब्ध हैं।"
   }
 ]
