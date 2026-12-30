@@ -38013,7 +38013,8 @@
     "rightsEvidence": [
       "https://archive.org/details/kuh.og.1031.015303",
       "https://archive.org/metadata/kuh.og.1031.015303"
-    ]
+    ],
+    "description": "श्रीभागवत महापुराण के प्रथम और द्वितीय स्कंधों का 1912 का कन्नड़ संस्करण, टीका सहित।"
   },
   {
     "slug": "debi-mahatmya-chandi-bengali-1878",
@@ -38030,7 +38031,8 @@
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.511018",
       "https://archive.org/metadata/in.ernet.dli.2015.511018"
-    ]
+    ],
+    "description": "देवीमाहात्म्य चण्डी का 1878 का बंगाली संस्करण। मूल मुद्रित पृष्ठ और संस्करण की जानकारी उपलब्ध हैं।"
   },
   {
     "slug": "tiruvacakam-tamil-1887",
@@ -38047,6 +38049,43 @@
     "rightsEvidence": [
       "https://archive.org/details/tiruvcakam00mikk",
       "https://archive.org/metadata/tiruvcakam00mikk"
-    ]
+    ],
+    "description": "माणिक्कवाचकर के तमिल शिवभक्ति पदों का 1887 का तिरुवासगम संस्करण। ऐतिहासिक मुद्रित पृष्ठ पढ़ें।"
+  },
+  {
+    "slug": "tiruppavai-tamil-1905",
+    "title": "திருப்பாவை · 1905",
+    "author": "ஆண்டாள் · 1905 commentary edition",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tiruppavai-tamil-1905",
+    "textFile": "tiruppavai-tamil-1905.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/gc-sh1-0021",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/gc-sh1-0021",
+      "https://archive.org/metadata/gc-sh1-0021"
+    ],
+    "description": "आंडाल की तमिल भक्ति रचना तिरुप्पावै का 1905 का मुद्रित संस्करण। मूल पाठ और व्याख्या के ऐतिहासिक पृष्ठ यहाँ उपलब्ध हैं।"
+  },
+  {
+    "slug": "tevaram-vedasaram-tamil-1917",
+    "title": "தேவாரம் வேதசாரம் · 1917",
+    "author": "செந்திநாதையர் · 1917 edition",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tevaram-vedasaram-tamil-1917",
+    "textFile": "tevaram-vedasaram-tamil-1917.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/gc-sh1-0460",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/gc-sh1-0460",
+      "https://archive.org/metadata/gc-sh1-0460"
+    ],
+    "description": "तमिल शैव भक्ति साहित्य का तेवारम् वेदसारम् संस्करण। 1917 के मुद्रित ग्रंथ के पृष्ठ स्रोत सहित पढ़ें।"
   }
 ]
