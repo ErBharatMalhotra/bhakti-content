@@ -6876,6 +6876,73 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:आरती-संग्रह.pdf",
     "rightsEvidence": [
       "https://commons.wikimedia.org/wiki/File:आरती-संग्रह.pdf"
+    ],
+    "scanSections": [
+      {
+        "title": "गणपति आरती",
+        "scanPage": 7,
+        "printedPage": 1
+      },
+      {
+        "title": "विष्णु आरती",
+        "scanPage": 24,
+        "printedPage": 18
+      },
+      {
+        "title": "शिव आरती",
+        "scanPage": 27,
+        "printedPage": 21
+      },
+      {
+        "title": "देवी आरती",
+        "scanPage": 45,
+        "printedPage": 39
+      },
+      {
+        "title": "सूर्य आरती",
+        "scanPage": 80,
+        "printedPage": 74
+      },
+      {
+        "title": "दत्त आरती",
+        "scanPage": 84,
+        "printedPage": 78
+      },
+      {
+        "title": "नृसिंह आरती",
+        "scanPage": 98,
+        "printedPage": 92
+      },
+      {
+        "title": "भार्गवराम आरती",
+        "scanPage": 100,
+        "printedPage": 94
+      },
+      {
+        "title": "राम आरती",
+        "scanPage": 101,
+        "printedPage": 95
+      },
+      {
+        "title": "कृष्ण आरती",
+        "scanPage": 118,
+        "printedPage": 112
+      },
+      {
+        "title": "विठ्ठल आरती",
+        "scanPage": 137,
+        "printedPage": 131
+      },
+      {
+        "title": "दशावतार आरती",
+        "scanPage": 150,
+        "printedPage": 144
+      },
+      {
+        "title": "श्रीगुरु आरती",
+        "scanPage": 152,
+        "printedPage": 146
+      }
     ]
   },
   {
