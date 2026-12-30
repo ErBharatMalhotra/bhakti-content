@@ -35189,5 +35189,141 @@
       "17": "https://sa.wikisource.org/w/index.php?oldid=329792",
       "18": "https://sa.wikisource.org/w/index.php?oldid=329794"
     }
+  },
+  {
+    "slug": "markandeya-purana-pargiter-1904",
+    "title": "मार्कण्डेय पुराण · पार्जिटर अनुवाद",
+    "author": "F. Eden Pargiter · English translation with notes, 1904",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "markandeya-purana-pargiter-1904",
+    "textFile": "markandeya-purana-pargiter-1904.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/india.history.resource.117478",
+    "license": "Asiatic Society of Bengal, 1904 edition. ऐतिहासिक संस्करण अमेरिका में सार्वजनिक डोमेन में है। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/india.history.resource.117478",
+      "https://archive.org/metadata/india.history.resource.117478"
+    ]
+  },
+  {
+    "slug": "devi-mahatmya-pargiter-1904",
+    "title": "देवीमाहात्म्य · पार्जिटर का अंग्रेज़ी अनुवाद",
+    "author": "F. Eden Pargiter · English translation, 1904",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "devi-mahatmya-pargiter-1904",
+    "textFile": "devi-mahatmya-pargiter-1904.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/india.history.resource.117478/page/n504/mode/2up",
+    "license": "मार्कण्डेय पुराण के सर्ग ८१–९३। मूल संस्करण के मुद्रित पृष्ठ ४६५–५२३। ऐतिहासिक संस्करण अमेरिका में सार्वजनिक डोमेन में है। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/india.history.resource.117478",
+      "https://archive.org/metadata/india.history.resource.117478"
+    ]
+  },
+  {
+    "slug": "markandeya-purana-banerjea-1851",
+    "title": "मार्कण्डेय पुराण · बनर्जी की प्रथम पुस्तिका",
+    "author": "K. M. Banerjea · Sanskrit with English translation, 1851",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "markandeya-purana-banerjea-1851",
+    "textFile": "markandeya-purana-banerjea-1851.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/10251149bsb",
+    "license": "पुराणसंग्रह की उपलब्ध प्रथम पुस्तिका। इसमें संस्कृत मूल के साथ अंग्रेज़ी अनुवाद है। ऐतिहासिक संस्करण अमेरिका में सार्वजनिक डोमेन में है। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/10251149bsb",
+      "https://archive.org/metadata/10251149bsb"
+    ]
+  },
+  {
+    "slug": "durga-saptashati-bengali-1901",
+    "title": "দুর্গা-সপ্তশতী (চণ্ডী) · বঙ্গানুবাদ",
+    "author": "শ্রীকৃষ্ণলাল ভূতি (कृष्णलाल भूति) · बंगाली अनुवाद",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "durga-saptashati-bengali-1901",
+    "textFile": "durga-saptashati-bengali-1901.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.477928",
+    "license": "कलकत्ता का बंगाली अनुवाद। मुद्रित शीर्षक पृष्ठ पर बंगाब्द ১৩০৮ है। डिजिटल लाइब्रेरी इसे १९०१ में दर्ज करती है। ऐतिहासिक संस्करण अमेरिका में सार्वजनिक डोमेन में है। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.477928",
+      "https://archive.org/metadata/in.ernet.dli.2015.477928"
+    ]
+  },
+  {
+    "slug": "durga-saptashati-venkateshwar-press",
+    "title": "दुर्गा सप्तशती · वेंकटेश्वर प्रेस संस्करण",
+    "author": "श्री वेंकटेश्वर प्रेस · संस्कृत मूल और हिन्दी भाषा टीका",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "durga-saptashati-venkateshwar-press",
+    "textFile": "durga-saptashati-venkateshwar-press.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.311763",
+    "license": "मुंबई से छपा संस्कृत मूल और हिन्दी टीका वाला संस्करण। अंतिम पृष्ठ पर शक १८१५ और विक्रम १९५० (१८९३–९४) अंकित है; डिजिटल सूची का १८९० वर्ष इससे मेल नहीं खाता। ऐतिहासिक संस्करण अमेरिका में सार्वजनिक डोमेन में है। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.311763",
+      "https://archive.org/metadata/in.ernet.dli.2015.311763"
+    ]
+  },
+  {
+    "slug": "devi-mahatmya-bengali-mukhopadhyay-1878",
+    "title": "সানুবাদ দেবীমাহাত্ম্য চণ্ডী · বিজয়নাথ সংস্করণ",
+    "author": "শ্রীবিজয়নাথ মুখোপাধ্যায় · बंगाली अनुवाद",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "devi-mahatmya-bengali-mukhopadhyay-1878",
+    "textFile": "devi-mahatmya-bengali-mukhopadhyay-1878.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.511018",
+    "license": "दूसरा बंगाली संस्करण। मुद्रित शीर्षक पर बंगाब्द ১২৮৫ (१८७८–७९) है। ऐतिहासिक संस्करण अमेरिका में सार्वजनिक डोमेन में है। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.511018",
+      "https://archive.org/metadata/in.ernet.dli.2015.511018"
+    ]
+  },
+  {
+    "slug": "chandi-bengali-nyayaratna-1908",
+    "title": "চণ্ডী · রামগতি ন্যায়রত্ন সংস্করণ",
+    "author": "রামগতি ন্যায়রত্ন · बंगाली अनुवाद",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "chandi-bengali-nyayaratna-1908",
+    "textFile": "chandi-bengali-nyayaratna-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.512539",
+    "license": "बंगाली में छपा ऐतिहासिक चण्डी संस्करण। मुद्रित शीर्षक पर बंगाब्द ১৩১৫ (१९०८–०९) है। ऐतिहासिक संस्करण अमेरिका में सार्वजनिक डोमेन में है। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.512539",
+      "https://archive.org/metadata/in.ernet.dli.2015.512539"
+    ]
+  },
+  {
+    "slug": "durga-saptashati-durga-pradipa-1919",
+    "title": "दुर्गा सप्तशती · दुर्गाप्रदीप टीका",
+    "author": "ब्रजवल्लभ शर्मा (संपादक) · संस्कृत मूल और दुर्गाप्रदीप टीका",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "durga-saptashati-durga-pradipa-1919",
+    "textFile": "durga-saptashati-durga-pradipa-1919.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/vize_durga-saptashati-with-durga-pradipa-commentary-edited-by-brajavallabha-shar",
+    "license": "ऐतिहासिक संस्कृत संस्करण, डिजिटल सूची में १९१९। eGangotri और MIDF द्वारा CC0 अंकित स्कैन। आधुनिक संग्रहकर्ता का परिचय देने वाले आखिरी दो PDF पृष्ठ शामिल नहीं हैं। ऐतिहासिक संस्करण अमेरिका में सार्वजनिक डोमेन में है। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/vize_durga-saptashati-with-durga-pradipa-commentary-edited-by-brajavallabha-shar",
+      "https://archive.org/metadata/vize_durga-saptashati-with-durga-pradipa-commentary-edited-by-brajavallabha-shar"
+    ]
   }
 ]
