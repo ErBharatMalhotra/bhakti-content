@@ -38572,5 +38572,73 @@
       "https://archive.org/metadata/in.ernet.dli.2015.513337"
     ],
     "description": "कृष्णदास बाबाजी के श्रीश्रीभक्तमाल ग्रंथ का दूसरा बंगाली संस्करण। ऐतिहासिक मुद्रित पृष्ठ उपलब्ध हैं।"
+  },
+  {
+    "slug": "ath-mantra-ramayanam-1910",
+    "title": "अथ मन्त्र रामायणम् · १९१०",
+    "author": "गोविन्द सूरी · १९१०",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ath-mantra-ramayanam-1910",
+    "textFile": "ath-mantra-ramayanam-1910.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.345508",
+    "license": "ऐतिहासिक मुद्रित संस्करण का उपलब्ध स्कैन। प्रकाशन वर्ष के आधार पर अमेरिका में सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.345508",
+      "https://archive.org/metadata/in.ernet.dli.2015.345508"
+    ]
+  },
+  {
+    "slug": "havan-mantra-arth-sahit-1923",
+    "title": "हवन मन्त्र अर्थ सहित · १९२३",
+    "author": "स्वामी दयानन्द · १९२३",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "havan-mantra-arth-sahit-1923",
+    "textFile": "havan-mantra-arth-sahit-1923.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.345556",
+    "license": "ऐतिहासिक मुद्रित संस्करण का उपलब्ध स्कैन। प्रकाशन वर्ष के आधार पर अमेरिका में सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.345556",
+      "https://archive.org/metadata/in.ernet.dli.2015.345556"
+    ]
+  },
+  {
+    "slug": "samvedasya-mantra-samhinta-1923",
+    "title": "सामवेदस्य मन्त्र संहिता · १९२३",
+    "author": "मन्त्राणां ऋषि · १९२३",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "samvedasya-mantra-samhinta-1923",
+    "textFile": "samvedasya-mantra-samhinta-1923.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.312182",
+    "license": "ऐतिहासिक मुद्रित संस्करण का उपलब्ध स्कैन। प्रकाशन वर्ष के आधार पर अमेरिका में सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.312182",
+      "https://archive.org/metadata/in.ernet.dli.2015.312182"
+    ]
+  },
+  {
+    "slug": "mantra-shastro-padeshak-1810",
+    "title": "मन्त्र शास्त्रोपदेशक · १८१०",
+    "author": "पंडित गौरी शंकर शर्मा · १८१०",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mantra-shastro-padeshak-1810",
+    "textFile": "mantra-shastro-padeshak-1810.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.311345",
+    "license": "ऐतिहासिक मुद्रित संस्करण का उपलब्ध स्कैन। प्रकाशन वर्ष के आधार पर अमेरिका में सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.311345",
+      "https://archive.org/metadata/in.ernet.dli.2015.311345"
+    ]
   }
 ]
