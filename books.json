@@ -37184,5 +37184,132 @@
       "https://sa.wikisource.org/w/index.php?oldid=399667",
       "https://creativecommons.org/licenses/by-sa/4.0/"
     ]
+  },
+  {
+    "slug": "uddhava-gita-sanskrit",
+    "title": "उद्धव गीता · उपलब्ध संस्कृत पाठ",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "uddhava-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=46959",
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "उद्धवगीता १",
+      "2": "उद्धवगीता २",
+      "3": "उद्धवगीता ३",
+      "4": "उद्धवगीता ४",
+      "5": "उद्धवगीता ५",
+      "6": "उद्धवगीता ६",
+      "7": "उद्धवगीता ७"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=46959",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=46963",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=46966",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=46969",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=46973",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=46976",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=46978"
+    },
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों का पाठ CC BY-SA 4.0 के अंतर्गत। स्रोत पृष्ठों पर पाठांतर देखें।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=46959",
+      "https://sa.wikisource.org/w/index.php?oldid=46963",
+      "https://sa.wikisource.org/w/index.php?oldid=46966",
+      "https://sa.wikisource.org/w/index.php?oldid=46969",
+      "https://sa.wikisource.org/w/index.php?oldid=46973",
+      "https://sa.wikisource.org/w/index.php?oldid=46976",
+      "https://sa.wikisource.org/w/index.php?oldid=46978",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "ribhu-gita-sanskrit",
+    "title": "ऋभु गीता · उपलब्ध संस्कृत पाठ",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "ribhu-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=46985",
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "ऋभुगीता १",
+      "2": "ऋभुगीता २",
+      "3": "ऋभुगीता ३",
+      "4": "ऋभुगीता ४"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=46985",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=46987",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=46989",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=46991"
+    },
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों का पाठ CC BY-SA 4.0 के अंतर्गत। स्रोत पृष्ठों पर पाठांतर देखें।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=46985",
+      "https://sa.wikisource.org/w/index.php?oldid=46987",
+      "https://sa.wikisource.org/w/index.php?oldid=46989",
+      "https://sa.wikisource.org/w/index.php?oldid=46991",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "rama-gita-sanskrit",
+    "title": "रामगीता",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "rama-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=47013",
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "रामगीता"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=47013"
+    },
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों का पाठ CC BY-SA 4.0 के अंतर्गत। स्रोत पृष्ठों पर पाठांतर देखें।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=47013",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "slug": "vichakhu-gita-sanskrit",
+    "title": "विचखु गीता",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "textFile": "vichakhu-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=47062",
+    "sourceWiki": "sa",
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "विचखुगीता"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=47062"
+    },
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "संस्कृत विकिस्रोत के संपादकों का पाठ CC BY-SA 4.0 के अंतर्गत। स्रोत पृष्ठों पर पाठांतर देखें।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=47062",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
   }
 ]
