@@ -32075,5 +32075,37 @@
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.446875"
     ]
+  },
+  {
+    "slug": "ramayana-tulsidas-growse-ayodhya",
+    "title": "The Ramayana of Tulsidas · Book II: Ayodhya",
+    "author": "F. S. Growse · English translation, 1878",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ramayana-tulsidas-growse-ayodhya",
+    "textFile": "ramayana-tulsidas-growse-ayodhya.txt",
+    "rightsStatus": "verified",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ और डिजिटल लाइब्रेरी रिकॉर्ड से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन; स्थानीय कानून भिन्न हो सकते हैं।",
+    "sourceUrl": "https://archive.org/details/india.history.resource.78243",
+    "rightsEvidence": [
+      "https://archive.org/details/india.history.resource.78243"
+    ]
+  },
+  {
+    "slug": "panchatantra-purnabhadra-hertel",
+    "title": "पञ्चतन्त्र · पूर्णभद्र पाठ",
+    "author": "Johannes Hertel · Sanskrit text edition, 1912",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "panchatantra-purnabhadra-hertel",
+    "textFile": "panchatantra-purnabhadra-hertel.txt",
+    "rightsStatus": "verified",
+    "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ और डिजिटल लाइब्रेरी रिकॉर्ड से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन; स्थानीय कानून भिन्न हो सकते हैं।",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.283597",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.283597"
+    ]
   }
 ]
