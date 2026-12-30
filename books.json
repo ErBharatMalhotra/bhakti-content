@@ -34061,5 +34061,436 @@
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.96046"
     ]
+  },
+  {
+    "slug": "ashtavakra-gita-sanskrit",
+    "title": "अष्टावक्रगीता",
+    "author": "अष्टावक्र परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "ashtavakra-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%B5%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%B5%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "अध्याय 1",
+      "2": "अध्याय 2",
+      "3": "अध्याय 3",
+      "4": "अध्याय 4",
+      "5": "अध्याय 5",
+      "6": "अध्याय 6",
+      "7": "अध्याय 7",
+      "8": "अध्याय 8",
+      "9": "अध्याय 9",
+      "10": "अध्याय 10",
+      "11": "अध्याय 11",
+      "12": "अध्याय 12",
+      "13": "अध्याय 13",
+      "14": "अध्याय 14",
+      "15": "अध्याय 15",
+      "16": "अध्याय 16",
+      "17": "अध्याय 17",
+      "18": "अध्याय 18",
+      "19": "अध्याय 19",
+      "20": "अध्याय 20"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "8": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "9": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "10": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "11": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "12": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "13": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "14": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "15": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "16": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "17": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "18": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "19": "https://sa.wikisource.org/w/index.php?oldid=302658",
+      "20": "https://sa.wikisource.org/w/index.php?oldid=302658"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "avadhuta-gita-sanskrit",
+    "title": "अवधूतगीता",
+    "author": "दत्तात्रेय परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "avadhuta-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%B5%E0%A4%A7%E0%A5%82%E0%A4%A4%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%B5%E0%A4%A7%E0%A5%82%E0%A4%A4%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "अथ प्रथमोऽध्यायः॥",
+      "2": "अथ द्वितीयोऽध्यायः॥",
+      "3": "अथ तृतीयोऽध्यायः॥",
+      "4": "अथ चतुर्थोऽध्यायः॥",
+      "5": "अथ पञ्चमोध्यायः॥",
+      "6": "अथ षष्ठमोऽध्यायः॥",
+      "7": "अथ सप्तमोऽध्यायः॥",
+      "8": "अथ अष्टमोऽध्यायः॥"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=410170",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=410170",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=410170",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=410170",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=410170",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=410170",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=410170",
+      "8": "https://sa.wikisource.org/w/index.php?oldid=410170"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "vivekachudamani-sanskrit",
+    "title": "विवेकचूडामणिः",
+    "author": "शंकराचार्य परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "vivekachudamani-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%95%E0%A4%9A%E0%A5%82%E0%A4%A1%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%E0%A4%83",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%95%E0%A4%9A%E0%A5%82%E0%A4%A1%E0%A4%BE%E0%A4%AE%E0%A4%A3%E0%A4%BF%E0%A4%83",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "विवेकचूडामणिः"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=416838"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "aparokshanubhuti-sanskrit",
+    "title": "अपरोक्षानुभूतिः",
+    "author": "शंकराचार्य परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "aparokshanubhuti-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%AA%E0%A4%B0%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%AD%E0%A5%82%E0%A4%A4%E0%A4%BF%E0%A4%83",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%AA%E0%A4%B0%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%AD%E0%A5%82%E0%A4%A4%E0%A4%BF%E0%A4%83",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "अपरोक्षानुभूतिः"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=201298"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "vedantasara-sadananda-sanskrit",
+    "title": "वेदान्तसारः",
+    "author": "सदानन्द योगीन्द्र",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "vedantasara-sadananda-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%83",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%83",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "वेदान्तसारः"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=334146"
+    }
+  },
+  {
+    "slug": "drig-drishya-viveka-sanskrit",
+    "title": "दृग्दृश्यविवेकः",
+    "author": "भारती तीर्थ · स्रोत के अनुसार",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "drig-drishya-viveka-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A5%83%E0%A4%97%E0%A5%8D%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%95%E0%A4%83",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A5%83%E0%A4%97%E0%A5%8D%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%95%E0%A4%83",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "दृग्दृश्यविवेकः"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=329171"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "atma-bodha-sanskrit",
+    "title": "आत्मबोधः",
+    "author": "शंकराचार्य परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "atma-bodha-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%AC%E0%A5%8B%E0%A4%A7%E0%A4%83",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%AC%E0%A5%8B%E0%A4%A7%E0%A4%83",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "आत्मबोधः"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=410844"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "upadeshasahasri-prose-sanskrit",
+    "title": "उपदेशसाहस्री (गद्यप्रबन्धः)",
+    "author": "शंकराचार्य परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "upadeshasahasri-prose-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%89%E0%A4%AA%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A5%80_%28%E0%A4%97%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83%29",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%89%E0%A4%AA%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A5%80_%28%E0%A4%97%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83%29",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "उपदेशसाहस्री (गद्यप्रबन्धः)"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=329178"
+    }
+  },
+  {
+    "slug": "tattvabodha-sanskrit",
+    "title": "तत्त्वबोधः",
+    "author": "शंकराचार्य परंपरा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "tattvabodha-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B5%E0%A4%AC%E0%A5%8B%E0%A4%A7%E0%A4%83",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "प्राचीन संस्कृत मूल पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B5%E0%A4%AC%E0%A5%8B%E0%A4%A7%E0%A4%83",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "तत्त्वबोधः"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=212537"
+    }
+  },
+  {
+    "slug": "panchadashi-sanskrit",
+    "title": "पञ्चदशी",
+    "author": "विद्यारण्यः",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "sa",
+    "textFile": "panchadashi-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%A6%E0%A4%B6%E0%A5%80",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "पंद्रह प्रकरणों का संस्कृत पाठ। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%A6%E0%A4%B6%E0%A5%80",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "प्रत्यक्तत्त्वविवेकः",
+      "2": "पञ्चमहाभूतविवेकः",
+      "3": "पञ्चकोशविवेकः",
+      "4": "द्वैतविवेकः",
+      "5": "महावाक्यविवेकः",
+      "6": "चित्रदीपः",
+      "7": "तृप्तिदीपः",
+      "8": "कूटस्थदीपः",
+      "9": "ध्यानदीपः",
+      "10": "नाटकदीपः",
+      "11": "ब्रह्मानन्दे योगानन्दः",
+      "12": "ब्रह्मानन्दे आत्मानन्दः",
+      "13": "ब्रह्मानन्दे अद्वैतानन्दः",
+      "14": "ब्रह्मानन्दे विद्यानन्दः",
+      "15": "ब्रह्मानन्दे विषयानन्दः"
+    },
+    "sourceUrlsById": {
+      "1": "https://sa.wikisource.org/w/index.php?oldid=304011",
+      "2": "https://sa.wikisource.org/w/index.php?oldid=198159",
+      "3": "https://sa.wikisource.org/w/index.php?oldid=198157",
+      "4": "https://sa.wikisource.org/w/index.php?oldid=198165",
+      "5": "https://sa.wikisource.org/w/index.php?oldid=198167",
+      "6": "https://sa.wikisource.org/w/index.php?oldid=198168",
+      "7": "https://sa.wikisource.org/w/index.php?oldid=198170",
+      "8": "https://sa.wikisource.org/w/index.php?oldid=198171",
+      "9": "https://sa.wikisource.org/w/index.php?oldid=198184",
+      "10": "https://sa.wikisource.org/w/index.php?oldid=198185",
+      "11": "https://sa.wikisource.org/w/index.php?oldid=198186",
+      "12": "https://sa.wikisource.org/w/index.php?oldid=198187",
+      "13": "https://sa.wikisource.org/w/index.php?oldid=198190",
+      "14": "https://sa.wikisource.org/w/index.php?oldid=198192",
+      "15": "https://sa.wikisource.org/w/index.php?oldid=198193"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "amritanubhav-marathi",
+    "title": "अमृतानुभव · उपलब्ध अध्याय",
+    "author": "संत ज्ञानेश्वर",
+    "language": "mr",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "mr",
+    "textFile": "amritanubhav-marathi.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://mr.wikisource.org/wiki/%E0%A4%85%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%AD%E0%A4%B5_%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF_%E0%A5%A7",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "उपलब्ध मराठी अध्याय १, ३ आणि ४। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://mr.wikisource.org/wiki/%E0%A4%85%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%AD%E0%A4%B5_%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF_%E0%A5%A7",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "अध्याय १",
+      "3": "अध्याय ३",
+      "4": "अध्याय ४"
+    },
+    "sourceUrlsById": {
+      "1": "https://mr.wikisource.org/w/index.php?oldid=86280",
+      "3": "https://mr.wikisource.org/w/index.php?oldid=86282",
+      "4": "https://mr.wikisource.org/w/index.php?oldid=86267"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "bhavartha-ramayana-balakanda-marathi",
+    "title": "भावार्थ रामायण · बालकांडाचा पहिला अध्याय",
+    "author": "संत एकनाथ",
+    "language": "mr",
+    "kind": "ग्रंथ",
+    "format": "source-chapters",
+    "sourceWiki": "mr",
+    "textFile": "bhavartha-ramayana-balakanda-marathi.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://mr.wikisource.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5_%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF_%E0%A4%AA%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "बालकांडाचा पहिला उपलब्ध मराठी अध्याय। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://mr.wikisource.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5_%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF_%E0%A4%AA%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "stableChapterIds": true,
+    "chapterTitlesById": {
+      "1": "बालकांड · अध्याय पहिला"
+    },
+    "sourceUrlsById": {
+      "1": "https://mr.wikisource.org/w/index.php?oldid=156985"
+    },
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
+  },
+  {
+    "slug": "namdev-abhang-gatha-marathi",
+    "title": "नामदेव अभंगगाथा · उपलब्ध अभंग",
+    "author": "संत नामदेव",
+    "language": "mr",
+    "kind": "भक्ति पद",
+    "format": "numbered-poems",
+    "sourceWiki": "mr",
+    "textFile": "namdev-abhang-gatha-marathi.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://mr.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A5%87%E0%A4%B5_%E0%A4%85%E0%A4%AD%E0%A4%82%E0%A4%97%E0%A4%97%E0%A4%BE%E0%A4%A5%E0%A4%BE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "उपलब्ध मराठी अभंग। स्रोताचे क्रमांक आणि पाठभेद जतन केले आहेत। विकिस्रोत लिप्यंतरण CC BY-SA 4.0 के अंतर्गत है। प्रदर्शन चिह्न हटाए गए हैं।",
+    "rightsEvidence": [
+      "https://mr.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A5%87%E0%A4%B5_%E0%A4%85%E0%A4%AD%E0%A4%82%E0%A4%97%E0%A4%97%E0%A4%BE%E0%A4%A5%E0%A4%BE",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "poemLabel": "अभंग",
+    "stablePoemIds": true
   }
 ]
