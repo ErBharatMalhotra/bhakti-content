@@ -40132,5 +40132,56 @@
       "https://indike.org/pramana/in.lit.ramayana.bhasa.bhavartha%2Aed1888",
       "https://www.granthsanjeevani.com/jspui/handle/123456789/72510"
     ]
+  },
+  {
+    "slug": "eknath-bhaktalilamrita-abbott-1927",
+    "title": "Eknath · Bhaktalilamrita (1927)",
+    "author": "Mahipati · English translation by Justin E. Abbott",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "eknath-bhaktalilamrita-abbott-1927",
+    "textFile": "eknath-bhaktalilamrita-abbott-1927.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/Ekanath.Bhaktalilamrita",
+    "license": "Historical published edition, 1927–1930. Translator Justin E. Abbott died in 1932. Original edition facsimile; no modern additions.",
+    "rightsEvidence": [
+      "https://archive.org/details/Ekanath.Bhaktalilamrita",
+      "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/101478.pdf"
+    ]
+  },
+  {
+    "slug": "dasopant-digambar-abbott-1927",
+    "title": "Dasopant Digambar (1927)",
+    "author": "Justin E. Abbott · Translation of the Dasopant Charitra",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "dasopant-digambar-abbott-1927",
+    "textFile": "dasopant-digambar-abbott-1927.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.61808",
+    "license": "Historical published edition, 1927–1930. Translator Justin E. Abbott died in 1932. Original edition facsimile; no modern additions.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.61808",
+      "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/101478.pdf"
+    ]
+  },
+  {
+    "slug": "tukaram-bhaktalilamrita-abbott-1930",
+    "title": "Tukaram · Bhaktalilamrita (1930)",
+    "author": "Mahipati · Justin E. Abbott",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tukaram-bhaktalilamrita-abbott-1930",
+    "textFile": "tukaram-bhaktalilamrita-abbott-1930.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/tukaramtranslati0000mahi",
+    "license": "Historical published edition, 1927–1930. Translator Justin E. Abbott died in 1932. Original edition facsimile; no modern additions.",
+    "rightsEvidence": [
+      "https://archive.org/details/tukaramtranslati0000mahi",
+      "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/101478.pdf"
+    ]
   }
 ]
