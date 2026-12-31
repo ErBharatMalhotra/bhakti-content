@@ -32159,7 +32159,10 @@
     "sourceUrl": "https://archive.org/details/india.history.resource.78243",
     "rightsEvidence": [
       "https://archive.org/details/india.history.resource.78243"
-    ]
+    ],
+    "ocrFile": "ocr/ramayana-tulsidas-growse-ayodhya.json",
+    "ocrSourceUrl": "https://archive.org/details/india.history.resource.78243",
+    "ocrMethod": "local-tesseract"
   },
   {
     "slug": "panchatantra-purnabhadra-hertel",
@@ -32512,7 +32515,10 @@
     "sourceUrl": "https://archive.org/details/gainasutras01jacouoft",
     "rightsEvidence": [
       "https://archive.org/details/gainasutras01jacouoft"
-    ]
+    ],
+    "ocrFile": "ocr/jaina-sutras-jacobi-part-1.json",
+    "ocrSourceUrl": "https://archive.org/details/gainasutras01jacouoft",
+    "ocrMethod": "local-tesseract"
   },
   {
     "slug": "jaina-sutras-jacobi-part-2",
@@ -32528,7 +32534,10 @@
     "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.282337",
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.282337"
-    ]
+    ],
+    "ocrFile": "ocr/jaina-sutras-jacobi-part-2.json",
+    "ocrSourceUrl": "https://archive.org/details/in.ernet.dli.2015.282337",
+    "ocrMethod": "local-tesseract"
   },
   {
     "slug": "yoga-vasishtha-vairagya-sanskrit",
@@ -34081,7 +34090,10 @@
     "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.62046",
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.62046"
-    ]
+    ],
+    "ocrFile": "ocr/yoga-vasishtha-mitra-vol-1.json",
+    "ocrSourceUrl": "https://archive.org/details/in.ernet.dli.2015.62046",
+    "ocrMethod": "local-tesseract"
   },
   {
     "slug": "yoga-vasishtha-mitra-vol-2",
@@ -34097,7 +34109,10 @@
     "sourceUrl": "https://archive.org/details/yogavasishthamah0002unse",
     "rightsEvidence": [
       "https://archive.org/details/yogavasishthamah0002unse"
-    ]
+    ],
+    "ocrFile": "ocr/yoga-vasishtha-mitra-vol-2.json",
+    "ocrSourceUrl": "https://archive.org/details/yogavasishthamah0002unse",
+    "ocrMethod": "local-tesseract"
   },
   {
     "slug": "yoga-vasishtha-mitra-vol-3",
@@ -34113,7 +34128,10 @@
     "sourceUrl": "https://archive.org/details/yoga-vasishtha-maharamayana-vol-3",
     "rightsEvidence": [
       "https://archive.org/details/yoga-vasishtha-maharamayana-vol-3"
-    ]
+    ],
+    "ocrFile": "ocr/yoga-vasishtha-mitra-vol-3.json",
+    "ocrSourceUrl": "https://archive.org/details/yoga-vasishtha-maharamayana-vol-3",
+    "ocrMethod": "local-tesseract"
   },
   {
     "slug": "yoga-vasishtha-mitra-vol-4",
@@ -34129,7 +34147,10 @@
     "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.96046",
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.96046"
-    ]
+    ],
+    "ocrFile": "ocr/yoga-vasishtha-mitra-vol-4.json",
+    "ocrSourceUrl": "https://archive.org/details/in.ernet.dli.2015.96046",
+    "ocrMethod": "local-tesseract"
   },
   {
     "slug": "ashtavakra-gita-sanskrit",
@@ -35274,7 +35295,10 @@
     "rightsEvidence": [
       "https://archive.org/details/india.history.resource.117478",
       "https://archive.org/metadata/india.history.resource.117478"
-    ]
+    ],
+    "ocrFile": "ocr/markandeya-purana-pargiter-1904.json",
+    "ocrSourceUrl": "https://archive.org/details/india.history.resource.117478",
+    "ocrMethod": "local-tesseract"
   },
   {
     "slug": "devi-mahatmya-pargiter-1904",
@@ -38031,7 +38055,10 @@
     "rightsEvidence": [
       "https://archive.org/details/bijakofkabirtran00kabiuoft",
       "https://archive.org/metadata/bijakofkabirtran00kabiuoft"
-    ]
+    ],
+    "ocrFile": "ocr/bijak-kabir-ahmad-shah-1917.json",
+    "ocrSourceUrl": "https://archive.org/details/bijakofkabirtran00kabiuoft",
+    "ocrMethod": "local-tesseract"
   },
   {
     "slug": "bhaktamal-bengali-1898",
