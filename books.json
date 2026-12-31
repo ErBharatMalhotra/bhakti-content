@@ -40183,5 +40183,73 @@
       "https://archive.org/details/tukaramtranslati0000mahi",
       "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/101478.pdf"
     ]
+  },
+  {
+    "slug": "stotramala-abbott-1929",
+    "title": "Stotramala · A Garland of Hindu Prayers (1929)",
+    "author": "Justin E. Abbott · Translations of Marathi saint prayers",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "stotramala-abbott-1929",
+    "textFile": "stotramala-abbott-1929.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/shn.unset0000unse_n5g8.1929",
+    "license": "Historical published edition, 1926–1929. Translator Justin E. Abbott died in 1932. Original edition facsimile; no modern additions.",
+    "rightsEvidence": [
+      "https://archive.org/details/shn.unset0000unse_n5g8.1929",
+      "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/101478.pdf"
+    ]
+  },
+  {
+    "slug": "bahina-bai-abbott-1929",
+    "title": "Bahina Bai · Autobiography and Verses (1929)",
+    "author": "Bahina Bai · Translation by Justin E. Abbott",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bahina-bai-abbott-1929",
+    "textFile": "bahina-bai-abbott-1929.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.61668",
+    "license": "Historical published edition, 1926–1929. Translator Justin E. Abbott died in 1932. Original edition facsimile; no modern additions.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.61668",
+      "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/101478.pdf"
+    ]
+  },
+  {
+    "slug": "bhanudas-abbott-1926",
+    "title": "Bhanudas · Bhaktavijaya (1926)",
+    "author": "Mahipati · Translation by Justin E. Abbott",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhanudas-abbott-1926",
+    "textFile": "bhanudas-abbott-1926.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/dli.ernet.236982",
+    "license": "Historical published edition, 1926–1929. Translator Justin E. Abbott died in 1932. Original edition facsimile; no modern additions.",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ernet.236982",
+      "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/101478.pdf"
+    ]
+  },
+  {
+    "slug": "bhikshugita-abbott-1926",
+    "title": "Bhikshugita · The Mendicant’s Song (1926)",
+    "author": "Eknath · Translation by Justin E. Abbott",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhikshugita-abbott-1926",
+    "textFile": "bhikshugita-abbott-1926.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/dli.ernet.236983",
+    "license": "Historical published edition, 1926–1929. Translator Justin E. Abbott died in 1932. Original edition facsimile; no modern additions.",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ernet.236983",
+      "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/101478.pdf"
+    ]
   }
 ]
