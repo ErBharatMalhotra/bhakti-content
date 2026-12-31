@@ -40395,5 +40395,53 @@
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.477853"
     ]
+  },
+  {
+    "slug": "adhyatma-ramayana-kirtanalu-telugu-1924",
+    "title": "అధ్యాత్మ రామాయణ కీర్తనలు",
+    "author": "సుబ్రహ్మణ్య కవి · 1924",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "adhyatma-ramayana-kirtanalu-telugu-1924",
+    "textFile": "adhyatma-ramayana-kirtanalu-telugu-1924.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/dli.ministry.27528",
+    "license": "Historical printed edition (1924). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ministry.27528"
+    ]
+  },
+  {
+    "slug": "sadakshariyya-vachana-kannada-1892",
+    "title": "ಸಡಕ್ಷರಿಯ್ಯ ವಚನ · ಸಟೀಕ",
+    "author": "ಸಡಕ್ಷರಿಯ್ಯ ವಚನ · 1892 ಆವೃತ್ತಿ",
+    "language": "kn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sadakshariyya-vachana-kannada-1892",
+    "textFile": "sadakshariyya-vachana-kannada-1892.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/kuh.ag.976.s004072",
+    "license": "Historical printed edition (1892). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/kuh.ag.976.s004072"
+    ]
+  },
+  {
+    "slug": "ramprasad-sen-granthabali-bengali",
+    "title": "কবিরঞ্জন রামপ্রসাদ সেনের গ্রন্থাবলী",
+    "author": "রামপ্রসাদ সেন · ঐতিহাসিক সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ramprasad-sen-granthabali-bengali",
+    "textFile": "ramprasad-sen-granthabali-bengali.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/KabiranjanRamprasadSenGranthabali",
+    "license": "Historical printed edition (historical). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/KabiranjanRamprasadSenGranthabali"
+    ]
   }
 ]
