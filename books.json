@@ -38852,5 +38852,41 @@
       "https://archive.org/details/in.ernet.dli.2015.422812",
       "https://commons.wikimedia.org/wiki/File:Mirabaina_Pad.pdf"
     ]
+  },
+  {
+    "slug": "shrikrishna-jayanti-vratotsava-bhajan-1914",
+    "title": "श्रीकृष्णजयंतीव्रतोत्सव-भजन · १९१४",
+    "author": "मराठी मुद्रित संस्करण · १९१४",
+    "language": "mr",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "shrikrishna-jayanti-vratotsava-bhajan-1914",
+    "textFile": "shrikrishna-jayanti-vratotsava-bhajan-1914.txt",
+    "rightsStatus": "verified",
+    "license": "Historical printed edition, 1914 or 1927; public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.494908",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.494908",
+      "https://archive.org/metadata/in.ernet.dli.2015.494908",
+      "Printed title page and historical edition date reviewed."
+    ]
+  },
+  {
+    "slug": "baishnab-ratna-kirtan-1927",
+    "title": "বৈষ্ণৱ-ৰত্ন কীৰ্ত্তন",
+    "author": "শ্ৰীশিৱৰাম দত্ত · ১৯২৭ সংস্কৰণ",
+    "language": "as",
+    "kind": "कीर्तन",
+    "format": "facsimile",
+    "scanDirectory": "baishnab-ratna-kirtan-1927",
+    "textFile": "baishnab-ratna-kirtan-1927.txt",
+    "rightsStatus": "verified",
+    "license": "Historical printed edition, 1914 or 1927; public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.450906",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.450906",
+      "https://archive.org/metadata/in.ernet.dli.2015.450906",
+      "Printed title page and historical edition date reviewed."
+    ]
   }
 ]
