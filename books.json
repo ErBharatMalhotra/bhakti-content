@@ -40523,5 +40523,149 @@
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.453225"
     ]
+  },
+  {
+    "slug": "sankardev-bezbarua-assamese-1911",
+    "title": "শংকৰদেৱ",
+    "author": "লক্ষ্মীনাথ বেজবৰুৱা · 1911",
+    "language": "as",
+    "kind": "ऐतिहासिक अध्ययन",
+    "format": "facsimile",
+    "scanDirectory": "sankardev-bezbarua-assamese-1911",
+    "textFile": "sankardev-bezbarua-assamese-1911.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.452950",
+    "license": "Historical printed edition (1911). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.452950"
+    ]
+  },
+  {
+    "slug": "kambarude-ramayana-kadha-gadyam-malayalam-1922",
+    "title": "കമ്പരുടെ രാമായണകഥ ഗദ്യം",
+    "author": "സി. കുഞ്ഞിരാമ മേനോൻ · 1922",
+    "language": "ml",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "kambarude-ramayana-kadha-gadyam-malayalam-1922",
+    "textFile": "kambarude-ramayana-kadha-gadyam-malayalam-1922.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/KambarudeRamayanaKadhaGadyam",
+    "license": "Historical printed edition (1922). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/KambarudeRamayanaKadhaGadyam"
+    ]
+  },
+  {
+    "slug": "kamba-ramayana-kadhamrutham-malayalam-1928",
+    "title": "ശ്രീ കംബരാമായണ കഥാമൃതം",
+    "author": "നാരായണൻ പനങ്ങടാവത്ത് · 1928",
+    "language": "ml",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "kamba-ramayana-kadhamrutham-malayalam-1928",
+    "textFile": "kamba-ramayana-kadhamrutham-malayalam-1928.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.277638",
+    "license": "Historical printed edition (1928). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.277638"
+    ]
+  },
+  {
+    "slug": "srimat-bhagavatam-bhasha-malayalam-vol-2-1926",
+    "title": "ശ്രീമദ് ഭാഗവതം ഭാഷ · ഭാഗം 2",
+    "author": "കൊളത്തേരി ശങ്കര മേനോൻ · 1926",
+    "language": "ml",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "srimat-bhagavatam-bhasha-malayalam-vol-2-1926",
+    "textFile": "srimat-bhagavatam-bhasha-malayalam-vol-2-1926.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/dli.ernet.277607",
+    "license": "Historical printed edition (1926). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ernet.277607"
+    ]
+  },
+  {
+    "slug": "tiruppukal-tamil-1891",
+    "title": "திருப்புகழ்",
+    "author": "அருணகிரிநாதர் · 1891 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tiruppukal-tamil-1891",
+    "textFile": "tiruppukal-tamil-1891.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.293390",
+    "license": "Historical printed edition (1891). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.293390"
+    ]
+  },
+  {
+    "slug": "mayilai-chalakkalampakam-tiruppukal-tamil-1924",
+    "title": "மயிலாசலக்கலம்பகம் திருப்புகழ்",
+    "author": "தண்டபாணிசுவாமி · 1924 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mayilai-chalakkalampakam-tiruppukal-tamil-1924",
+    "textFile": "mayilai-chalakkalampakam-tiruppukal-tamil-1924.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.292894",
+    "license": "Historical printed edition (1924). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.292894"
+    ]
+  },
+  {
+    "slug": "periya-tirumoli-tamil-books-8-11-1911",
+    "title": "பெரிய திருமொழி · 8–11 பத்து",
+    "author": "திருமங்கையாழ்வார் · 1911 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "periya-tirumoli-tamil-books-8-11-1911",
+    "textFile": "periya-tirumoli-tamil-books-8-11-1911.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/31761121116206",
+    "license": "Historical printed edition (1911). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/31761121116206"
+    ]
+  },
+  {
+    "slug": "periya-tirumoli-tamil-books-4-7-1909",
+    "title": "பெரிய திருமொழி · 4–7 பத்து",
+    "author": "திருமங்கையாழ்வார் · 1909 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "periya-tirumoli-tamil-books-4-7-1909",
+    "textFile": "periya-tirumoli-tamil-books-4-7-1909.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/31761121116214",
+    "license": "Historical printed edition (1909). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/31761121116214"
+    ]
+  },
+  {
+    "slug": "periya-tirumoli-tamil-books-1-3-1908",
+    "title": "பெரிய திருமொழி · 1–3 பத்து",
+    "author": "திருமங்கையாழ்வார் · 1908 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "periya-tirumoli-tamil-books-1-3-1908",
+    "textFile": "periya-tirumoli-tamil-books-1-3-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/gc-sh1-0352",
+    "license": "Historical printed edition (1908). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/gc-sh1-0352"
+    ]
   }
 ]
