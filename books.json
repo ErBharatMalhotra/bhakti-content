@@ -38834,5 +38834,22 @@
       "https://archive.org/details/in.ernet.dli.2015.353203",
       "https://commons.wikimedia.org/wiki/File:মীরাবাঈ_-_বসন্তকুমার_চট্টোপাধ্যায়_(১৯২৮).pdf"
     ]
+  },
+  {
+    "slug": "mirabai-pad-gujarati",
+    "title": "મીરાંબાઈનાં પદ",
+    "author": "મીરાંબાઈ · ગુજરાતી મુદ્રિત સંકલન",
+    "language": "gu",
+    "kind": "भक्ति पद",
+    "format": "facsimile",
+    "scanDirectory": "mirabai-pad-gujarati",
+    "textFile": "mirabai-pad-gujarati.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.422812",
+    "license": "ऐतिहासिक संस्करण के मूल मुद्रित पृष्ठ। लेखक और संपादक का ऐतिहासिक परिचय स्रोतों में दिया गया है। आधुनिक अनुवाद शामिल नहीं हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.422812",
+      "https://commons.wikimedia.org/wiki/File:Mirabaina_Pad.pdf"
+    ]
   }
 ]
