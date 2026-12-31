@@ -40080,5 +40080,22 @@
       "https://archive.org/details/dli.ministry.28059",
       "Printed title page reviewed."
     ]
+  },
+  {
+    "slug": "jivanmukti-gita-sanskrit",
+    "title": "जीवन्मुक्तिगीता",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "plain-text",
+    "textFile": "jivanmukti-gita-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329189",
+    "license": "विकिस्रोत योगदानकर्ताओं को श्रेय · CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329189",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
   }
 ]
