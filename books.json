@@ -40443,5 +40443,85 @@
     "rightsEvidence": [
       "https://archive.org/details/KabiranjanRamprasadSenGranthabali"
     ]
+  },
+  {
+    "slug": "jaimini-bharata-kannada-sanderson-1852",
+    "title": "Jaimini Bharata · Chapters I–XL",
+    "author": "Lakshmisha · Translation and notes by Daniel Sanderson",
+    "language": "kn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jaimini-bharata-kannada-sanderson-1852",
+    "textFile": "jaimini-bharata-kannada-sanderson-1852.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.40800",
+    "license": "Historical printed edition (1852). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.40800"
+    ]
+  },
+  {
+    "slug": "vemana-verses-brown-1911",
+    "title": "The Verses of Vemana",
+    "author": "Vemana · Translation by Charles Philip Brown",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vemana-verses-brown-1911",
+    "textFile": "vemana-verses-brown-1911.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.367308",
+    "license": "Historical printed edition (1911). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.367308"
+    ]
+  },
+  {
+    "slug": "annadamangal-bengali-1853",
+    "title": "অন্নদামঙ্গল",
+    "author": "ভারতচন্দ্র রায় · 1853 সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "annadamangal-bengali-1853",
+    "textFile": "annadamangal-bengali-1853.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.290841",
+    "license": "Historical printed edition (1853). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.290841"
+    ]
+  },
+  {
+    "slug": "annadamangal-part-2-bengali-1847",
+    "title": "অন্নদামঙ্গল · দ্বিতীয় খণ্ড",
+    "author": "ভারতচন্দ্র রায় · 1847 সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "annadamangal-part-2-bengali-1847",
+    "textFile": "annadamangal-part-2-bengali-1847.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.290843",
+    "license": "Historical printed edition (1847). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.290843"
+    ]
+  },
+  {
+    "slug": "manasamangal-khemananda-bengali-1909",
+    "title": "মনসামঙ্গল",
+    "author": "ক্ষেমানন্দ দাস · 1909 সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "manasamangal-khemananda-bengali-1909",
+    "textFile": "manasamangal-khemananda-bengali-1909.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.453225",
+    "license": "Historical printed edition (1909). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.453225"
+    ]
   }
 ]
