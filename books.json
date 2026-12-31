@@ -40251,5 +40251,149 @@
       "https://archive.org/details/dli.ernet.236983",
       "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/101478.pdf"
     ]
+  },
+  {
+    "slug": "tiruvaymoli-ninth-tamil-1885",
+    "title": "திருவாய்மொழி · ஒன்பதாம் பத்து",
+    "author": "நம்மாழ்வார் · 1885 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tiruvaymoli-ninth-tamil-1885",
+    "textFile": "tiruvaymoli-ninth-tamil-1885.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/31761121116198",
+    "license": "Historical printed edition (1885). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/31761121116198"
+    ]
+  },
+  {
+    "slug": "tevaram-tiruppukal-tamil-1929",
+    "title": "தேவாரம் திருப்புகழ் தொகுப்பு",
+    "author": "தமிழ் சைவப் பாடல்கள் · 1929 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tevaram-tiruppukal-tamil-1929",
+    "textFile": "tevaram-tiruppukal-tamil-1929.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/31761119152718",
+    "license": "Historical printed edition (1929). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/31761119152718"
+    ]
+  },
+  {
+    "slug": "periya-puranam-second-kandam-tamil-1885",
+    "title": "பெரியபுராணம் · இரண்டாங்காண்டம்",
+    "author": "சேக்கிழார் · 1885 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "periya-puranam-second-kandam-tamil-1885",
+    "textFile": "periya-puranam-second-kandam-tamil-1885.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/rmrl_06563_1885",
+    "license": "Historical printed edition (1885). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/rmrl_06563_1885"
+    ]
+  },
+  {
+    "slug": "tirumantiram-tamil-1923",
+    "title": "திருமந்திரம்",
+    "author": "திருமூலர் · 1923 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "tirumantiram-tamil-1923",
+    "textFile": "tirumantiram-tamil-1923.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/dli.ministry.30908",
+    "license": "Historical printed edition (1923). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ministry.30908"
+    ]
+  },
+  {
+    "slug": "kamba-ramayanam-tamil-1924",
+    "title": "கம்பராமாயணம் · சுந்தரகாண்டம் (1924)",
+    "author": "கம்பர் · 1924 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "kamba-ramayanam-tamil-1924",
+    "textFile": "kamba-ramayanam-tamil-1924.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/rmrl_04066_1924",
+    "license": "Historical printed edition (1924). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/rmrl_04066_1924"
+    ]
+  },
+  {
+    "slug": "kamba-ramayanam-tamil-1900",
+    "title": "ஸ்ரீமத் கம்பராமாயணம் · ஆரணியகாண்டம் (1900)",
+    "author": "கம்பர் · 1900 பதிப்பு",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "kamba-ramayanam-tamil-1900",
+    "textFile": "kamba-ramayanam-tamil-1900.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/rmrl_04006_1900",
+    "license": "Historical printed edition (1900). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/rmrl_04006_1900"
+    ]
+  },
+  {
+    "slug": "chaitanya-charitamrita-adi-bengali-1915",
+    "title": "শ্রীচৈতন্যচরিতামৃত · আদিলীলা",
+    "author": "কৃষ্ণদাস কবিরাজ · 1915 সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "chaitanya-charitamrita-adi-bengali-1915",
+    "textFile": "chaitanya-charitamrita-adi-bengali-1915.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.336612",
+    "license": "Historical printed edition (1915). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.336612"
+    ]
+  },
+  {
+    "slug": "chaitanya-charitamrita-madhya-bengali-1915",
+    "title": "শ্রীচৈতন্যচরিতামৃত · মধ্যলীলা",
+    "author": "কৃষ্ণদাস কবিরাজ · 1915 সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "chaitanya-charitamrita-madhya-bengali-1915",
+    "textFile": "chaitanya-charitamrita-madhya-bengali-1915.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.357528",
+    "license": "Historical printed edition (1915). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.357528"
+    ]
+  },
+  {
+    "slug": "chaitanya-charitamrita-antya-bengali-1915",
+    "title": "শ্রীচৈতন্যচরিতামৃত · অন্ত্যলীলা",
+    "author": "কৃষ্ণদাস কবিরাজ · 1915 সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "chaitanya-charitamrita-antya-bengali-1915",
+    "textFile": "chaitanya-charitamrita-antya-bengali-1915.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.477853",
+    "license": "Historical printed edition (1915). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.477853"
+    ]
   }
 ]
