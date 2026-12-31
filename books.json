@@ -39240,7 +39240,10 @@
       "https://sa.wikisource.org/w/index.php?oldid=404678",
       "https://creativecommons.org/licenses/by-sa/4.0/",
       "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
-    ]
+    ],
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
   },
   {
     "slug": "hamsa-upanishad-sanskrit",
@@ -39294,7 +39297,10 @@
       "https://sa.wikisource.org/w/index.php?oldid=403273",
       "https://creativecommons.org/licenses/by-sa/4.0/",
       "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
-    ]
+    ],
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
   },
   {
     "slug": "anjanashailanatha-sanskrit",
@@ -39474,7 +39480,10 @@
       "https://sa.wikisource.org/w/index.php?oldid=54815",
       "https://creativecommons.org/licenses/by-sa/4.0/",
       "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
-    ]
+    ],
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
   },
   {
     "slug": "kakaradi-kali-sahasranama-sanskrit",
@@ -39780,7 +39789,10 @@
       "https://sa.wikisource.org/w/index.php?oldid=403296",
       "https://creativecommons.org/licenses/by-sa/4.0/",
       "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
-    ]
+    ],
+    "verseAnchors": true,
+    "verseTriplets": true,
+    "verseBare": true
   },
   {
     "slug": "sankatanashana-ganesha-sanskrit",
