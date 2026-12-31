@@ -38433,7 +38433,7 @@
   {
     "slug": "sri-krishna-kirtan-chandidas-1916",
     "title": "শ্রীকৃষ্ণকীর্তন",
-    "author": "চণ্ডীদাস · সম্পাদনা বসন্তরঞ্জন রায়",
+    "author": "বড়ু চণ্ডীদাস · সম্পাদক বসন্তরঞ্জন রায় (১৮৬৫–১৯৫২)",
     "language": "bn",
     "kind": "ग्रंथ",
     "format": "facsimile",
@@ -38444,7 +38444,8 @@
     "license": "ऐतिहासिक मुद्रित संस्करण। शीर्षक पृष्ठ से पहचान की गई है। अमेरिका में प्रकाशन अवधि के आधार पर सार्वजनिक डोमेन। स्थानीय कानून भिन्न हो सकते हैं।",
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.289150",
-      "https://archive.org/metadata/in.ernet.dli.2015.289150"
+      "https://archive.org/metadata/in.ernet.dli.2015.289150",
+      "https://doi.org/10.1017/S0041977X00146543"
     ],
     "description": "चंडीदास का श्रीकृष्णकीर्तन। बसंतरंजन राय द्वारा संपादित 1916 का बंगाली मुद्रित संस्करण।"
   },
@@ -38754,24 +38755,6 @@
       "https://archive.org/details/in.ernet.dli.2015.338101",
       "https://commons.wikimedia.org/wiki/File:Shri_Shri_Kali_Kirtan_%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%80_%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%95%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A8_%28IA_dli.bengal.10689.10310%29.pdf",
       "https://en.wikisource.org/wiki/Author:Ramprasad_Sen"
-    ]
-  },
-  {
-    "slug": "shrikrishna-kirtan-bengali-1917",
-    "title": "শ্রীকৃষ্ণকীর্তন · ১৯১৭",
-    "author": "বড়ু চণ্ডীদাস · সম্পাদক বসন্তরঞ্জন রায় (১৮৬৫–১৯৫২)",
-    "language": "bn",
-    "kind": "भक्ति पद",
-    "format": "facsimile",
-    "scanDirectory": "shrikrishna-kirtan-bengali-1917",
-    "textFile": "shrikrishna-kirtan-bengali-1917.txt",
-    "rightsStatus": "verified",
-    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.289150",
-    "license": "ऐतिहासिक संस्करण के मूल मुद्रित पृष्ठ। लेखक और संपादक का ऐतिहासिक परिचय स्रोतों में दिया गया है। आधुनिक अनुवाद शामिल नहीं हैं।",
-    "rightsEvidence": [
-      "https://archive.org/details/in.ernet.dli.2015.289150",
-      "https://doi.org/10.1017/S0041977X00146543",
-      "https://www.ebanglalibrary.com/181050/%E0%A6%AC%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%A8-%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC/"
     ]
   },
   {
