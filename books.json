@@ -38817,5 +38817,22 @@
         "scanPage": 875
       }
     ]
+  },
+  {
+    "slug": "mirabai-chattopadhyay-bengali-1928",
+    "title": "মীরাবাঈ · ১৯২৮",
+    "author": "বসন্তকুমার চট্টোপাধ্যায় (১৮৯০–১৯৫৯)",
+    "language": "bn",
+    "kind": "ऐतिहासिक अध्ययन",
+    "format": "facsimile",
+    "scanDirectory": "mirabai-chattopadhyay-bengali-1928",
+    "textFile": "mirabai-chattopadhyay-bengali-1928.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.353203",
+    "license": "ऐतिहासिक संस्करण के मूल मुद्रित पृष्ठ। लेखक और संपादक का ऐतिहासिक परिचय स्रोतों में दिया गया है। आधुनिक अनुवाद शामिल नहीं हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.353203",
+      "https://commons.wikimedia.org/wiki/File:মীরাবাঈ_-_বসন্তকুমার_চট্টোপাধ্যায়_(১৯২৮).pdf"
+    ]
   }
 ]
