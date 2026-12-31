@@ -38888,5 +38888,113 @@
       "https://archive.org/metadata/in.ernet.dli.2015.450906",
       "Printed title page and historical edition date reviewed."
     ]
+  },
+  {
+    "slug": "jinendra-bhajan-mala-1918",
+    "title": "जिनेन्द्र भजन माला",
+    "author": "न्यामत सिंह · 1918 संस्करण",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "jinendra-bhajan-mala-1918",
+    "textFile": "jinendra-bhajan-mala-1918.txt",
+    "rightsStatus": "verified",
+    "license": "Historical printed edition, 1918; public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340772",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340772",
+      "https://archive.org/metadata/in.ernet.dli.2015.340772",
+      "Printed headings reviewed; edition date from archive catalog."
+    ]
+  },
+  {
+    "slug": "streegaan-jain-bhajan-pachisi-1919",
+    "title": "स्त्रीगान जैन भजन पचीसी · अंक ९",
+    "author": "न्यामत सिंह · 1919 संस्करण",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "streegaan-jain-bhajan-pachisi-1919",
+    "textFile": "streegaan-jain-bhajan-pachisi-1919.txt",
+    "rightsStatus": "verified",
+    "license": "Historical printed edition, 1919; public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340768",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340768",
+      "https://archive.org/metadata/in.ernet.dli.2015.340768",
+      "Printed headings reviewed; edition date from archive catalog."
+    ]
+  },
+  {
+    "slug": "jain-bhajan-muktavali-1921",
+    "title": "जैन भजन मुक्तावली · अंक ७",
+    "author": "न्यामत सिंह · 1921 संस्करण",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-muktavali-1921",
+    "textFile": "jain-bhajan-muktavali-1921.txt",
+    "rightsStatus": "verified",
+    "license": "Historical printed edition, 1921; public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340767",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340767",
+      "https://archive.org/metadata/in.ernet.dli.2015.340767",
+      "Printed headings reviewed; edition date from archive catalog."
+    ]
+  },
+  {
+    "slug": "murti-mandan-prakash-1923",
+    "title": "मूर्ति मंडन प्रकाश · जैन भजन पुष्पांजली",
+    "author": "न्यामत सिंह · 1923 संस्करण",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "murti-mandan-prakash-1923",
+    "textFile": "murti-mandan-prakash-1923.txt",
+    "rightsStatus": "verified",
+    "license": "Historical printed edition, 1923; public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340802",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340802",
+      "https://archive.org/metadata/in.ernet.dli.2015.340802",
+      "Printed headings reviewed; edition date from archive catalog."
+    ]
+  },
+  {
+    "slug": "rajal-bhajan-ekadashi-1923",
+    "title": "राजल भजन एकादशी · अंक ८",
+    "author": "न्यामत सिंह · 1923 संस्करण",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "rajal-bhajan-ekadashi-1923",
+    "textFile": "rajal-bhajan-ekadashi-1923.txt",
+    "rightsStatus": "verified",
+    "license": "Historical printed edition, 1923; public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340773",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340773",
+      "https://archive.org/metadata/in.ernet.dli.2015.340773",
+      "Printed headings reviewed; edition date from archive catalog."
+    ]
+  },
+  {
+    "slug": "jain-bhajan-tarangini-1926",
+    "title": "जैन भजन तरंगिणी",
+    "author": "न्यामत सिंह · 1926 संस्करण",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-tarangini-1926",
+    "textFile": "jain-bhajan-tarangini-1926.txt",
+    "rightsStatus": "verified",
+    "license": "Historical printed edition, 1926; public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.341228",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.341228",
+      "https://archive.org/metadata/in.ernet.dli.2015.341228",
+      "Printed headings reviewed; edition date from archive catalog."
+    ]
   }
 ]
