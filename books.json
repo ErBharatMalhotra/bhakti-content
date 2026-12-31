@@ -38996,5 +38996,59 @@
       "https://archive.org/metadata/in.ernet.dli.2015.341228",
       "Printed headings reviewed; edition date from archive catalog."
     ]
+  },
+  {
+    "slug": "jain-bhajan-shatak-1923",
+    "title": "जैन भजन शतक",
+    "author": "न्यामत सिंह · १९२३",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-shatak-1923",
+    "textFile": "jain-bhajan-shatak-1923.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition, न्यामत सिंह · १९२३. Public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340788",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340788",
+      "https://archive.org/metadata/in.ernet.dli.2015.340788",
+      "Printed headings reviewed; date from archive catalog."
+    ]
+  },
+  {
+    "slug": "theatrical-jain-bhajan-manjari-1923",
+    "title": "थ्येट्रिकल जैन भजन मंजरी",
+    "author": "न्यामत सिंह · १९२३",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "theatrical-jain-bhajan-manjari-1923",
+    "textFile": "theatrical-jain-bhajan-manjari-1923.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition, न्यामत सिंह · १९२३. Public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340769",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340769",
+      "https://archive.org/metadata/in.ernet.dli.2015.340769",
+      "Printed headings reviewed; date from archive catalog."
+    ]
+  },
+  {
+    "slug": "bhajan-ratnavali-1914",
+    "title": "भजनरत्नावली",
+    "author": "१९१४ का मुद्रित संस्करण",
+    "language": "mr",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "bhajan-ratnavali-1914",
+    "textFile": "bhajan-ratnavali-1914.txt",
+    "rightsStatus": "verified",
+    "license": "Historical edition, १९१४ का मुद्रित संस्करण. Public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.345668",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.345668",
+      "https://archive.org/metadata/in.ernet.dli.2015.345668",
+      "Printed headings reviewed; date from archive catalog."
+    ]
   }
 ]
