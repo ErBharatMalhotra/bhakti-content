@@ -40114,5 +40114,23 @@
       "https://archive.org/details/india.history.resource.37415",
       "https://archive.org/metadata/india.history.resource.37415"
     ]
+  },
+  {
+    "slug": "bhavartha-ramayana-ekanath-vol-1-1888",
+    "title": "भावार्थ रामायण · खंड १",
+    "author": "संत एकनाथ · सुबोध प्रकाशन, मुंबई",
+    "language": "mr",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhavartha-ramayana-ekanath-vol-1-1888",
+    "textFile": "bhavartha-ramayana-ekanath-vol-1-1888.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/india.history.resource.72510",
+    "license": "१८८८ मधील ऐतिहासिक मुद्रित आवृत्तीचे मूळ पृष्ठ. आधुनिक अनुवाद समाविष्ट नाहीत.",
+    "rightsEvidence": [
+      "https://archive.org/details/india.history.resource.72510",
+      "https://indike.org/pramana/in.lit.ramayana.bhasa.bhavartha%2Aed1888",
+      "https://www.granthsanjeevani.com/jspui/handle/123456789/72510"
+    ]
   }
 ]
