@@ -40097,5 +40097,22 @@
       "https://sa.wikisource.org/w/index.php?oldid=329189",
       "https://creativecommons.org/licenses/by-sa/4.0/"
     ]
+  },
+  {
+    "slug": "bhavartha-ramayana-ekanath-vol-2-1888",
+    "title": "भावार्थ रामायण · खंड २",
+    "author": "संत एकनाथ · १८८८ संस्करण",
+    "language": "mr",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhavartha-ramayana-ekanath-vol-2-1888",
+    "textFile": "bhavartha-ramayana-ekanath-vol-2-1888.txt",
+    "rightsStatus": "verified",
+    "license": "Historical 1888 edition. Public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/india.history.resource.37415",
+    "rightsEvidence": [
+      "https://archive.org/details/india.history.resource.37415",
+      "https://archive.org/metadata/india.history.resource.37415"
+    ]
   }
 ]
