@@ -40063,5 +40063,22 @@
       "https://creativecommons.org/licenses/by-sa/4.0/"
     ],
     "relatedEdition": "bhavanyashtakam"
+  },
+  {
+    "slug": "bhajan-shodasha-1907",
+    "title": "भजन षोडशा · १९०७",
+    "author": "ऐतिहासिक मुद्रित संस्करण",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "bhajan-shodasha-1907",
+    "textFile": "bhajan-shodasha-1907.txt",
+    "rightsStatus": "verified",
+    "license": "1907 historical edition. Public domain in the US. Check local laws.",
+    "sourceUrl": "https://archive.org/details/dli.ministry.28059",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ministry.28059",
+      "Printed title page reviewed."
+    ]
   }
 ]
