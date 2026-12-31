@@ -39599,5 +39599,257 @@
       "https://creativecommons.org/licenses/by-sa/4.0/",
       "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
     ]
+  },
+  {
+    "slug": "dattastava-sanskrit",
+    "title": "दत्तस्तवस्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "dattastava-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=33132",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=33132",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "nirvana-manjari-sanskrit",
+    "title": "निर्वाणमञ्जरी",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "nirvana-manjari-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329155",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329155",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "parashurama-stotra-sanskrit",
+    "title": "परशुरामस्तोत्रम्",
+    "author": "श्रीवासुदेवानन्दसरस्वती",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "parashurama-stotra-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=84593",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=84593",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "lakshminarayana-stotra-sanskrit",
+    "title": "लक्ष्मीनारायणस्तोत्रम्",
+    "author": "श्रीवासुदेवानन्दसरस्वती",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "lakshminarayana-stotra-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=84584",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=84584",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "shankaracharya-nama-sanskrit",
+    "title": "शङ्कराचार्याष्टोत्तरशतनामस्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "नामावली",
+    "format": "plain-text",
+    "textFile": "shankaracharya-nama-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=38044",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=38044",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "datta-atharvashirsha-sanskrit",
+    "title": "दत्त अथर्वशीर्ष",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "उपनिषद्",
+    "format": "plain-text",
+    "textFile": "datta-atharvashirsha-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=90637",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=90637",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "subrahmanya-sahasranama-sanskrit",
+    "title": "सुब्रह्मण्यसहस्रनामस्तोत्रम्",
+    "author": "ईश्वर",
+    "language": "sa",
+    "kind": "नामावली",
+    "format": "plain-text",
+    "textFile": "subrahmanya-sahasranama-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=33059",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=33059",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "subrahmanya-pancharatna-sanskrit",
+    "title": "सुब्रह्मण्यपञ्चरत्नम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "subrahmanya-pancharatna-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=33063",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=33063",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "kalyanavishti-stava-sanskrit",
+    "title": "कल्याणवृष्टिस्तवः",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "kalyanavishti-stava-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37809",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37809",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "krishnamritamaharnava-sanskrit",
+    "title": "कृष्णामृतमहार्णवः",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "plain-text",
+    "textFile": "krishnamritamaharnava-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=403296",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=403296",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sankatanashana-ganesha-sanskrit",
+    "title": "संकटनाशन गणेशस्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sankatanashana-ganesha-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=37846",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=37846",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "gopala-ashtaka-brahmananda-sanskrit",
+    "title": "गोपालाष्टकम् · ब्रह्मानन्दकृतम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "gopala-ashtaka-brahmananda-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=56891",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=56891",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "chitambaram-nataraja-sanskrit",
+    "title": "चिदम्बरं श्रीनटराजस्तुती · सूतसंहिता",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "chitambaram-nataraja-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=95218",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=95218",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "brahmanuchintana-sanskrit",
+    "title": "ब्रह्मानुचिन्तनम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "plain-text",
+    "textFile": "brahmanuchintana-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=329166",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=329166",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
   }
 ]
