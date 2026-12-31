@@ -38774,5 +38774,38 @@
       "https://eos.learnpunjabi.org/SAMARTH%20RAMDAS%20%281608-1681%29.html",
       "https://sanskritdocuments.org/scannedbooks/DLI_Catalog/DLID_Marathi_Catalog_1_of_1.html"
     ]
+  },
+  {
+    "slug": "tukaram-gatha-1919",
+    "title": "तुकाराम गाथा · १९१९",
+    "author": "संत तुकाराम · ऐतिहासिक मुद्रित गाथा",
+    "language": "mr",
+    "kind": "भक्ति पद",
+    "format": "facsimile",
+    "scanDirectory": "tukaram-gatha-1919",
+    "textFile": "tukaram-gatha-1919.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.382433",
+    "license": "ऐतिहासिक संस्करण के मूल मुद्रित पृष्ठ। लेखक और संपादक का ऐतिहासिक परिचय स्रोतों में दिया गया है। आधुनिक अनुवाद शामिल नहीं हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.382433",
+      "https://eos.learnpunjabi.org/"
+    ]
+  },
+  {
+    "slug": "jnaneshwari-sakhare-1915",
+    "title": "सार्थ ज्ञानेश्वरी · १९१५",
+    "author": "संत ज्ञानेश्वर · नानामहाराज साखरे संस्करण",
+    "language": "mr",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jnaneshwari-sakhare-1915",
+    "textFile": "jnaneshwari-sakhare-1915.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.326428",
+    "license": "ऐतिहासिक संस्करण के मूल मुद्रित पृष्ठ। लेखक और संपादक का ऐतिहासिक परिचय स्रोतों में दिया गया है। आधुनिक अनुवाद शामिल नहीं हैं।",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.326428"
+    ]
   }
 ]
