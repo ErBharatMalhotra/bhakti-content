@@ -1892,7 +1892,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=404676",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "relatedEdition": "yoga-shikha-upanishad"
   },
   {
     "slug": "yoga-shikha-upanishad",
@@ -1908,7 +1909,8 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=404675",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
-    ]
+    ],
+    "relatedEdition": "yoga-shikha-instruction-upanishad"
   },
   {
     "slug": "rudra-hridaya-upanishad",
