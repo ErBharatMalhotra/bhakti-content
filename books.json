@@ -39955,5 +39955,77 @@
       "https://creativecommons.org/licenses/by-sa/4.0/",
       "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
     ]
+  },
+  {
+    "slug": "jagadambika-stotra-sanskrit",
+    "title": "श्रीजगदम्बिकास्तोत्रम्",
+    "author": "श्रीवासुदेवानन्दसरस्वती",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "jagadambika-stotra-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=84867",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=84867",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "adimata-ashubhanashini-sanskrit",
+    "title": "श्री आदिमाता अशुभनाशिनी स्तवनम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "adimata-ashubhanashini-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=222792",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=222792",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "govinda-stotra-sanskrit",
+    "title": "गोविन्दस्तोत्रम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "govinda-stotra-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=92900",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=92900",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "adimata-shubhankara-sanskrit",
+    "title": "श्री आदिमाता शुभंकरा स्तवनम्",
+    "author": "परंपरागत संस्कृत पाठ",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "adimata-shubhankara-sanskrit.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=32986",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। पाठांतर संभव हैं।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=32986",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
   }
 ]
