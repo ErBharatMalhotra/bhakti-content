@@ -1332,7 +1332,8 @@
       "https://sa.wikisource.org/w/index.php?oldid=35918",
       "https://en.wikisource.org/wiki/Wikisource:Reusing_Wikisource_content"
     ],
-    "format": "plain-text"
+    "format": "plain-text",
+    "relatedEdition": "bhavani-ashtaka"
   },
   {
     "slug": "rama-raksha-stotram",
@@ -40060,6 +40061,7 @@
     "rightsEvidence": [
       "https://sa.wikisource.org/w/index.php?oldid=54886",
       "https://creativecommons.org/licenses/by-sa/4.0/"
-    ]
+    ],
+    "relatedEdition": "bhavanyashtakam"
   }
 ]
