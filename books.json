@@ -44142,5 +44142,243 @@
       "https://archive.org/details/in.ernet.dli.2015.477630",
       "https://archive.org/metadata/in.ernet.dli.2015.477630"
     ]
+  },
+  {
+    "slug": "upanishad-artha-dipika-tamil-1899",
+    "title": "உபநிஷத் அர்த்த தீபிகை",
+    "author": "Isayasyam",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishad-artha-dipika-tamil-1899",
+    "textFile": "upanishad-artha-dipika-tamil-1899.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.384745",
+    "license": "Historical printed edition (1899). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.384745",
+      "https://archive.org/metadata/in.ernet.dli.2015.384745"
+    ]
+  },
+  {
+    "slug": "kaushitaki-brahmana-upanishad-1861",
+    "title": "कौषीतकि ब्राह्मण उपनिषद्",
+    "author": "E. B. Cowell (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "kaushitaki-brahmana-upanishad-1861",
+    "textFile": "kaushitaki-brahmana-upanishad-1861.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.487077",
+    "license": "Historical printed edition (1861). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.487077",
+      "https://archive.org/metadata/in.ernet.dli.2015.487077"
+    ]
+  },
+  {
+    "slug": "jaiminiya-upanishad-brahmana-1921",
+    "title": "जैमिनीय उपनिषद् ब्राह्मण",
+    "author": "Ramdeva",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jaiminiya-upanishad-brahmana-1921",
+    "textFile": "jaiminiya-upanishad-brahmana-1921.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.424526",
+    "license": "Historical printed edition (1921). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.424526",
+      "https://archive.org/metadata/in.ernet.dli.2015.424526"
+    ]
+  },
+  {
+    "slug": "upanishad-harendranath-bengali-1916",
+    "title": "উপনিষদ · দ্বিতীয় সংস্করণ",
+    "author": "হরেন্দ্রনাথ দত্ত",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishad-harendranath-bengali-1916",
+    "textFile": "upanishad-harendranath-bengali-1916.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.458038",
+    "license": "Historical printed edition (1916). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.458038",
+      "https://archive.org/metadata/in.ernet.dli.2015.458038"
+    ]
+  },
+  {
+    "slug": "taittiriya-upanishad-book-2-1901",
+    "title": "Taittiriya Upanishad · Book 2",
+    "author": "A. Mahadeva Sastri",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-upanishad-book-2-1901",
+    "textFile": "taittiriya-upanishad-book-2-1901.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.21759",
+    "license": "Historical printed edition (1901). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.21759",
+      "https://archive.org/metadata/in.ernet.dli.2015.21759"
+    ]
+  },
+  {
+    "slug": "brihadaranyaka-roer-1908",
+    "title": "Brihad Aranyaka Upanishad",
+    "author": "E. Roer",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brihadaranyaka-roer-1908",
+    "textFile": "brihadaranyaka-roer-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.20822",
+    "license": "Historical printed edition (1908). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.20822",
+      "https://archive.org/metadata/in.ernet.dli.2015.20822"
+    ]
+  },
+  {
+    "slug": "upanishad-bujhibar-prayas-1917",
+    "title": "উপনিষদ বুঝিবার প্রয়াস",
+    "author": "রামদয়াল দেবশর্মা",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishad-bujhibar-prayas-1917",
+    "textFile": "upanishad-bujhibar-prayas-1917.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.338876",
+    "license": "Historical printed edition (1917). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.338876",
+      "https://archive.org/metadata/in.ernet.dli.2015.338876"
+    ]
+  },
+  {
+    "slug": "taittiriya-upanishad-sarvanand-1921",
+    "title": "तैत्तिरीयोपनिषद्",
+    "author": "स्वामी सर्वानन्द",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-upanishad-sarvanand-1921",
+    "textFile": "taittiriya-upanishad-sarvanand-1921.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.344463",
+    "license": "Historical printed edition (1921). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.344463",
+      "https://archive.org/metadata/in.ernet.dli.2015.344463"
+    ]
+  },
+  {
+    "slug": "rigbediya-upanishad-bengali-1913",
+    "title": "ঋগ্বেদীয় উপনিষদ",
+    "author": "মহেশচন্দ্র পাল",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "rigbediya-upanishad-bengali-1913",
+    "textFile": "rigbediya-upanishad-bengali-1913.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.352318",
+    "license": "Historical printed edition (1913). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.352318",
+      "https://archive.org/metadata/in.ernet.dli.2015.352318"
+    ]
+  },
+  {
+    "slug": "mundaka-upanishad-nagar-1920",
+    "title": "मुण्डकोपनिषद्",
+    "author": "यमुनाशंकर नागर",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mundaka-upanishad-nagar-1920",
+    "textFile": "mundaka-upanishad-nagar-1920.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.345536",
+    "license": "Historical printed edition (1920). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.345536",
+      "https://archive.org/metadata/in.ernet.dli.2015.345536"
+    ]
+  },
+  {
+    "slug": "mahanarayana-upanishad-jacob-1888",
+    "title": "Mahanarayana Upanishad",
+    "author": "G. A. Jacob",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mahanarayana-upanishad-jacob-1888",
+    "textFile": "mahanarayana-upanishad-jacob-1888.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.552549",
+    "license": "Historical printed edition (1888). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.552549",
+      "https://archive.org/metadata/in.ernet.dli.2015.552549"
+    ]
+  },
+  {
+    "slug": "samanya-vedanta-upanishad-1921",
+    "title": "सामान्यवेदान्तोपनिषद्",
+    "author": "महादेवशास्त्री",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "samanya-vedanta-upanishad-1921",
+    "textFile": "samanya-vedanta-upanishad-1921.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.491302",
+    "license": "Historical printed edition (1921). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.491302",
+      "https://archive.org/metadata/in.ernet.dli.2015.491302"
+    ]
+  },
+  {
+    "slug": "isavasya-upanishad-vasu-1902",
+    "title": "Isavasya Upanishad",
+    "author": "Sris Chandra Vasu",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "isavasya-upanishad-vasu-1902",
+    "textFile": "isavasya-upanishad-vasu-1902.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.263194",
+    "license": "Historical printed edition (1902). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.263194",
+      "https://archive.org/metadata/in.ernet.dli.2015.263194"
+    ]
+  },
+  {
+    "slug": "upanishad-bengali-vol-10-1925",
+    "title": "উপনিষদ · দশম খণ্ড",
+    "author": "দুর্গাচরণ সাংখ্যবেদান্ততীর্থ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishad-bengali-vol-10-1925",
+    "textFile": "upanishad-bengali-vol-10-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.289474",
+    "license": "Historical printed edition (1925). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.289474",
+      "https://archive.org/metadata/in.ernet.dli.2015.289474"
+    ]
   }
 ]
