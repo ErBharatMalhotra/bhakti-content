@@ -44533,5 +44533,56 @@
       "https://archive.org/details/in.ernet.dli.2015.451866",
       "https://archive.org/metadata/in.ernet.dli.2015.451866"
     ]
+  },
+  {
+    "slug": "vishnu-purana-wilson-vol-3-1866",
+    "title": "Vishnu Purana · Volume 3",
+    "author": "H. H. Wilson, F. Hall (editor)",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vishnu-purana-wilson-vol-3-1866",
+    "textFile": "vishnu-purana-wilson-vol-3-1866.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.47537",
+    "license": "Historical printed edition (1866). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.47537",
+      "https://archive.org/metadata/in.ernet.dli.2015.47537"
+    ]
+  },
+  {
+    "slug": "padma-purana-apte-vol-4-1894",
+    "title": "पद्मपुराण · चतुर्थ खण्ड",
+    "author": "Mahadev Chimanji Apte (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "padma-purana-apte-vol-4-1894",
+    "textFile": "padma-purana-apte-vol-4-1894.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.56918",
+    "license": "Historical printed edition (1894). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.56918",
+      "https://archive.org/metadata/in.ernet.dli.2015.56918"
+    ]
+  },
+  {
+    "slug": "vishnu-purana-wilson-vol-4-1868",
+    "title": "Vishnu Purana · Volume 4",
+    "author": "H. H. Wilson, F. Hall (editor)",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vishnu-purana-wilson-vol-4-1868",
+    "textFile": "vishnu-purana-wilson-vol-4-1868.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.283855",
+    "license": "Historical printed edition (1868). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.283855",
+      "https://archive.org/metadata/in.ernet.dli.2015.283855"
+    ]
   }
 ]
