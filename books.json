@@ -40667,5 +40667,389 @@
     "rightsEvidence": [
       "https://archive.org/details/gc-sh1-0352"
     ]
+  },
+  {
+    "slug": "bhagavata-kannada-vol-5-1925",
+    "title": "ಶ್ರೀಮದ್ಭಾಗವತವು · ಸಂಪುಟ 5",
+    "author": "ವೇದವ್ಯಾಸ · ಕನ್ನಡ ವಚನ",
+    "language": "kn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhagavata-kannada-vol-5-1925",
+    "textFile": "bhagavata-kannada-vol-5-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.494747",
+    "license": "Historical printed edition (1925). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.494747"
+    ]
+  },
+  {
+    "slug": "lakshmi-narasimha-stotram-kannada-1919",
+    "title": "ಶ್ರೀ ಲಕ್ಷ್ಮೀ ನರಸಿಂಹ ಸ್ತೋತ್ರ",
+    "author": "ಕನ್ನಡದ ಐತಿಹಾಸಿಕ ಆವೃತ್ತಿ",
+    "language": "kn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "lakshmi-narasimha-stotram-kannada-1919",
+    "textFile": "lakshmi-narasimha-stotram-kannada-1919.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/kuh.ag.294.111297",
+    "license": "Historical printed edition (1919). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/kuh.ag.294.111297"
+    ]
+  },
+  {
+    "slug": "nirvachanottara-ramayanamu-telugu-1916",
+    "title": "ನಿರ್ವಚನೋತ್ತರ ರಾಮಾಯಣಮು",
+    "author": "ತಿಕ್ಕನಾಮಾತ್ಯ",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "nirvachanottara-ramayanamu-telugu-1916",
+    "textFile": "nirvachanottara-ramayanamu-telugu-1916.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/nirvachanottarar021834mbp",
+    "license": "Historical printed edition (1916). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/nirvachanottarar021834mbp"
+    ]
+  },
+  {
+    "slug": "bhagavad-gita-vachanamu-telugu-1909",
+    "title": "ಶ್ರೀ ಭಗವದ್ಗೀತಾ ವಚನಮು",
+    "author": "ಮంగు వెంకటరంగన",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhagavad-gita-vachanamu-telugu-1909",
+    "textFile": "bhagavad-gita-vachanamu-telugu-1909.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/10111shriibhagav033672mbp",
+    "license": "Historical printed edition (1909). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/10111shriibhagav033672mbp"
+    ]
+  },
+  {
+    "slug": "bhajana-kirtanalu-telugu-1913",
+    "title": "భజన కీర్తనలు",
+    "author": "శ్రీనివాసుల శివకామ",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhajana-kirtanalu-telugu-1913",
+    "textFile": "bhajana-kirtanalu-telugu-1913.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/10870bhajanakiir034391mbp",
+    "license": "Historical printed edition (1913). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/10870bhajanakiir034391mbp"
+    ]
+  },
+  {
+    "slug": "jnana-lahari-bhagavad-gita-telugu-1912",
+    "title": "Jnana Lahari · Bhagavad Gita",
+    "author": "Telugu and English edition",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jnana-lahari-bhagavad-gita-telugu-1912",
+    "textFile": "jnana-lahari-bhagavad-gita-telugu-1912.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/10263bhagavadgii033818mbp",
+    "license": "Historical printed edition (1912). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/10263bhagavadgii033818mbp"
+    ]
+  },
+  {
+    "slug": "bhakti-kirtanalu-telugu-1879",
+    "title": "భక్తి కీర్తనలు",
+    "author": "1879 ముద్రణ",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-kirtanalu-telugu-1879",
+    "textFile": "bhakti-kirtanalu-telugu-1879.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/10440bhaktikiirt033986mbp",
+    "license": "Historical printed edition (1879). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/10440bhaktikiirt033986mbp"
+    ]
+  },
+  {
+    "slug": "nityananda-swami-bhajana-kirtanalu-telugu-1909",
+    "title": "శ్రీ నిత్యానందస్వామి భజన కీర్తనలు",
+    "author": "ఆకిలి వేంకటవరదాచారి",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "nityananda-swami-bhajana-kirtanalu-telugu-1909",
+    "textFile": "nityananda-swami-bhajana-kirtanalu-telugu-1909.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/10423shriinityaa033971mbp",
+    "license": "Historical printed edition (1909). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/10423shriinityaa033971mbp"
+    ]
+  },
+  {
+    "slug": "ramayanam-athukuri-telugu-1917",
+    "title": "రామాయణము · టీకా",
+    "author": "అతుకూరి · తెలుగు ఆవృత్తి",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ramayanam-athukuri-telugu-1917",
+    "textFile": "ramayanam-athukuri-telugu-1917.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/ramayanam022581mbp",
+    "license": "Historical printed edition (1917). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/ramayanam022581mbp"
+    ]
+  },
+  {
+    "slug": "shiv-puran-assamese-1896",
+    "title": "শিৱ পুৰাণ",
+    "author": "ঐতিহাসিক অসমীয়া সংস্কৰণ",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "shiv-puran-assamese-1896",
+    "textFile": "shiv-puran-assamese-1896.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.452246",
+    "license": "Historical printed edition (1896). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.452246"
+    ]
+  },
+  {
+    "slug": "mahiravan-badh-assamese-1908",
+    "title": "মহীৰাৱণ বধ",
+    "author": "শিৱনাথ ভট্টাচাৰ্য",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mahiravan-badh-assamese-1908",
+    "textFile": "mahiravan-badh-assamese-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.452248",
+    "license": "Historical printed edition (1908). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.452248"
+    ]
+  },
+  {
+    "slug": "ramayan-kiskindha-assamese-1929",
+    "title": "অসমীয়া ৰামায়ণ · কিষ্কিন্ধ্যাকাণ্ড",
+    "author": "বিষ্ণুৰাম তালুকদাৰ",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ramayan-kiskindha-assamese-1929",
+    "textFile": "ramayan-kiskindha-assamese-1929.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.452863",
+    "license": "Historical printed edition (1929). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.452863"
+    ]
+  },
+  {
+    "slug": "markandeya-puran-assamese-1909",
+    "title": "মাৰ্কণ্ডেয় পুৰাণ",
+    "author": "ঐতিহাসিক অসমীয়া সংস্কৰণ",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "markandeya-puran-assamese-1909",
+    "textFile": "markandeya-puran-assamese-1909.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.452771",
+    "license": "Historical printed edition (1909). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.452771"
+    ]
+  },
+  {
+    "slug": "adbhut-ramayan-assamese-1910",
+    "title": "অদ্ভুত ৰামায়ণ",
+    "author": "ৰঘুনাথ দাস মহন্ত",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "adbhut-ramayan-assamese-1910",
+    "textFile": "adbhut-ramayan-assamese-1910.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.452255",
+    "license": "Historical printed edition (1910). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.452255"
+    ]
+  },
+  {
+    "slug": "ram-kirtan-ananta-assamese-1925",
+    "title": "শ্ৰীৰাম কীৰ্তন বা অনন্ত ৰামায়ণ",
+    "author": "অনন্ত ঠাকুৰ আতা",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ram-kirtan-ananta-assamese-1925",
+    "textFile": "ram-kirtan-ananta-assamese-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.452265",
+    "license": "Historical printed edition (1925). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.452265"
+    ]
+  },
+  {
+    "slug": "sri-bhajanbilash-paddhati-assamese-1908",
+    "title": "শ্ৰীভজনবিলাস পদ্ধতি",
+    "author": "কাশীনাথ দাস",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sri-bhajanbilash-paddhati-assamese-1908",
+    "textFile": "sri-bhajanbilash-paddhati-assamese-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.452499",
+    "license": "Historical printed edition (1908). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.452499"
+    ]
+  },
+  {
+    "slug": "baishnabi-kirtan-assamese-1928",
+    "title": "বৈষ্ণৱী কীৰ্তন বা নাম কীৰ্তন",
+    "author": "শংকৰদেৱ আৰু পৰম্পৰাগত কীৰ্তন",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "baishnabi-kirtan-assamese-1928",
+    "textFile": "baishnabi-kirtan-assamese-1928.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.452967",
+    "license": "Historical printed edition (1928). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.452967"
+    ]
+  },
+  {
+    "slug": "bhajana-sara-odia-1921",
+    "title": "ଭଜନ ସାର",
+    "author": "କାଶୀନାଥ ପଣ୍ଡା",
+    "language": "or",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhajana-sara-odia-1921",
+    "textFile": "bhajana-sara-odia-1921.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/dli.ministry.28060",
+    "license": "Historical printed edition (1921). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ministry.28060"
+    ]
+  },
+  {
+    "slug": "bhaktankara-bhajanamali-odia-1921",
+    "title": "ଭକ୍ତଙ୍କର ଭଜନମାଳି",
+    "author": "ବୈଦ୍ୟନାଥ ଦାସ",
+    "language": "or",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhaktankara-bhajanamali-odia-1921",
+    "textFile": "bhaktankara-bhajanamali-odia-1921.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/dli.ministry.28068",
+    "license": "Historical printed edition (1921). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ministry.28068"
+    ]
+  },
+  {
+    "slug": "bhajanasara-bhaktaratna-odia-1921",
+    "title": "ଭଜନସାର ବା ଭକ୍ତରତ୍ନ ଭଜନ",
+    "author": "ଐତିହାସିକ ଓଡ଼ିଆ ସଂସ୍କରଣ",
+    "language": "or",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhajanasara-bhaktaratna-odia-1921",
+    "textFile": "bhajanasara-bhaktaratna-odia-1921.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/dli.ministry.28061",
+    "license": "Historical printed edition (1921). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/dli.ministry.28061"
+    ]
+  },
+  {
+    "slug": "ramayan-bhalan-gujarati-1920",
+    "title": "રામાયણ",
+    "author": "ભાલણ · ઐતિહાસિક ગુજરાતી આવૃત્તિ",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ramayan-bhalan-gujarati-1920",
+    "textFile": "ramayan-bhalan-gujarati-1920.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.541404",
+    "license": "Historical printed edition (1920). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.541404"
+    ]
+  },
+  {
+    "slug": "markandeya-puran-gujarati-part-2-1890",
+    "title": "માર્કંડેય પુરાણ · ભાગ ૨",
+    "author": "ઐતિહાસિક ગુજરાતી આવૃત્તિ",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "markandeya-puran-gujarati-part-2-1890",
+    "textFile": "markandeya-puran-gujarati-part-2-1890.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.399628",
+    "license": "Historical printed edition (1890). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.399628"
+    ]
+  },
+  {
+    "slug": "haribhakti-vilasa-bengali-script-1891",
+    "title": "হরিভক্তিবিলাস",
+    "author": "গোপালভট্ট গোস্বামী · 1891 সংস্করণ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "haribhakti-vilasa-bengali-script-1891",
+    "textFile": "haribhakti-vilasa-bengali-script-1891.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.352806",
+    "license": "Historical printed edition (1891). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.352806"
+    ]
+  },
+  {
+    "slug": "stotra-ratnamala-bengali-1918",
+    "title": "স্তোত্ররত্নমালা",
+    "author": "শরৎপ্রসাদ বিদ্যাভূষণ · 1918 সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "stotra-ratnamala-bengali-1918",
+    "textFile": "stotra-ratnamala-bengali-1918.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.353343",
+    "license": "Historical printed edition (1918). Original scanned pages of the historical edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.353343"
+    ]
   }
 ]
