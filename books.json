@@ -43072,5 +43072,175 @@
       "https://archive.org/details/in.ernet.dli.2015.291243",
       "https://archive.org/metadata/in.ernet.dli.2015.291243"
     ]
+  },
+  {
+    "slug": "bhakti-sangeet-1899",
+    "title": "Bhakti Sangeet · 1899",
+    "author": "Historical edition",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-sangeet-1899",
+    "textFile": "bhakti-sangeet-1899.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.512414",
+    "license": "Historical printed edition (1899). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.512414",
+      "https://archive.org/metadata/in.ernet.dli.2015.512414"
+    ]
+  },
+  {
+    "slug": "bhakti-pushpa-bengali-1902",
+    "title": "ভক্তিপুষ্প · প্রথমাঞ্জলি",
+    "author": "ঐতিহাসিক সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-pushpa-bengali-1902",
+    "textFile": "bhakti-pushpa-bengali-1902.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.356188",
+    "license": "Historical printed edition (1902). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.356188",
+      "https://archive.org/metadata/in.ernet.dli.2015.356188"
+    ]
+  },
+  {
+    "slug": "bhakti-sadhan-bengali-1905",
+    "title": "ভক্তিসাধন",
+    "author": "সুরেন্দ্রনাথ মুখোপাধ্যায়",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-sadhan-bengali-1905",
+    "textFile": "bhakti-sadhan-bengali-1905.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.289982",
+    "license": "Historical printed edition (1905). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.289982",
+      "https://archive.org/metadata/in.ernet.dli.2015.289982"
+    ]
+  },
+  {
+    "slug": "bhakti-rahasya-bengali-1910",
+    "title": "ভক্তিরহস্য",
+    "author": "স্বামী বিবেকানন্দ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-rahasya-bengali-1910",
+    "textFile": "bhakti-rahasya-bengali-1910.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.356212",
+    "license": "Historical printed edition (1910). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.356212",
+      "https://archive.org/metadata/in.ernet.dli.2015.356212"
+    ]
+  },
+  {
+    "slug": "bhakti-o-upasana-bengali-1911",
+    "title": "ভক্তি ও উপাসনা",
+    "author": "স্বামী সেবানন্দ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-o-upasana-bengali-1911",
+    "textFile": "bhakti-o-upasana-bengali-1911.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.290026",
+    "license": "Historical printed edition (1911). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.290026",
+      "https://archive.org/metadata/in.ernet.dli.2015.290026"
+    ]
+  },
+  {
+    "slug": "prem-bhakti-sadhan-assamese-1921",
+    "title": "প্ৰেম ভক্তি ও সাধন পদ্ধতি",
+    "author": "পরমহংস নিগমানন্দ",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "prem-bhakti-sadhan-assamese-1921",
+    "textFile": "prem-bhakti-sadhan-assamese-1921.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.357427",
+    "license": "Historical printed edition (1921). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.357427",
+      "https://archive.org/metadata/in.ernet.dli.2015.357427"
+    ]
+  },
+  {
+    "slug": "bhakti-sandarbhasar-bengali-1926",
+    "title": "ভক্তিসন্দর্ভসার",
+    "author": "শ্রীশচন্দ্র রায় (সম্পাদক)",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-sandarbhasar-bengali-1926",
+    "textFile": "bhakti-sandarbhasar-bengali-1926.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.354928",
+    "license": "Historical printed edition (1926). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.354928",
+      "https://archive.org/metadata/in.ernet.dli.2015.354928"
+    ]
+  },
+  {
+    "slug": "bhakti-pushpa-bengali-1929",
+    "title": "ভক্তিপুষ্প · তৃতীয়াঞ্জলি",
+    "author": "ললিতমোহন সিংহ রায়",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-pushpa-bengali-1929",
+    "textFile": "bhakti-pushpa-bengali-1929.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.356200",
+    "license": "Historical printed edition (1929). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.356200",
+      "https://archive.org/metadata/in.ernet.dli.2015.356200"
+    ]
+  },
+  {
+    "slug": "brihat-stotra-sarit-sagara-1927",
+    "title": "बृहत्स्तोत्रसरित्सागरः",
+    "author": "पण्डित नारायण मूळजी",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brihat-stotra-sarit-sagara-1927",
+    "textFile": "brihat-stotra-sarit-sagara-1927.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.327815",
+    "license": "Historical printed edition (1927). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.327815",
+      "https://archive.org/metadata/in.ernet.dli.2015.327815"
+    ]
+  },
+  {
+    "slug": "bhagavad-bhakti-rasayana-1927",
+    "title": "श्रीभगवद्भक्तिरसायनम्",
+    "author": "गोस्वामी दामोदर शास्त्री",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhagavad-bhakti-rasayana-1927",
+    "textFile": "bhagavad-bhakti-rasayana-1927.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.311589",
+    "license": "Historical printed edition (1927). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.311589",
+      "https://archive.org/metadata/in.ernet.dli.2015.311589"
+    ]
   }
 ]
