@@ -43497,5 +43497,192 @@
       "https://archive.org/details/in.ernet.dli.2015.315815",
       "https://archive.org/metadata/in.ernet.dli.2015.315815"
     ]
+  },
+  {
+    "slug": "vedanta-stotra-sangrah-ii",
+    "title": "वेदान्त स्तोत्र संग्रह · भाग 2",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vedanta-stotra-sangrah-ii",
+    "textFile": "vedanta-stotra-sangrah-ii.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.311598",
+    "license": "Historical printed edition (1814). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.311598",
+      "https://archive.org/metadata/in.ernet.dli.2015.311598"
+    ]
+  },
+  {
+    "slug": "kanta-stotra-bhashya-1887",
+    "title": "कान्ता स्तोत्र भाष्य",
+    "author": "वेदान्तदेशिक",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "kanta-stotra-bhashya-1887",
+    "textFile": "kanta-stotra-bhashya-1887.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.495408",
+    "license": "Historical printed edition (1887). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.495408",
+      "https://archive.org/metadata/in.ernet.dli.2015.495408"
+    ]
+  },
+  {
+    "slug": "lakshmi-sahasranama-stotra-1906",
+    "title": "लक्ष्मीसहस्रनामस्तोत्रम्",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "lakshmi-sahasranama-stotra-1906",
+    "textFile": "lakshmi-sahasranama-stotra-1906.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.496262",
+    "license": "Historical printed edition (1906). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.496262",
+      "https://archive.org/metadata/in.ernet.dli.2015.496262"
+    ]
+  },
+  {
+    "slug": "vishnu-sahastra-nama-1910",
+    "title": "विष्णुसहस्रनामस्तोत्रम्",
+    "author": "भवानीशंकर शर्मा",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vishnu-sahastra-nama-1910",
+    "textFile": "vishnu-sahastra-nama-1910.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.405141",
+    "license": "Historical printed edition (1910). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.405141",
+      "https://archive.org/metadata/in.ernet.dli.2015.405141"
+    ]
+  },
+  {
+    "slug": "parandara-rahasya-stotra-ratna-1913",
+    "title": "परानन्द रहस्य एवं स्तोत्ररत्न",
+    "author": "रामानुजाचार्य",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "parandara-rahasya-stotra-ratna-1913",
+    "textFile": "parandara-rahasya-stotra-ratna-1913.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.495490",
+    "license": "Historical printed edition (1913). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.495490",
+      "https://archive.org/metadata/in.ernet.dli.2015.495490"
+    ]
+  },
+  {
+    "slug": "mantra-yog-sanhita-1925",
+    "title": "मन्त्र योग संहिता",
+    "author": "विश्वनाथ",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mantra-yog-sanhita-1925",
+    "textFile": "mantra-yog-sanhita-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.308578",
+    "license": "Historical printed edition (1925). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.308578",
+      "https://archive.org/metadata/in.ernet.dli.2015.308578"
+    ]
+  },
+  {
+    "slug": "sadhana-ke-mool-mantra-1879",
+    "title": "साधना के मूल मन्त्र",
+    "author": "अमरचन्द महाराज",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sadhana-ke-mool-mantra-1879",
+    "textFile": "sadhana-ke-mool-mantra-1879.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.309780",
+    "license": "Historical printed edition (1879). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.309780",
+      "https://archive.org/metadata/in.ernet.dli.2015.309780"
+    ]
+  },
+  {
+    "slug": "bhakti-sataka-1896",
+    "title": "भक्तिशतकम्",
+    "author": "रामचन्द्रभारती",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-sataka-1896",
+    "textFile": "bhakti-sataka-1896.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.345005",
+    "license": "Historical printed edition (1896). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.345005",
+      "https://archive.org/metadata/in.ernet.dli.2015.345005"
+    ]
+  },
+  {
+    "slug": "bhakti-dasharan-1898",
+    "title": "भक्ति दशार्ण",
+    "author": "निगमागम मंडली",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-dasharan-1898",
+    "textFile": "bhakti-dasharan-1898.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.343620",
+    "license": "Historical printed edition (1898). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.343620",
+      "https://archive.org/metadata/in.ernet.dli.2015.343620"
+    ]
+  },
+  {
+    "slug": "bhakti-yoga-shuddhananda-bengali-1900",
+    "title": "ভক্তিযোগ",
+    "author": "স্বামী শুদ্ধানন্দ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-yoga-shuddhananda-bengali-1900",
+    "textFile": "bhakti-yoga-shuddhananda-bengali-1900.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.290048",
+    "license": "Historical printed edition (1900). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.290048",
+      "https://archive.org/metadata/in.ernet.dli.2015.290048"
+    ]
+  },
+  {
+    "slug": "bhakti-yoga-vedanta-bengali-1903",
+    "title": "ভক্তিযোগ · ১৯০৩",
+    "author": "বেদান্তচঞ্চু পূর্ণচন্দ্র",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-yoga-vedanta-bengali-1903",
+    "textFile": "bhakti-yoga-vedanta-bengali-1903.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.290059",
+    "license": "Historical printed edition (1903). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.290059",
+      "https://archive.org/metadata/in.ernet.dli.2015.290059"
+    ]
   }
 ]
