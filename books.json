@@ -43973,5 +43973,39 @@
       "https://archive.org/details/in.ernet.dli.2015.444772",
       "https://archive.org/metadata/in.ernet.dli.2015.444772"
     ]
+  },
+  {
+    "slug": "bhakti-ratnavali-vishnu-puri-1914",
+    "title": "भक्तिरत्नावली",
+    "author": "विष्णुपुरी",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-ratnavali-vishnu-puri-1914",
+    "textFile": "bhakti-ratnavali-vishnu-puri-1914.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.405160",
+    "license": "Historical printed edition (1914). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.405160",
+      "https://archive.org/metadata/in.ernet.dli.2015.405160"
+    ]
+  },
+  {
+    "slug": "sant-mantra-sindhi-1930",
+    "title": "सन्त मन्त्र",
+    "author": "सतगुरु स्वामी महाराज",
+    "language": "sd",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sant-mantra-sindhi-1930",
+    "textFile": "sant-mantra-sindhi-1930.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.314485",
+    "license": "Historical printed edition (1930). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.314485",
+      "https://archive.org/metadata/in.ernet.dli.2015.314485"
+    ]
   }
 ]
