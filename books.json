@@ -44380,5 +44380,90 @@
       "https://archive.org/details/in.ernet.dli.2015.289474",
       "https://archive.org/metadata/in.ernet.dli.2015.289474"
     ]
+  },
+  {
+    "slug": "garuda-purana-dutt-vol-1-1908",
+    "title": "Garuda Purana · Volume 1",
+    "author": "M. N. Dutt",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "garuda-purana-dutt-vol-1-1908",
+    "textFile": "garuda-purana-dutt-vol-1-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.189319",
+    "license": "Historical printed edition (1908). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.189319",
+      "https://archive.org/metadata/in.ernet.dli.2015.189319"
+    ]
+  },
+  {
+    "slug": "garuda-purana-dutt-vol-2-1908",
+    "title": "Garuda Purana · Volume 2",
+    "author": "M. N. Dutt",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "garuda-purana-dutt-vol-2-1908",
+    "textFile": "garuda-purana-dutt-vol-2-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.189320",
+    "license": "Historical printed edition (1908). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.189320",
+      "https://archive.org/metadata/in.ernet.dli.2015.189320"
+    ]
+  },
+  {
+    "slug": "garuda-purana-dutt-vol-3-1908",
+    "title": "Garuda Purana · Volume 3",
+    "author": "M. N. Dutt",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "garuda-purana-dutt-vol-3-1908",
+    "textFile": "garuda-purana-dutt-vol-3-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.189321",
+    "license": "Historical printed edition (1908). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.189321",
+      "https://archive.org/metadata/in.ernet.dli.2015.189321"
+    ]
+  },
+  {
+    "slug": "agni-purana-mitra-vol-2-1876",
+    "title": "अग्निपुराण · द्वितीय खण्ड",
+    "author": "Rajendralala Mitra (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "agni-purana-mitra-vol-2-1876",
+    "textFile": "agni-purana-mitra-vol-2-1876.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.313081",
+    "license": "Historical printed edition (1876). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.313081",
+      "https://archive.org/metadata/in.ernet.dli.2015.313081"
+    ]
+  },
+  {
+    "slug": "bhavishya-purana-bhasha-1869",
+    "title": "भविष्य पुराण भाषा · भाग 2",
+    "author": "नवल किशोर प्रेस संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhavishya-purana-bhasha-1869",
+    "textFile": "bhavishya-purana-bhasha-1869.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.545966",
+    "license": "Historical printed edition (1869). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.545966",
+      "https://archive.org/metadata/in.ernet.dli.2015.545966"
+    ]
   }
 ]
