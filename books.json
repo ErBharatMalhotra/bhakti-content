@@ -42936,5 +42936,141 @@
       "https://archive.org/details/in.ernet.dli.2015.541135",
       "https://archive.org/metadata/in.ernet.dli.2015.541135"
     ]
+  },
+  {
+    "slug": "bhaktiganamrita-bengali-1880",
+    "title": "ভক্তিগানামৃত",
+    "author": "ঐতিহাসিক সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhaktiganamrita-bengali-1880",
+    "textFile": "bhaktiganamrita-bengali-1880.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.289993",
+    "license": "Historical printed edition (1880). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.289993",
+      "https://archive.org/metadata/in.ernet.dli.2015.289993"
+    ]
+  },
+  {
+    "slug": "bhakti-chaitanya-chandrika-bengali-1880",
+    "title": "ভক্তিচৈতন্যচন্দ্রিকা · উত্তর বিভাগ",
+    "author": "চিরঞ্জীব শর্মা",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-chaitanya-chandrika-bengali-1880",
+    "textFile": "bhakti-chaitanya-chandrika-bengali-1880.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.356224",
+    "license": "Historical printed edition (1880). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.356224",
+      "https://archive.org/metadata/in.ernet.dli.2015.356224"
+    ]
+  },
+  {
+    "slug": "bhakti-o-bhakta-bengali-1886",
+    "title": "ভক্তি ও ভক্ত",
+    "author": "শ্রীকৃষ্ণপ্রসন্ন সেন",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-o-bhakta-bengali-1886",
+    "textFile": "bhakti-o-bhakta-bengali-1886.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.290015",
+    "license": "Historical printed edition (1886). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.290015",
+      "https://archive.org/metadata/in.ernet.dli.2015.290015"
+    ]
+  },
+  {
+    "slug": "bhakti-lila-bengali-1888",
+    "title": "ভক্তিলীলা",
+    "author": "ঐতিহাসিক সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-lila-bengali-1888",
+    "textFile": "bhakti-lila-bengali-1888.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.316618",
+    "license": "Historical printed edition (1888). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.316618",
+      "https://archive.org/metadata/in.ernet.dli.2015.316618"
+    ]
+  },
+  {
+    "slug": "bhakti-tattva-bengali-1890",
+    "title": "ভক্তিতত্ত্ব · প্রথম খণ্ড",
+    "author": "প্রাণকৃষ্ণ গঙ্গোপাধ্যায়",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-tattva-bengali-1890",
+    "textFile": "bhakti-tattva-bengali-1890.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.500947",
+    "license": "Historical printed edition (1890). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.500947",
+      "https://archive.org/metadata/in.ernet.dli.2015.500947"
+    ]
+  },
+  {
+    "slug": "bhakti-sadhan-bengali-1894",
+    "title": "ভক্তিসাধন · প্রথম খণ্ড",
+    "author": "বিপিনচন্দ্র পাল",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-sadhan-bengali-1894",
+    "textFile": "bhakti-sadhan-bengali-1894.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.351790",
+    "license": "Historical printed edition (1894). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.351790",
+      "https://archive.org/metadata/in.ernet.dli.2015.351790"
+    ]
+  },
+  {
+    "slug": "hari-bhakti-chandrika-bengali-1874",
+    "title": "হরিভক্তিচন্দ্রিকা",
+    "author": "রসিকচন্দ্র রায়",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "hari-bhakti-chandrika-bengali-1874",
+    "textFile": "hari-bhakti-chandrika-bengali-1874.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.291301",
+    "license": "Historical printed edition (1874). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.291301",
+      "https://archive.org/metadata/in.ernet.dli.2015.291301"
+    ]
+  },
+  {
+    "slug": "ganga-bhakti-tarangini-bengali-1877",
+    "title": "গঙ্গাভক্তিতরঙ্গিণী",
+    "author": "দুর্গাপ্রসাদ মুখোপাধ্যায়",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ganga-bhakti-tarangini-bengali-1877",
+    "textFile": "ganga-bhakti-tarangini-bengali-1877.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.291243",
+    "license": "Historical printed edition (1877). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.291243",
+      "https://archive.org/metadata/in.ernet.dli.2015.291243"
+    ]
   }
 ]
