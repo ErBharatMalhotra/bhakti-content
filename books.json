@@ -43888,5 +43888,90 @@
       "https://archive.org/details/in.ernet.dli.2015.357543",
       "https://archive.org/metadata/in.ernet.dli.2015.357543"
     ]
+  },
+  {
+    "slug": "bengali-stava-kavacha-sangraha-1900",
+    "title": "দেবদেবীর স্তব কবচ ধ্যান ও মন্ত্র সংগ্রহ",
+    "author": "বৈষ্ণবচরণ বসাক (সংকলক)",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bengali-stava-kavacha-sangraha-1900",
+    "textFile": "bengali-stava-kavacha-sangraha-1900.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.477723",
+    "license": "Historical printed edition (1900). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.477723",
+      "https://archive.org/metadata/in.ernet.dli.2015.477723"
+    ]
+  },
+  {
+    "slug": "karma-gyan-o-bhakti-bengali-1908",
+    "title": "কর্ম জ্ঞান ও ভক্তি",
+    "author": "শতানন্দ ভারতী",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "karma-gyan-o-bhakti-bengali-1908",
+    "textFile": "karma-gyan-o-bhakti-bengali-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.291415",
+    "license": "Historical printed edition (1908). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.291415",
+      "https://archive.org/metadata/in.ernet.dli.2015.291415"
+    ]
+  },
+  {
+    "slug": "prem-o-bhakti-sadhana-1915",
+    "title": "প্রেম ও ভক্তিসাধন",
+    "author": "মধুসূদন দাস",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "prem-o-bhakti-sadhana-1915",
+    "textFile": "prem-o-bhakti-sadhana-1915.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.511282",
+    "license": "Historical printed edition (1915). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.511282",
+      "https://archive.org/metadata/in.ernet.dli.2015.511282"
+    ]
+  },
+  {
+    "slug": "bhakti-mulak-natak-bengali-1912",
+    "title": "ভক্তিমূলক নাটক",
+    "author": "হরিপদ চট্টোপাধ্যায়",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-mulak-natak-bengali-1912",
+    "textFile": "bhakti-mulak-natak-bengali-1912.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.339218",
+    "license": "Historical printed edition (1912). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.339218",
+      "https://archive.org/metadata/in.ernet.dli.2015.339218"
+    ]
+  },
+  {
+    "slug": "param-kalyan-mantra-1928",
+    "title": "परम कल्याण मन्त्र",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "param-kalyan-mantra-1928",
+    "textFile": "param-kalyan-mantra-1928.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.444772",
+    "license": "Historical printed edition (1928). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.444772",
+      "https://archive.org/metadata/in.ernet.dli.2015.444772"
+    ]
   }
 ]
