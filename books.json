@@ -44465,5 +44465,73 @@
       "https://archive.org/details/in.ernet.dli.2015.545966",
       "https://archive.org/metadata/in.ernet.dli.2015.545966"
     ]
+  },
+  {
+    "slug": "brihat-sayambhu-purana-1889",
+    "title": "बृहत् स्वयंभू पुराण",
+    "author": "H. Sastri (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brihat-sayambhu-purana-1889",
+    "textFile": "brihat-sayambhu-purana-1889.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.553749",
+    "license": "Historical printed edition (1889). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.553749",
+      "https://archive.org/metadata/in.ernet.dli.2015.553749"
+    ]
+  },
+  {
+    "slug": "brihannaradiya-purana-bengali-1876",
+    "title": "বৃহন্নারদীয় পুরাণ",
+    "author": "ঐতিহাসিক সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brihannaradiya-purana-bengali-1876",
+    "textFile": "brihannaradiya-purana-bengali-1876.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.303448",
+    "license": "Historical printed edition (1876). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.303448",
+      "https://archive.org/metadata/in.ernet.dli.2015.303448"
+    ]
+  },
+  {
+    "slug": "kovind-kirtan-1927",
+    "title": "कोविंद कीर्तन",
+    "author": "महावीर प्रसाद द्विवेदी",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "kovind-kirtan-1927",
+    "textFile": "kovind-kirtan-1927.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.263544",
+    "license": "Historical printed edition (1927). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.263544",
+      "https://archive.org/metadata/in.ernet.dli.2015.263544"
+    ]
+  },
+  {
+    "slug": "shipini-kirtan-assamese-1907",
+    "title": "শিপিনী কীৰ্তন",
+    "author": "বিনন্দ ৰাম গগৈ",
+    "language": "as",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "shipini-kirtan-assamese-1907",
+    "textFile": "shipini-kirtan-assamese-1907.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.451866",
+    "license": "Historical printed edition (1907). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.451866",
+      "https://archive.org/metadata/in.ernet.dli.2015.451866"
+    ]
   }
 ]
