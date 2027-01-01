@@ -43242,5 +43242,260 @@
       "https://archive.org/details/in.ernet.dli.2015.311589",
       "https://archive.org/metadata/in.ernet.dli.2015.311589"
     ]
+  },
+  {
+    "slug": "sarvottama-stotram-1856",
+    "title": "सर्वोत्तम स्तोत्रम्",
+    "author": "रघुनाथ",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sarvottama-stotram-1856",
+    "textFile": "sarvottama-stotram-1856.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.311569",
+    "license": "Historical printed edition (1856). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.311569",
+      "https://archive.org/metadata/in.ernet.dli.2015.311569"
+    ]
+  },
+  {
+    "slug": "mukapanchashati-1881",
+    "title": "मूकपञ्चशती · कामाक्षी स्तोत्र",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mukapanchashati-1881",
+    "textFile": "mukapanchashati-1881.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.496644",
+    "license": "Historical printed edition (1881). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.496644",
+      "https://archive.org/metadata/in.ernet.dli.2015.496644"
+    ]
+  },
+  {
+    "slug": "sharada-stotra-mandala-1891",
+    "title": "शारदास्तोत्रमण्डलम्",
+    "author": "नृसिंह भारती",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sharada-stotra-mandala-1891",
+    "textFile": "sharada-stotra-mandala-1891.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.496316",
+    "license": "Historical printed edition (1891). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.496316",
+      "https://archive.org/metadata/in.ernet.dli.2015.496316"
+    ]
+  },
+  {
+    "slug": "rama-sahasranama-stotra-collection-1895",
+    "title": "रामसहस्रनामस्तोत्रादि संग्रह",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "rama-sahasranama-stotra-collection-1895",
+    "textFile": "rama-sahasranama-stotra-collection-1895.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.495370",
+    "license": "Historical printed edition (1895). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.495370",
+      "https://archive.org/metadata/in.ernet.dli.2015.495370"
+    ]
+  },
+  {
+    "slug": "subrahmanya-stotra-kadamba-1899",
+    "title": "सुब्रह्मण्यसहस्रनामस्तोत्रकदम्बः",
+    "author": "सुब्रह्मण्य शास्त्री",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "subrahmanya-stotra-kadamba-1899",
+    "textFile": "subrahmanya-stotra-kadamba-1899.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.495413",
+    "license": "Historical printed edition (1899). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.495413",
+      "https://archive.org/metadata/in.ernet.dli.2015.495413"
+    ]
+  },
+  {
+    "slug": "bauddha-stotra-samagraha-1908",
+    "title": "Bauddha Stotra Samagraha",
+    "author": "Historical edition",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bauddha-stotra-samagraha-1908",
+    "textFile": "bauddha-stotra-samagraha-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.448269",
+    "license": "Historical printed edition (1908). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.448269",
+      "https://archive.org/metadata/in.ernet.dli.2015.448269"
+    ]
+  },
+  {
+    "slug": "bhaktamar-stotram-1912",
+    "title": "भक्तामर स्तोत्रम्",
+    "author": "ज्ञानचन्द्र जैन",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhaktamar-stotram-1912",
+    "textFile": "bhaktamar-stotram-1912.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.344259",
+    "license": "Historical printed edition (1912). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.344259",
+      "https://archive.org/metadata/in.ernet.dli.2015.344259"
+    ]
+  },
+  {
+    "slug": "stotra-kalpataru-1913",
+    "title": "स्तोत्रकल्पतरुः",
+    "author": "लक्ष्मीनारायण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "stotra-kalpataru-1913",
+    "textFile": "stotra-kalpataru-1913.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.405171",
+    "license": "Historical printed edition (1913). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.405171",
+      "https://archive.org/metadata/in.ernet.dli.2015.405171"
+    ]
+  },
+  {
+    "slug": "jitanta-stotra-1919",
+    "title": "जितन्ते स्तोत्रम्",
+    "author": "तिरुवेङ्कटाचार्य",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jitanta-stotra-1919",
+    "textFile": "jitanta-stotra-1919.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.496277",
+    "license": "Historical printed edition (1919). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.496277",
+      "https://archive.org/metadata/in.ernet.dli.2015.496277"
+    ]
+  },
+  {
+    "slug": "sangeet-kirtan-manjari-gujarati-1925",
+    "title": "સંગીત કીર્તન મંજરી",
+    "author": "ભગવાનદાસ",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sangeet-kirtan-manjari-gujarati-1925",
+    "textFile": "sangeet-kirtan-manjari-gujarati-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.304568",
+    "license": "Historical printed edition (1925). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.304568",
+      "https://archive.org/metadata/in.ernet.dli.2015.304568"
+    ]
+  },
+  {
+    "slug": "mantra-ratna-manjusha-1926",
+    "title": "मन्त्ररत्नमञ्जूषा",
+    "author": "विक्रम भट्ट",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mantra-ratna-manjusha-1926",
+    "textFile": "mantra-ratna-manjusha-1926.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.541563",
+    "license": "Historical printed edition (1926). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.541563",
+      "https://archive.org/metadata/in.ernet.dli.2015.541563"
+    ]
+  },
+  {
+    "slug": "vishnu-bhakti-kalpalata-1917",
+    "title": "विष्णुभक्तिकल्पलता",
+    "author": "पुरुषोत्तम",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vishnu-bhakti-kalpalata-1917",
+    "textFile": "vishnu-bhakti-kalpalata-1917.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.326927",
+    "license": "Historical printed edition (1917). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.326927",
+      "https://archive.org/metadata/in.ernet.dli.2015.326927"
+    ]
+  },
+  {
+    "slug": "jinraj-bhakti-adarsh-1923",
+    "title": "जिनराज भक्ति आदर्श",
+    "author": "विजयजी",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jinraj-bhakti-adarsh-1923",
+    "textFile": "jinraj-bhakti-adarsh-1923.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.444783",
+    "license": "Historical printed edition (1923). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.444783",
+      "https://archive.org/metadata/in.ernet.dli.2015.444783"
+    ]
+  },
+  {
+    "slug": "bhakti-gunjan-gujarati-1925",
+    "title": "ભક્તિ ગુંજન",
+    "author": "ઐતિહાસિક સંસ્કરણ",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-gunjan-gujarati-1925",
+    "textFile": "bhakti-gunjan-gujarati-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.306501",
+    "license": "Historical printed edition (1925). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.306501",
+      "https://archive.org/metadata/in.ernet.dli.2015.306501"
+    ]
+  },
+  {
+    "slug": "bhakti-o-prem-bengali-1885",
+    "title": "ভক্তি ও প্রেম বিষয়ক",
+    "author": "কমলাকান্ত ভট্টাচার্য",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-o-prem-bengali-1885",
+    "textFile": "bhakti-o-prem-bengali-1885.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.315815",
+    "license": "Historical printed edition (1885). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.315815",
+      "https://archive.org/metadata/in.ernet.dli.2015.315815"
+    ]
   }
 ]
