@@ -39010,24 +39010,6 @@
     ]
   },
   {
-    "slug": "jain-bhajan-tarangini-1926",
-    "title": "जैन भजन तरंगिणी",
-    "author": "न्यामत सिंह · 1926 संस्करण",
-    "language": "hi",
-    "kind": "भजन",
-    "format": "facsimile",
-    "scanDirectory": "jain-bhajan-tarangini-1926",
-    "textFile": "jain-bhajan-tarangini-1926.txt",
-    "rightsStatus": "verified",
-    "license": "Historical printed edition, 1926; public domain in the US. Check local laws.",
-    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.341228",
-    "rightsEvidence": [
-      "https://archive.org/details/in.ernet.dli.2015.341228",
-      "https://archive.org/metadata/in.ernet.dli.2015.341228",
-      "Printed headings reviewed; edition date from archive catalog."
-    ]
-  },
-  {
     "slug": "jain-bhajan-shatak-1923",
     "title": "जैन भजन शतक",
     "author": "न्यामत सिंह · १९२३",
@@ -44006,6 +43988,176 @@
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.314485",
       "https://archive.org/metadata/in.ernet.dli.2015.314485"
+    ]
+  },
+  {
+    "slug": "shri-bhajan-sagar-gujarati-1927",
+    "title": "શ્રી ભજન સાગર · ભાગ 1",
+    "author": "મનસુખ",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "shri-bhajan-sagar-gujarati-1927",
+    "textFile": "shri-bhajan-sagar-gujarati-1927.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.306235",
+    "license": "Historical printed edition (1927). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.306235",
+      "https://archive.org/metadata/in.ernet.dli.2015.306235"
+    ]
+  },
+  {
+    "slug": "jain-bhajan-tarangini-1926",
+    "title": "जैन भजन तरंगिणी",
+    "author": "नियामतसिंह जैन",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-tarangini-1926",
+    "textFile": "jain-bhajan-tarangini-1926.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.341228",
+    "license": "Historical printed edition (1926). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.341228",
+      "https://archive.org/metadata/in.ernet.dli.2015.341228"
+    ]
+  },
+  {
+    "slug": "upanishad-samucchaya-1925",
+    "title": "उपनिषद् समुच्चय",
+    "author": "विनायक गणेश आपटे",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishad-samucchaya-1925",
+    "textFile": "upanishad-samucchaya-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.405202",
+    "license": "Historical printed edition (1925). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.405202",
+      "https://archive.org/metadata/in.ernet.dli.2015.405202"
+    ]
+  },
+  {
+    "slug": "gopala-tapani-upanishad-1926",
+    "title": "श्री गोपालतापनी उपनिषद्",
+    "author": "विश्वेश्वर पण्डित",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "gopala-tapani-upanishad-1926",
+    "textFile": "gopala-tapani-upanishad-1926.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.312107",
+    "license": "Historical printed edition (1926). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.312107",
+      "https://archive.org/metadata/in.ernet.dli.2015.312107"
+    ]
+  },
+  {
+    "slug": "brihadaranyaka-bengali-1928",
+    "title": "বৃহদারণ্যক উপনিষদ",
+    "author": "সীতানাথ তত্ত্বভূষণ (সম্পাদক)",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brihadaranyaka-bengali-1928",
+    "textFile": "brihadaranyaka-bengali-1928.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.353684",
+    "license": "Historical printed edition (1928). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.353684",
+      "https://archive.org/metadata/in.ernet.dli.2015.353684"
+    ]
+  },
+  {
+    "slug": "minor-upanishads-vol-1-1912",
+    "title": "Minor Upanishads · Volume 1",
+    "author": "F. Otto Schrader",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "minor-upanishads-vol-1-1912",
+    "textFile": "minor-upanishads-vol-1-1912.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.170085",
+    "license": "Historical printed edition (1912). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.170085",
+      "https://archive.org/metadata/in.ernet.dli.2015.170085"
+    ]
+  },
+  {
+    "slug": "chhandogya-upanishad-vol-4-1923",
+    "title": "Chhandogya Upanishad · Volume 4",
+    "author": "Ganganath Jha",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "chhandogya-upanishad-vol-4-1923",
+    "textFile": "chhandogya-upanishad-vol-4-1923.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.195978",
+    "license": "Historical printed edition (1923). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.195978",
+      "https://archive.org/metadata/in.ernet.dli.2015.195978"
+    ]
+  },
+  {
+    "slug": "kena-upanishad-1881",
+    "title": "केनोपनिषद्",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "kena-upanishad-1881",
+    "textFile": "kena-upanishad-1881.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.368640",
+    "license": "Historical printed edition (1881). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.368640",
+      "https://archive.org/metadata/in.ernet.dli.2015.368640"
+    ]
+  },
+  {
+    "slug": "chhandogya-upanishad-mitra-1862",
+    "title": "Chhandogya Upanishad",
+    "author": "Rajendralal Mitra",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "chhandogya-upanishad-mitra-1862",
+    "textFile": "chhandogya-upanishad-mitra-1862.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.142134",
+    "license": "Historical printed edition (1862). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.142134",
+      "https://archive.org/metadata/in.ernet.dli.2015.142134"
+    ]
+  },
+  {
+    "slug": "three-upanishads-bengali-1884",
+    "title": "প্রশ্ন, মাণ্ডূক্য ও মুণ্ডক উপনিষদ",
+    "author": "মহেশচন্দ্র পাল (সংকলক)",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "three-upanishads-bengali-1884",
+    "textFile": "three-upanishads-bengali-1884.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.477630",
+    "license": "Historical printed edition (1884). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.477630",
+      "https://archive.org/metadata/in.ernet.dli.2015.477630"
     ]
   }
 ]
