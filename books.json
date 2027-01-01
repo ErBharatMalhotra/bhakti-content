@@ -43684,5 +43684,209 @@
       "https://archive.org/details/in.ernet.dli.2015.290059",
       "https://archive.org/metadata/in.ernet.dli.2015.290059"
     ]
+  },
+  {
+    "slug": "jain-bhajan-sangrah-ii-1908",
+    "title": "जैन भजन संग्रह · भाग 2",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-sangrah-ii-1908",
+    "textFile": "jain-bhajan-sangrah-ii-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340762",
+    "license": "Historical printed edition (1908). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340762",
+      "https://archive.org/metadata/in.ernet.dli.2015.340762"
+    ]
+  },
+  {
+    "slug": "balak-bhajan-sangrah-1915",
+    "title": "बालक भजन संग्रह",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "balak-bhajan-sangrah-1915",
+    "textFile": "balak-bhajan-sangrah-1915.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340738",
+    "license": "Historical printed edition (1915). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340738",
+      "https://archive.org/metadata/in.ernet.dli.2015.340738"
+    ]
+  },
+  {
+    "slug": "jain-bhajan-ratnavali-1918",
+    "title": "जैन भजन रत्नावली",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-ratnavali-1918",
+    "textFile": "jain-bhajan-ratnavali-1918.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340775",
+    "license": "Historical printed edition (1918). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340775",
+      "https://archive.org/metadata/in.ernet.dli.2015.340775"
+    ]
+  },
+  {
+    "slug": "jain-bhajan-pushpanjali-1923",
+    "title": "मूर्ति मंडन प्रकाश · जैन भजन पुष्पांजलि",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-pushpanjali-1923",
+    "textFile": "jain-bhajan-pushpanjali-1923.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340915",
+    "license": "Historical printed edition (1923). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340915",
+      "https://archive.org/metadata/in.ernet.dli.2015.340915"
+    ]
+  },
+  {
+    "slug": "jain-bhajan-mala-1930",
+    "title": "जैन भजन माला",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-mala-1930",
+    "textFile": "jain-bhajan-mala-1930.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.348192",
+    "license": "Historical printed edition (1930). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.348192",
+      "https://archive.org/metadata/in.ernet.dli.2015.348192"
+    ]
+  },
+  {
+    "slug": "jain-bhajan-sangrah-1930",
+    "title": "जैन भजन संग्रह",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-sangrah-1930",
+    "textFile": "jain-bhajan-sangrah-1930.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.348188",
+    "license": "Historical printed edition (1930). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.348188",
+      "https://archive.org/metadata/in.ernet.dli.2015.348188"
+    ]
+  },
+  {
+    "slug": "marwadi-bhajan-sagar-1930",
+    "title": "मारवाड़ी भजन सागर",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "mwr",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "marwadi-bhajan-sagar-1930",
+    "textFile": "marwadi-bhajan-sagar-1930.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.540884",
+    "license": "Historical printed edition (1930). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.540884",
+      "https://archive.org/metadata/in.ernet.dli.2015.540884"
+    ]
+  },
+  {
+    "slug": "masihi-geet-pustak-1930",
+    "title": "मसीही गीत पुस्तक",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "masihi-geet-pustak-1930",
+    "textFile": "masihi-geet-pustak-1930.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.442418",
+    "license": "Historical printed edition (1930). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.442418",
+      "https://archive.org/metadata/in.ernet.dli.2015.442418"
+    ]
+  },
+  {
+    "slug": "masihi-geet-bhajan-1913",
+    "title": "मसीही गीत और भजन",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "masihi-geet-bhajan-1913",
+    "textFile": "masihi-geet-bhajan-1913.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.341757",
+    "license": "Historical printed edition (1913). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.341757",
+      "https://archive.org/metadata/in.ernet.dli.2015.341757"
+    ]
+  },
+  {
+    "slug": "bhakti-ka-marg-1921",
+    "title": "भक्ति का मार्ग",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-ka-marg-1921",
+    "textFile": "bhakti-ka-marg-1921.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.345449",
+    "license": "Historical printed edition (1921). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.345449",
+      "https://archive.org/metadata/in.ernet.dli.2015.345449"
+    ]
+  },
+  {
+    "slug": "bhakti-tattwaratna-bengali-1915",
+    "title": "ভক্তিতত্ত্বরত্ন · প্রথম খণ্ড",
+    "author": "ঐতিহাসিক সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-tattwaratna-bengali-1915",
+    "textFile": "bhakti-tattwaratna-bengali-1915.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.316619",
+    "license": "Historical printed edition (1915). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.316619",
+      "https://archive.org/metadata/in.ernet.dli.2015.316619"
+    ]
+  },
+  {
+    "slug": "shri-bhaktamal-1930",
+    "title": "श्री भक्तमाल",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "shri-bhaktamal-1930",
+    "textFile": "shri-bhaktamal-1930.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.357543",
+    "license": "Historical printed edition (1930). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.357543",
+      "https://archive.org/metadata/in.ernet.dli.2015.357543"
+    ]
   }
 ]
