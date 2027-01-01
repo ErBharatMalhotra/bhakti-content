@@ -42059,5 +42059,383 @@
       "https://creativecommons.org/licenses/by-sa/4.0/",
       "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
     ]
+  },
+  {
+    "slug": "sanskrit-wikisource-320165",
+    "title": "अर्धनारीश्वराष्टोत्तरशतनामस्तोत्रम्",
+    "author": "स्कन्दपुराणम्",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-320165.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=320165",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=320165",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-319881",
+    "title": "गणेशमहिमस्तोत्रम्",
+    "author": "पुष्पदन्तः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-319881.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=319881",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=319881",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-289339",
+    "title": "त्रिपुरसुन्दरीवेदपादस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-289339.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=289339",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=289339",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-289320",
+    "title": "दक्षिणामूर्तिवर्णमालास्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-289320.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=289320",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=289320",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-289343",
+    "title": "देवीचतुःषष्ट्युपचारपूजास्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-289343.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=289343",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=289343",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-288382",
+    "title": "द्वादशलिङ्गस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-288382.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=288382",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=288382",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-288300",
+    "title": "प्रातःस्मरणस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-288300.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=288300",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=288300",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-319891",
+    "title": "महागणपतिस्तोत्रम्",
+    "author": "राघवचैतन्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-319891.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=319891",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=319891",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-289325",
+    "title": "मृत्युञ्जयमानसिकपूजास्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-289325.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=289325",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=289325",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-288125",
+    "title": "लक्ष्मीनृसिंहकरुणारसस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-288125.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=288125",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=288125",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-319870",
+    "title": "विघ्नेश्वराष्टोत्तरशतनामस्तोत्रम्",
+    "author": "भविष्योत्तरपुराणम्",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-319870.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=319870",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=319870",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-288147",
+    "title": "विष्णुपादादिकेशान्तस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-288147.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=288147",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=288147",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-288378",
+    "title": "शिवपञ्चाक्षरनक्षत्रमालास्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-288378.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=288378",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=288378",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-289329",
+    "title": "शिवपञ्चाक्षरस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-289329.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=289329",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=289329",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-289316",
+    "title": "शिवपराधक्षमापणस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-289316.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=289316",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=289316",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-289312",
+    "title": "शिवपादादिकेशान्तवर्णनस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-289312.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=289312",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=289312",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-320225",
+    "title": "शिवप्रतिपादनस्तोत्रम्",
+    "author": "स्कन्दपुराणम्",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-320225.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=320225",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=320225",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-320011",
+    "title": "शिवमहिम्नःस्तोत्रम्",
+    "author": "पुष्पदन्तः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-320011.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=320011",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=320011",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-320009",
+    "title": "शिवस्तोत्रम्",
+    "author": "उपमन्युः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-320009.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=320009",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=320009",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-288131",
+    "title": "श्रीविष्णुभुजङ्गप्रयातस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-288131.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=288131",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=288131",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
+  },
+  {
+    "slug": "sanskrit-wikisource-288370",
+    "title": "षट्पदीस्तोत्रम्",
+    "author": "शङ्कराचार्यः",
+    "language": "sa",
+    "kind": "स्तोत्र",
+    "format": "plain-text",
+    "textFile": "sanskrit-wikisource-288370.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://sa.wikisource.org/w/index.php?oldid=288370",
+    "license": "विकिस्रोत के योगदानकर्ताओं को श्रेय। CC BY-SA 4.0। मूल संस्कृत पाठ।",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsEvidence": [
+      "https://sa.wikisource.org/w/index.php?oldid=288370",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+    ]
   }
 ]
