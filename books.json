@@ -42885,5 +42885,56 @@
       "https://archive.org/details/in.ernet.dli.2015.417933",
       "https://archive.org/metadata/in.ernet.dli.2015.417933"
     ]
+  },
+  {
+    "slug": "tukaram-gatha-bhag-1-1925",
+    "title": "श्री तुकाराम गाथा · भाग १",
+    "author": "संत तुकाराम · ऐतिहासिक संस्करण",
+    "language": "mr",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "tukaram-gatha-bhag-1-1925",
+    "textFile": "tukaram-gatha-bhag-1-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.306182",
+    "license": "Historical printed edition (1925). Original scanned edition, without modern translations.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.306182",
+      "https://archive.org/metadata/in.ernet.dli.2015.306182"
+    ]
+  },
+  {
+    "slug": "bhajan-sangrah-hindi-1-1929",
+    "title": "भजन संग्रह · प्रथम भाग",
+    "author": "घनश्याम दास · ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "bhajan-sangrah-hindi-1-1929",
+    "textFile": "bhajan-sangrah-hindi-1-1929.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.341447",
+    "license": "Historical printed edition (1929). Original scanned edition, without modern translations.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.341447",
+      "https://archive.org/metadata/in.ernet.dli.2015.341447"
+    ]
+  },
+  {
+    "slug": "mirabai-gujarati-1925",
+    "title": "મીરાંબાઈ · જીવન અને કવન",
+    "author": "કમળાશંકર પ્રાણશંકર ત્રિવેદી",
+    "language": "gu",
+    "kind": "भजन",
+    "format": "facsimile",
+    "scanDirectory": "mirabai-gujarati-1925",
+    "textFile": "mirabai-gujarati-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.541135",
+    "license": "Historical printed edition (1925). Original scanned edition, without modern translations.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.541135",
+      "https://archive.org/metadata/in.ernet.dli.2015.541135"
+    ]
   }
 ]
