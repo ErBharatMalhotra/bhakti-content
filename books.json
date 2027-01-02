@@ -44720,5 +44720,56 @@
       "https://archive.org/details/arya-tara-stotram",
       "https://archive.org/metadata/arya-tara-stotram"
     ]
+  },
+  {
+    "slug": "shiva-stotra-mala-telugu-1930",
+    "title": "శివ స్తోత్రమాల",
+    "author": "Historical collection",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "shiva-stotra-mala-telugu-1930",
+    "textFile": "shiva-stotra-mala-telugu-1930.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/shiva-stotra-mala",
+    "license": "Historical printed edition (1930). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/shiva-stotra-mala",
+      "https://archive.org/metadata/shiva-stotra-mala"
+    ]
+  },
+  {
+    "slug": "vishnu-stotra-mala-telugu-1930",
+    "title": "విష్ణు స్తోత్రమాల",
+    "author": "Historical collection",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vishnu-stotra-mala-telugu-1930",
+    "textFile": "vishnu-stotra-mala-telugu-1930.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/vishnu-stotra-mala",
+    "license": "Historical printed edition (1930). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/vishnu-stotra-mala",
+      "https://archive.org/metadata/vishnu-stotra-mala"
+    ]
+  },
+  {
+    "slug": "shivagnanastaka-stotram-1917",
+    "title": "శివజ్ఞానాష్టక స్తోత్రం",
+    "author": "Annavadutha",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "shivagnanastaka-stotram-1917",
+    "textFile": "shivagnanastaka-stotram-1917.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/ShivagnanastakaStotram",
+    "license": "Historical printed edition (1917). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/ShivagnanastakaStotram",
+      "https://archive.org/metadata/ShivagnanastakaStotram"
+    ]
   }
 ]
