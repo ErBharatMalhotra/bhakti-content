@@ -44856,5 +44856,124 @@
       "https://archive.org/details/in.ernet.dli.2015.486799",
       "https://archive.org/metadata/in.ernet.dli.2015.486799"
     ]
+  },
+  {
+    "slug": "brihannaradiya-puranam-1891",
+    "title": "बृहन्नारदीय पुराण",
+    "author": "ऋषिकेश शास्त्री (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brihannaradiya-puranam-1891",
+    "textFile": "brihannaradiya-puranam-1891.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.313024",
+    "license": "Historical printed edition (1891). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.313024",
+      "https://archive.org/metadata/in.ernet.dli.2015.313024"
+    ]
+  },
+  {
+    "slug": "brihad-dharma-puranam-1893",
+    "title": "बृहद्धर्म पुराण",
+    "author": "हरप्रसाद शास्त्री (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brihad-dharma-puranam-1893",
+    "textFile": "brihad-dharma-puranam-1893.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.553729",
+    "license": "Historical printed edition (1893). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.553729",
+      "https://archive.org/metadata/in.ernet.dli.2015.553729"
+    ]
+  },
+  {
+    "slug": "brahma-puranam-1895",
+    "title": "ब्रह्मपुराण",
+    "author": "परंपरागत व्यास attribution",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brahma-puranam-1895",
+    "textFile": "brahma-puranam-1895.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.345006",
+    "license": "Historical printed edition (1895). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.345006",
+      "https://archive.org/metadata/in.ernet.dli.2015.345006"
+    ]
+  },
+  {
+    "slug": "kalki-puranam-1890",
+    "title": "कल्किपुराण",
+    "author": "बेदव्यास (परंपरागत)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "kalki-puranam-1890",
+    "textFile": "kalki-puranam-1890.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.486860",
+    "license": "Historical printed edition (1890). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.486860",
+      "https://archive.org/metadata/in.ernet.dli.2015.486860"
+    ]
+  },
+  {
+    "slug": "matsya-puranam-1879",
+    "title": "मत्स्यपुराण",
+    "author": "बेदव्यास (परंपरागत)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "matsya-puranam-1879",
+    "textFile": "matsya-puranam-1879.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.292809",
+    "license": "Historical printed edition (1879). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.292809",
+      "https://archive.org/metadata/in.ernet.dli.2015.292809"
+    ]
+  },
+  {
+    "slug": "brahmavaivarta-puranam-1885",
+    "title": "ব্রহ্মবৈবর্ত পুরাণ",
+    "author": "কৃষ্ণদ্বৈপায়ন বেদব্যাস (পরম্পরাগত)",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brahmavaivarta-puranam-1885",
+    "textFile": "brahmavaivarta-puranam-1885.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.290206",
+    "license": "Historical printed edition (1885). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.290206",
+      "https://archive.org/metadata/in.ernet.dli.2015.290206"
+    ]
+  },
+  {
+    "slug": "macha-puranam-tamil-1900",
+    "title": "மச்ச புராணம்",
+    "author": "சண்முகம் பிள்ளை",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "macha-puranam-tamil-1900",
+    "textFile": "macha-puranam-tamil-1900.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.384833",
+    "license": "Historical printed edition (1900). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.384833",
+      "https://archive.org/metadata/in.ernet.dli.2015.384833"
+    ]
   }
 ]
