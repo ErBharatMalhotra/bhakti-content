@@ -44771,5 +44771,90 @@
       "https://archive.org/details/ShivagnanastakaStotram",
       "https://archive.org/metadata/ShivagnanastakaStotram"
     ]
+  },
+  {
+    "slug": "padma-puranam-byanavya-1893",
+    "title": "पद्मपुराण · व्यास संस्करण",
+    "author": "वेदव्यास (परंपरागत attribution)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "padma-puranam-byanavya-1893",
+    "textFile": "padma-puranam-byanavya-1893.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.486900",
+    "license": "Historical printed edition (1893). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.486900",
+      "https://archive.org/metadata/in.ernet.dli.2015.486900"
+    ]
+  },
+  {
+    "slug": "padma-puranam-vol-3-1894",
+    "title": "पद्मपुराण · तृतीय खण्ड",
+    "author": "वेदव्यास (परंपरागत attribution)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "padma-puranam-vol-3-1894",
+    "textFile": "padma-puranam-vol-3-1894.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.486902",
+    "license": "Historical printed edition (1894). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.486902",
+      "https://archive.org/metadata/in.ernet.dli.2015.486902"
+    ]
+  },
+  {
+    "slug": "brahmavaivarta-bengali-tarkaratna-1883",
+    "title": "ব্রহ্মবৈবর্ত পুরাণ",
+    "author": "মথুরানাথ তর্করত্ন",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brahmavaivarta-bengali-tarkaratna-1883",
+    "textFile": "brahmavaivarta-bengali-tarkaratna-1883.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.316606",
+    "license": "Historical printed edition (1883). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.316606",
+      "https://archive.org/metadata/in.ernet.dli.2015.316606"
+    ]
+  },
+  {
+    "slug": "garur-puranam-1860",
+    "title": "गरुडपुराण",
+    "author": "वेदव्यास (परंपरागत attribution)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "garur-puranam-1860",
+    "textFile": "garur-puranam-1860.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.345022",
+    "license": "Historical printed edition (1860). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.345022",
+      "https://archive.org/metadata/in.ernet.dli.2015.345022"
+    ]
+  },
+  {
+    "slug": "agni-puranam-1900",
+    "title": "अग्निपुराण · 1900 संस्करण",
+    "author": "द्वैपायन मुनि (परंपरागत attribution)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "agni-puranam-1900",
+    "textFile": "agni-puranam-1900.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.486799",
+    "license": "Historical printed edition (1900). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.486799",
+      "https://archive.org/metadata/in.ernet.dli.2015.486799"
+    ]
   }
 ]
