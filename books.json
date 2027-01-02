@@ -45162,5 +45162,107 @@
       "https://archive.org/details/in.ernet.dli.2015.486983",
       "https://archive.org/metadata/in.ernet.dli.2015.486983"
     ]
+  },
+  {
+    "slug": "maitri-upanishad-cowell-1870",
+    "title": "Maitri or Maitrayaniya Upanishad",
+    "author": "E. B. Cowell (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "maitri-upanishad-cowell-1870",
+    "textFile": "maitri-upanishad-cowell-1870.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.554005",
+    "license": "Historical printed edition (1870). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.554005",
+      "https://archive.org/metadata/in.ernet.dli.2015.554005"
+    ]
+  },
+  {
+    "slug": "upanishads-sarama-1894",
+    "title": "The Upanishads",
+    "author": "D. S. Sarama",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishads-sarama-1894",
+    "textFile": "upanishads-sarama-1894.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.487423",
+    "license": "Historical printed edition (1894). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.487423",
+      "https://archive.org/metadata/in.ernet.dli.2015.487423"
+    ]
+  },
+  {
+    "slug": "upanishads-sreeram-1885",
+    "title": "The Upanishads",
+    "author": "Lala Sreeram",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishads-sreeram-1885",
+    "textFile": "upanishads-sreeram-1885.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.217288",
+    "license": "Historical printed edition (1885). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.217288",
+      "https://archive.org/metadata/in.ernet.dli.2015.217288"
+    ]
+  },
+  {
+    "slug": "twelve-principal-upanishads-1891",
+    "title": "The Twelve Principal Upanishads",
+    "author": "Historical edition",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "twelve-principal-upanishads-1891",
+    "textFile": "twelve-principal-upanishads-1891.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.180600",
+    "license": "Historical printed edition (1891). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.180600",
+      "https://archive.org/metadata/in.ernet.dli.2015.180600"
+    ]
+  },
+  {
+    "slug": "chhandogya-upanishad-vol-3-1899",
+    "title": "Chhandogya Upanishad · Volume 3",
+    "author": "Ganganath Jha",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "chhandogya-upanishad-vol-3-1899",
+    "textFile": "chhandogya-upanishad-vol-3-1899.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.99618",
+    "license": "Historical printed edition (1899). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.99618",
+      "https://archive.org/metadata/in.ernet.dli.2015.99618"
+    ]
+  },
+  {
+    "slug": "upanishads-max-muller-part-2-1884",
+    "title": "The Upanishads · Part 2",
+    "author": "F. Max Muller (editor)",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishads-max-muller-part-2-1884",
+    "textFile": "upanishads-max-muller-part-2-1884.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.461205",
+    "license": "Historical printed edition (1884). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.461205",
+      "https://archive.org/metadata/in.ernet.dli.2015.461205"
+    ]
   }
 ]
