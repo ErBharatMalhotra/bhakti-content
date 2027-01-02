@@ -45111,5 +45111,56 @@
       "https://archive.org/details/in.ernet.dli.2015.217427",
       "https://archive.org/metadata/in.ernet.dli.2015.217427"
     ]
+  },
+  {
+    "slug": "markandeya-puranam-mukerji-1893",
+    "title": "Markandeya Puranam",
+    "author": "Charu Chandra Mukerji",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "markandeya-puranam-mukerji-1893",
+    "textFile": "markandeya-puranam-mukerji-1893.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.142289",
+    "license": "Historical printed edition (1893). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.142289",
+      "https://archive.org/metadata/in.ernet.dli.2015.142289"
+    ]
+  },
+  {
+    "slug": "varaha-puranam-bengali-1889",
+    "title": "বরাহ পুরাণ",
+    "author": "ঐতিহাসিক সংস্করণ",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "varaha-puranam-bengali-1889",
+    "textFile": "varaha-puranam-bengali-1889.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.289671",
+    "license": "Historical printed edition (1889). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.289671",
+      "https://archive.org/metadata/in.ernet.dli.2015.289671"
+    ]
+  },
+  {
+    "slug": "vishnu-puranam-sanskrit-1882",
+    "title": "विष्णुपुराण",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vishnu-puranam-sanskrit-1882",
+    "textFile": "vishnu-puranam-sanskrit-1882.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.486983",
+    "license": "Historical printed edition (1882). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.486983",
+      "https://archive.org/metadata/in.ernet.dli.2015.486983"
+    ]
   }
 ]
