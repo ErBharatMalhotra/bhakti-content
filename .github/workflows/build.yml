@@ -40,17 +40,13 @@ jobs:
         run: node engine/scripts/build.mjs
       - name: Audit public assets
         run: node engine/scripts/audit-public-secrets.mjs engine/dist
-      - name: Publish static assets
-        run: |
-          node engine/scripts/package-site.mjs engine/dist site
-          git config user.name "Bharat Malhotra"
-          git config user.email "85725773+ErBharatMalhotra@users.noreply.github.com"
-          git add site
-          if ! git diff --cached --quiet; then
-            git commit -m "Rebuild Bhakti site"
-            git push origin HEAD:main
-          fi
-
+      - name: Save built site
+        uses: actions/upload-artifact@v4
+        with:
+          name: bhakti-site
+          path: engine/dist
+          retention-days: 1
+          if-no-files-found: error
       - name: Deploy directly to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

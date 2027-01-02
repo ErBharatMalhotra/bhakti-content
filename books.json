@@ -45264,5 +45264,39 @@
       "https://archive.org/details/in.ernet.dli.2015.461205",
       "https://archive.org/metadata/in.ernet.dli.2015.461205"
     ]
+  },
+  {
+    "slug": "biday-arati-bengali-1926",
+    "title": "বিদায় আরতি",
+    "author": "সত্যেন্দ্রনাথ দত্ত",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "biday-arati-bengali-1926",
+    "textFile": "biday-arati-bengali-1926.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.510941",
+    "license": "Historical printed edition (1926). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.510941",
+      "https://archive.org/metadata/in.ernet.dli.2015.510941"
+    ]
+  },
+  {
+    "slug": "nakalanki-bhajan-sangrah-1921",
+    "title": "નકલંકી ભજન સંગ્રહ · ભાગ 1",
+    "author": "Nakalank Gyan Prakashak Mandal (publisher)",
+    "language": "gu",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "nakalanki-bhajan-sangrah-1921",
+    "textFile": "nakalanki-bhajan-sangrah-1921.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/bk651",
+    "license": "Historical printed edition (1921). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/bk651",
+      "https://archive.org/metadata/bk651"
+    ]
   }
 ]
