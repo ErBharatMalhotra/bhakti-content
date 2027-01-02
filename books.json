@@ -44635,5 +44635,90 @@
       "https://archive.org/details/in.ernet.dli.2015.306914",
       "https://archive.org/metadata/in.ernet.dli.2015.306914"
     ]
+  },
+  {
+    "slug": "devi-stotra-ratnavali-1910",
+    "title": "Devi Stotra Ratnavali",
+    "author": "Historical collection",
+    "language": "te",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "devi-stotra-ratnavali-1910",
+    "textFile": "devi-stotra-ratnavali-1910.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/devi-stotra-ratnavali",
+    "license": "Historical printed edition (1910). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/devi-stotra-ratnavali",
+      "https://archive.org/metadata/devi-stotra-ratnavali"
+    ]
+  },
+  {
+    "slug": "sragdhara-stotram-1908",
+    "title": "स्रग्धरास्तोत्रम्",
+    "author": "Satis Chandra Vidyabhusana (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "sragdhara-stotram-1908",
+    "textFile": "sragdhara-stotram-1908.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/sragdharastotram00sarvuoft",
+    "license": "Historical printed edition (1908). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/sragdharastotram00sarvuoft",
+      "https://archive.org/metadata/sragdharastotram00sarvuoft"
+    ]
+  },
+  {
+    "slug": "lalita-trishati-stotram-1911",
+    "title": "ललितात्रिशती स्तोत्रम्",
+    "author": "Adi Shankaracharya (attributed)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "lalita-trishati-stotram-1911",
+    "textFile": "lalita-trishati-stotram-1911.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/ksu.1675.lalitatrishatist0000adis",
+    "license": "Historical printed edition (1911). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/ksu.1675.lalitatrishatist0000adis",
+      "https://archive.org/metadata/ksu.1675.lalitatrishatist0000adis"
+    ]
+  },
+  {
+    "slug": "brihat-stotra-ratnakara-1904",
+    "title": "बृहत्स्तोत्ररत्नाकरः",
+    "author": "Historical collection",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brihat-stotra-ratnakara-1904",
+    "textFile": "brihat-stotra-ratnakara-1904.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/ksu.r3636.brihatstotraratn0000unse",
+    "license": "Historical printed edition (1904). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/ksu.r3636.brihatstotraratn0000unse",
+      "https://archive.org/metadata/ksu.r3636.brihatstotraratn0000unse"
+    ]
+  },
+  {
+    "slug": "arya-tara-stotram-1913",
+    "title": "आर्य तारा स्तोत्रम्",
+    "author": "Historical edition",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "arya-tara-stotram-1913",
+    "textFile": "arya-tara-stotram-1913.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/arya-tara-stotram",
+    "license": "Historical printed edition (1913). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/arya-tara-stotram",
+      "https://archive.org/metadata/arya-tara-stotram"
+    ]
   }
 ]
