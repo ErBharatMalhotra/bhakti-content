@@ -44975,5 +44975,141 @@
       "https://archive.org/details/in.ernet.dli.2015.384833",
       "https://archive.org/metadata/in.ernet.dli.2015.384833"
     ]
+  },
+  {
+    "slug": "taittiriya-aitareya-upanishads-vol-7-1850",
+    "title": "तैत्तिरीय एवं ऐतरेय उपनिषद् · खण्ड 7",
+    "author": "Shankara (commentary attributed)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "taittiriya-aitareya-upanishads-vol-7-1850",
+    "textFile": "taittiriya-aitareya-upanishads-vol-7-1850.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.311942",
+    "license": "Historical printed edition (1850). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.311942",
+      "https://archive.org/metadata/in.ernet.dli.2015.311942"
+    ]
+  },
+  {
+    "slug": "upanishads-sastri-vol-3-1899",
+    "title": "Upanishads and Sri Sankara’s Commentary · Volume 3",
+    "author": "S. Sitaram Sastri",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishads-sastri-vol-3-1899",
+    "textFile": "upanishads-sastri-vol-3-1899.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.106211",
+    "license": "Historical printed edition (1899). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.106211",
+      "https://archive.org/metadata/in.ernet.dli.2015.106211"
+    ]
+  },
+  {
+    "slug": "upanishads-sastri-vol-2-1898",
+    "title": "Upanishads and Sri Sankara’s Commentary · Volume 2",
+    "author": "S. Sitaram Sastri",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishads-sastri-vol-2-1898",
+    "textFile": "upanishads-sastri-vol-2-1898.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.106210",
+    "license": "Historical printed edition (1898). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.106210",
+      "https://archive.org/metadata/in.ernet.dli.2015.106210"
+    ]
+  },
+  {
+    "slug": "isa-kena-mundaka-sastri-vol-1-1898",
+    "title": "Isa, Kena and Mundaka Upanishads · Volume 1",
+    "author": "S. Sitarama Sastri",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "isa-kena-mundaka-sastri-vol-1-1898",
+    "textFile": "isa-kena-mundaka-sastri-vol-1-1898.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.57558",
+    "license": "Historical printed edition (1898). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.57558",
+      "https://archive.org/metadata/in.ernet.dli.2015.57558"
+    ]
+  },
+  {
+    "slug": "isa-kena-mundaka-sastri-vol-2-1898",
+    "title": "Isa, Kena and Mundaka Upanishads · Volume 2",
+    "author": "S. Sitarama Sastri",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "isa-kena-mundaka-sastri-vol-2-1898",
+    "textFile": "isa-kena-mundaka-sastri-vol-2-1898.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.57559",
+    "license": "Historical printed edition (1898). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.57559",
+      "https://archive.org/metadata/in.ernet.dli.2015.57559"
+    ]
+  },
+  {
+    "slug": "principal-upanishads-roer-vol-8-1850",
+    "title": "Principal Upanishads · Volume 8",
+    "author": "E. Roer (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "principal-upanishads-roer-vol-8-1850",
+    "textFile": "principal-upanishads-roer-vol-8-1850.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.345131",
+    "license": "Historical printed edition (1850). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.345131",
+      "https://archive.org/metadata/in.ernet.dli.2015.345131"
+    ]
+  },
+  {
+    "slug": "upanishads-chattopadhyay-vol-1-1896",
+    "title": "The Upanishads · Volume 1",
+    "author": "Jagadisha Chandra Chattopadhyay",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishads-chattopadhyay-vol-1-1896",
+    "textFile": "upanishads-chattopadhyay-vol-1-1896.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.217426",
+    "license": "Historical printed edition (1896). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.217426",
+      "https://archive.org/metadata/in.ernet.dli.2015.217426"
+    ]
+  },
+  {
+    "slug": "upanishads-chattopadhyay-vol-2-1896",
+    "title": "The Upanishads · Volume 2",
+    "author": "Jagadisha Chandra Chattopadhyay",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "upanishads-chattopadhyay-vol-2-1896",
+    "textFile": "upanishads-chattopadhyay-vol-2-1896.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.217427",
+    "license": "Historical printed edition (1896). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.217427",
+      "https://archive.org/metadata/in.ernet.dli.2015.217427"
+    ]
   }
 ]
