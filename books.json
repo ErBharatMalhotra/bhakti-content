@@ -44584,5 +44584,56 @@
       "https://archive.org/details/in.ernet.dli.2015.283855",
       "https://archive.org/metadata/in.ernet.dli.2015.283855"
     ]
+  },
+  {
+    "slug": "varaha-purana-1893",
+    "title": "वराहपुराण",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "varaha-purana-1893",
+    "textFile": "varaha-purana-1893.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.496199",
+    "license": "Historical printed edition (1893). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.496199",
+      "https://archive.org/metadata/in.ernet.dli.2015.496199"
+    ]
+  },
+  {
+    "slug": "bhakti-mimangsa-bengali-1885",
+    "title": "ভক্তিমীমাংসা",
+    "author": "মহেশচন্দ্র পাল (সংকলক)",
+    "language": "bn",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "bhakti-mimangsa-bengali-1885",
+    "textFile": "bhakti-mimangsa-bengali-1885.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.338097",
+    "license": "Historical printed edition (1885). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.338097",
+      "https://archive.org/metadata/in.ernet.dli.2015.338097"
+    ]
+  },
+  {
+    "slug": "ram-bhakti-sahakha-1925",
+    "title": "Ram Bhakti Sahakha",
+    "author": "Anant Sastri",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "ram-bhakti-sahakha-1925",
+    "textFile": "ram-bhakti-sahakha-1925.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.306914",
+    "license": "Historical printed edition (1925). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.306914",
+      "https://archive.org/metadata/in.ernet.dli.2015.306914"
+    ]
   }
 ]
