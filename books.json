@@ -45366,5 +45366,39 @@
       "https://archive.org/details/in.ernet.dli.2015.384651",
       "https://archive.org/metadata/in.ernet.dli.2015.384651"
     ]
+  },
+  {
+    "slug": "vishnu-puranam-bengali-script-1887",
+    "title": "বিষ্ণুপুরাণম্ · ধৰস্বামী টীকা সহিত",
+    "author": "Traditional · Dharaswami commentary",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "vishnu-puranam-bengali-script-1887",
+    "textFile": "vishnu-puranam-bengali-script-1887.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.353652",
+    "license": "Historical printed edition (1887). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.353652",
+      "https://archive.org/metadata/in.ernet.dli.2015.353652"
+    ]
+  },
+  {
+    "slug": "markandeya-puranam-english-1893",
+    "title": "The Markandeya Puranam · 1893 English translation",
+    "author": "Charu Chandra Mukerji (translator)",
+    "language": "en",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "markandeya-puranam-english-1893",
+    "textFile": "markandeya-puranam-english-1893.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.135326",
+    "license": "Historical printed English translation (1893); this edition contains only the chapters in the source scan.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.135326",
+      "https://archive.org/metadata/in.ernet.dli.2015.135326"
+    ]
   }
 ]
