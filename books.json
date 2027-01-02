@@ -43396,23 +43396,6 @@
     ]
   },
   {
-    "slug": "mantra-ratna-manjusha-1926",
-    "title": "मन्त्ररत्नमञ्जूषा",
-    "author": "विक्रम भट्ट",
-    "language": "sa",
-    "kind": "ग्रंथ",
-    "format": "facsimile",
-    "scanDirectory": "mantra-ratna-manjusha-1926",
-    "textFile": "mantra-ratna-manjusha-1926.txt",
-    "rightsStatus": "verified",
-    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.541563",
-    "license": "Historical printed edition (1926). Original scanned edition; no modern translation added.",
-    "rightsEvidence": [
-      "https://archive.org/details/in.ernet.dli.2015.541563",
-      "https://archive.org/metadata/in.ernet.dli.2015.541563"
-    ]
-  },
-  {
     "slug": "vishnu-bhakti-kalpalata-1917",
     "title": "विष्णुभक्तिकल्पलता",
     "author": "पुरुषोत्तम",
@@ -43699,23 +43682,6 @@
     "rightsEvidence": [
       "https://archive.org/details/in.ernet.dli.2015.340738",
       "https://archive.org/metadata/in.ernet.dli.2015.340738"
-    ]
-  },
-  {
-    "slug": "jain-bhajan-ratnavali-1918",
-    "title": "जैन भजन रत्नावली",
-    "author": "ऐतिहासिक संस्करण",
-    "language": "hi",
-    "kind": "ग्रंथ",
-    "format": "facsimile",
-    "scanDirectory": "jain-bhajan-ratnavali-1918",
-    "textFile": "jain-bhajan-ratnavali-1918.txt",
-    "rightsStatus": "verified",
-    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340775",
-    "license": "Historical printed edition (1918). Original scanned edition; no modern translation added.",
-    "rightsEvidence": [
-      "https://archive.org/details/in.ernet.dli.2015.340775",
-      "https://archive.org/metadata/in.ernet.dli.2015.340775"
     ]
   },
   {
@@ -45297,6 +45263,108 @@
     "rightsEvidence": [
       "https://archive.org/details/bk651",
       "https://archive.org/metadata/bk651"
+    ]
+  },
+  {
+    "slug": "jain-bhajan-ratnavali-1918",
+    "title": "जैन भजन रत्नावली",
+    "author": "ऐतिहासिक संस्करण",
+    "language": "hi",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jain-bhajan-ratnavali-1918",
+    "textFile": "jain-bhajan-ratnavali-1918.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.340775",
+    "license": "Historical printed edition (1918). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.340775",
+      "https://archive.org/metadata/in.ernet.dli.2015.340775"
+    ]
+  },
+  {
+    "slug": "mantra-ratna-manjusha-1926",
+    "title": "मन्त्ररत्नमञ्जूषा",
+    "author": "विक्रम भट्ट",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mantra-ratna-manjusha-1926",
+    "textFile": "mantra-ratna-manjusha-1926.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.541563",
+    "license": "Historical printed edition (1926). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.541563",
+      "https://archive.org/metadata/in.ernet.dli.2015.541563"
+    ]
+  },
+  {
+    "slug": "jitanta-stotra-telugu-1919",
+    "title": "Jitānta Stotra · Telugu script",
+    "author": "Traditional",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "jitanta-stotra-telugu-1919",
+    "textFile": "jitanta-stotra-telugu-1919.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.495500",
+    "license": "Historical printed edition (1919). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.495500",
+      "https://archive.org/metadata/in.ernet.dli.2015.495500"
+    ]
+  },
+  {
+    "slug": "stotra-kalpatru-1913",
+    "title": "स्तोत्रकल्पतरु",
+    "author": "लक्ष्मीनारायण",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "stotra-kalpatru-1913",
+    "textFile": "stotra-kalpatru-1913.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.311587",
+    "license": "Historical printed edition (1913). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.311587",
+      "https://archive.org/metadata/in.ernet.dli.2015.311587"
+    ]
+  },
+  {
+    "slug": "brihad-dharma-puranam-1888",
+    "title": "बृहद्धर्मपुराणम्",
+    "author": "Haraprasad Sastri (editor)",
+    "language": "sa",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "brihad-dharma-puranam-1888",
+    "textFile": "brihad-dharma-puranam-1888.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.292680",
+    "license": "Historical printed edition (1888). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.292680",
+      "https://archive.org/metadata/in.ernet.dli.2015.292680"
+    ]
+  },
+  {
+    "slug": "mayuragiri-puranam-tamil-1885",
+    "title": "மயூரகிரிபுராணம்",
+    "author": "Vedharaniya Subramaniya Pillai",
+    "language": "ta",
+    "kind": "ग्रंथ",
+    "format": "facsimile",
+    "scanDirectory": "mayuragiri-puranam-tamil-1885",
+    "textFile": "mayuragiri-puranam-tamil-1885.txt",
+    "rightsStatus": "verified",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.384651",
+    "license": "Historical printed edition (1885). Original scanned edition; no modern translation added.",
+    "rightsEvidence": [
+      "https://archive.org/details/in.ernet.dli.2015.384651",
+      "https://archive.org/metadata/in.ernet.dli.2015.384651"
     ]
   }
 ]

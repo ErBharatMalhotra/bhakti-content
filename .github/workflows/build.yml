@@ -24,6 +24,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/site/
+          sparse-checkout-cone-mode: false
       - name: Checkout public engine
         uses: actions/checkout@v4
         with:
